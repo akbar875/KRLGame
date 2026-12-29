@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Inspeksi 3D · Lintas KRL</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="data:,">
+  <script type="importmap">
+    {"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}
+  </script>
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div><p class="eyebrow">LINTAS KRL</p><h1>Inspeksi 3D</h1></div>
+    </div>
+    <p class="header-route">Depok <b>↗</b> Citayam <b>↗</b> Bojong Gede</p>
+    <span class="status-pill">Pra-produksi</span>
+  </header>
+
+  <main class="workspace">
+    <aside class="navigation panel" aria-label="Objek inspeksi">
+      <div class="nav-section">
+        <h2>Objek inspeksi</h2>
+        <button type="button" class="nav-button" data-view="train" aria-pressed="false"><span class="nav-glyph">▣</span><span>Model KRL</span><span class="shortcut">1</span></button>
+        <button type="button" class="nav-button" data-view="corridor" aria-pressed="false"><span class="nav-glyph">⇌</span><span>Koridor rel</span><span class="shortcut">2</span></button>
+      </div>
+      <div class="nav-section">
+        <h2>Stasiun</h2>
+        <div class="station-nav">
+          <button type="button" class="nav-button station-option" data-view="depok" aria-pressed="true"><i></i><span>Depok<small>KM 0,00</small></span></button>
+          <button type="button" class="nav-button station-option" data-view="citayam" aria-pressed="false"><i></i><span>Citayam<small>KM 5,18</small></span></button>
+          <button type="button" class="nav-button station-option" data-view="bojong-gede" aria-pressed="false"><i></i><span>Bojong Gede<small>KM 10,40</small></span></button>
+        </div>
+      </div>
+      <div class="about-route">
+        <span class="eyebrow">PANJANG KORIDOR</span><strong>10,4 <small>km</small></strong>
+        <p>Chainage dihitung dari geometri rel OSM.</p>
+      </div>
+    </aside>
+
+    <section class="inspection" aria-label="Area tampilan 3D">
+      <header class="inspection-header">
+        <div><p id="view-type" class="eyebrow">STASIUN</p><h2 id="view-title">Depok</h2></div>
+        <div class="view-tools" aria-label="Kamera">
+          <button type="button" id="camera-orbit" aria-pressed="true">Orbit</button>
+          <button type="button" id="camera-top" aria-pressed="false">Atas</button>
+          <button type="button" id="camera-reset" aria-label="Atur ulang kamera" title="Atur ulang kamera">↻</button>
+        </div>
+      </header>
+      <div id="viewport" class="viewport" aria-busy="true">
+        <div id="labels" aria-hidden="false"></div>
+        <div id="viewport-status" role="status">Memuat aset 3D…</div>
+        <div id="viewport-hints">Seret untuk putar <span>·</span> Gulir untuk zoom</div>
+        <div id="viewport-key" class="legend" aria-label="Legenda">
+          <span><i class="key-rail"></i>Rel OSM</span>
+          <span><i class="key-prefab"></i>Prefab sintetis</span>
+          <span><i class="key-osm"></i>Peron OSM</span>
+        </div>
+      </div>
+      <footer class="scene-footer"><span id="scene-info"></span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></footer>
+    </section>
+
+    <aside class="controls panel" aria-label="Pengaturan inspeksi">
+      <section id="train-controls" class="control-section">
+        <h2>Pintu kereta</h2>
+        <div id="train-model-control" class="field-row">
+          <label for="train-model">Model</label>
+          <select id="train-model"><option value="cab">Kereta kepala</option><option value="middle">Kereta tengah</option></select>
+        </div>
+        <div class="field-row">
+          <label for="train-lod">Detail KRL</label>
+          <select id="train-lod"><option value="0">LOD 0</option><option value="1">LOD 1</option><option value="2">LOD 2</option><option value="3">LOD 3</option></select>
+        </div>
+        <div class="door-buttons">
+          <button type="button" id="door-left" aria-pressed="false" disabled>Kiri</button>
+          <button type="button" id="door-right" aria-pressed="false" disabled>Kanan</button>
+        </div>
+        <div class="side-buttons" aria-label="Kamera sisi pintu">
+          <button type="button" id="look-left">Lihat kiri</button>
+          <button type="button" id="look-right">Lihat kanan</button>
+        </div>
+        <p id="door-state" class="field-note" aria-live="polite">Kedua sisi tertutup</p>
+        <label class="check-row"><input id="show-door-markers" type="checkbox" checked> Penanda bukaan pintu</label>
+      </section>
+      <section id="station-controls" class="control-section">
+        <h2>Cek peron</h2>
+        <div class="field-row">
+          <label for="track-select">Rel uji</label>
+          <select id="track-select"><option value="0">Jalur 1</option><option value="1">Jalur 2</option></select>
+        </div>
+        <div class="field-row">
+          <label for="station-lod">Detail stasiun</label>
+          <select id="station-lod"><option value="0">LOD 0</option><option value="1">LOD 1</option></select>
+        </div>
+        <label class="check-row"><input id="show-prefab" type="checkbox" checked> Prefab stasiun</label>
+        <label class="check-row"><input id="show-osm" type="checkbox" checked> Geometri peron OSM</label>
+        <div class="metric-card">
+          <p id="platform-source" class="eyebrow">JARAK HORIZONTAL DARI SISI KRL</p>
+          <p id="track-spacing" class="field-note"></p>
+          <dl id="platform-results"><div><dt>Kiri</dt><dd id="gap-left">—</dd></div><div><dt>Kanan</dt><dd id="gap-right">—</dd></div></dl>
+          <p id="platform-note" class="field-note"></p>
+        </div>
+      </section>
+      <section id="corridor-controls" class="control-section" hidden>
+        <h2>Data koridor</h2>
+        <p id="corridor-summary" class="field-note"></p>
+        <div id="corridor-stations"></div>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>
