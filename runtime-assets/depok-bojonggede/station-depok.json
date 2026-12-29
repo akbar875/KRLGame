@@ -1,0 +1,22 @@
+{
+  "id": "depok",
+  "label": "Depok",
+  "canopyLength": 78,
+  "entranceZ": -36,
+  "trim": "teal",
+  "accuracyClass": "synthetic-modular",
+  "platformLengthMeters": 170,
+  "trackCenterOffsetsX": [
+    -2.35,
+    2.35
+  ],
+  "platformInnerEdgesX": [
+    -3.95,
+    3.95
+  ],
+  "platformHeightMeters": 1.1,
+  "signageNodes": [
+    "StationSign_West",
+    "StationSign_East"
+  ]
+}

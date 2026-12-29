@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "packId": "depok-bojonggede",
+  "status": "PREPRODUCTION",
+  "axes": "Metres, glTF Y up, train nose +Z. Nominal dimensions and layout are synthetic.",
+  "osmSource": {
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "snapshot": "../../source-art/depok-bojonggede/osm-overpass.json",
+    "query": "../../source-art/depok-bojonggede/corridor.overpassql",
+    "timestamp": "2026-12-29T12:07:20Z",
+    "sha256": "5055066420e5fff5e06ff4464702c2e794a08ddae5f7f1d41886df144f546693",
+    "provenance": "OpenStreetMap via Overpass API",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "licenseUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "train": {
+    "id": "krl-komuter-modular",
+    "accuracyClass": "original-fictional",
+    "cab": [
+      {
+        "file": "krl-cab-car-lod0.glb",
+        "triangles": 4076,
+        "lod": 0
+      },
+      {
+        "file": "krl-cab-car-lod1.glb",
+        "triangles": 3292,
+        "lod": 1
+      },
+      {
+        "file": "krl-cab-car-lod2.glb",
+        "triangles": 2496,
+        "lod": 2
+      },
+      {
+        "file": "krl-cab-car-lod3.glb",
+        "triangles": 2304,
+        "lod": 3
+      }
+    ],
+    "middle": [
+      {
+        "file": "krl-middle-car-lod0.glb",
+        "triangles": 3920,
+        "lod": 0
+      },
+      {
+        "file": "krl-middle-car-lod1.glb",
+        "triangles": 3136,
+        "lod": 1
+      },
+      {
+        "file": "krl-middle-car-lod2.glb",
+        "triangles": 2316,
+        "lod": 2
+      },
+      {
+        "file": "krl-middle-car-lod3.glb",
+        "triangles": 2124,
+        "lod": 3
+      }
+    ],
+    "cabMetadata": "krl-cab-car.json",
+    "middleMetadata": "krl-middle-car.json",
+    "exampleConsist": {
+      "accuracyClass": "synthetic",
+      "units": [
+        {
+          "model": "cab",
+          "count": 1,
+          "yawRadians": 0
+        },
+        {
+          "model": "middle",
+          "count": 6,
+          "yawRadians": 0
+        },
+        {
+          "model": "cab",
+          "count": 1,
+          "yawRadians": 3.141592653589793
+        }
+      ]
+    }
+  },
+  "stations": [
+    {
+      "id": "depok",
+      "levels": [
+        {
+          "file": "station-depok-lod0.glb",
+          "triangles": 3420,
+          "lod": 0
+        },
+        {
+          "file": "station-depok-lod1.glb",
+          "triangles": 420,
+          "lod": 1
+        }
+      ],
+      "metadata": "station-depok.json"
+    },
+    {
+      "id": "citayam",
+      "levels": [
+        {
+          "file": "station-citayam-lod0.glb",
+          "triangles": 3756,
+          "lod": 0
+        },
+        {
+          "file": "station-citayam-lod1.glb",
+          "triangles": 372,
+          "lod": 1
+        }
+      ],
+      "metadata": "station-citayam.json"
+    },
+    {
+      "id": "bojong-gede",
+      "levels": [
+        {
+          "file": "station-bojong-gede-lod0.glb",
+          "triangles": 5580,
+          "lod": 0
+        },
+        {
+          "file": "station-bojong-gede-lod1.glb",
+          "triangles": 444,
+          "lod": 1
+        }
+      ],
+      "metadata": "station-bojong-gede.json"
+    }
+  ],
+  "files": [
+    {
+      "file": "krl-cab-car-lod0.glb",
+      "bytes": 330596,
+      "sha256": "4c3e6ab14fdb09209dd54ae12ec127faa3026f0b34c9548f3215976bbe4dea9f",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 0,
+      "triangles": 4076,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-cab-car.json",
+      "bytes": 6611,
+      "sha256": "36e5d47299f5a495441b19320cf50e5d28f86ee13040a3ceffe0e488b8833cc1",
+      "status": "PREPRODUCTION",
+      "category": "model-metadata",
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-cab-car-lod1.glb",
+      "bytes": 274148,
+      "sha256": "14a35d9ce2011e8fefdb5ae05b1d4d0dc6914d82cd8e3e6970087e485c0285d9",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 1,
+      "triangles": 3292,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-cab-car-lod2.glb",
+      "bytes": 216048,
+      "sha256": "daacd4351570ca8b07aa05dfb20c783d00a1b697df7d5631f928b249c12cde92",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 2,
+      "triangles": 2496,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-cab-car-lod3.glb",
+      "bytes": 202256,
+      "sha256": "af329ee38c3580f80ebda1936dc8561a0533c0dcd7216cf72801fb0fc44e1c40",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 3,
+      "triangles": 2304,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-middle-car-lod0.glb",
+      "bytes": 316336,
+      "sha256": "b432d38a4dba8c728aa4442b125eae45caf162a096b5b22f8104c3c07677127c",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 0,
+      "triangles": 3920,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-middle-car.json",
+      "bytes": 7563,
+      "sha256": "5492fb797d62b7c1d5de4a7bbeef06fa97d3204776ddc0336af4a3139930d86e",
+      "status": "PREPRODUCTION",
+      "category": "model-metadata",
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-middle-car-lod1.glb",
+      "bytes": 259888,
+      "sha256": "3085f9ebbda1ab713d7c52edaa3b07db848b52ca7593894b86e78b2973d102b1",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 1,
+      "triangles": 3136,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-middle-car-lod2.glb",
+      "bytes": 199896,
+      "sha256": "d54836954b925e07f991f2d3d0bb37ded44f40d497e3a81a307fc96172e4f36f",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 2,
+      "triangles": 2316,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "krl-middle-car-lod3.glb",
+      "bytes": 186104,
+      "sha256": "1919a43b2eecf0372eac311b2cdcb3d4a4fa8077a177882b8b28fc27f701acb2",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 3,
+      "triangles": 2124,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-depok-lod0.glb",
+      "bytes": 257688,
+      "sha256": "0c0ecc2c24422567706d41882942707e8ef96e507fd5115cc872df3e96e1b5cd",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 0,
+      "triangles": 3420,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-depok.json",
+      "bytes": 378,
+      "sha256": "3829ef71f175008b4049afdddd16044f2c44836ada6841f814f03c59a5b3589c",
+      "status": "PREPRODUCTION",
+      "category": "model-metadata",
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-depok-lod1.glb",
+      "bytes": 38308,
+      "sha256": "b4f50f0edb686b5a73c1b9fb6b6b2dd3cbb83d1f3ba3dfcfe8fa68e4e9e2c4bf",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 1,
+      "triangles": 420,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-citayam-lod0.glb",
+      "bytes": 281100,
+      "sha256": "1633dd993bda840546c58229c19ab43ad487694503758144c88478892fa91cb0",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 0,
+      "triangles": 3756,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-citayam.json",
+      "bytes": 381,
+      "sha256": "5be1ea43b89539bfa05a89c715ed783b40ddca8339eaa083635e3ccd467679f4",
+      "status": "PREPRODUCTION",
+      "category": "model-metadata",
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-citayam-lod1.glb",
+      "bytes": 34020,
+      "sha256": "e7c143886b757dc3b77024fd7d544cedcee135b1b524f08a5fe416d0de9550b2",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 1,
+      "triangles": 372,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-bojong-gede-lod0.glb",
+      "bytes": 413276,
+      "sha256": "d462c60b43e4267a71138e72402ad90a1439a44c59288988cd19a7d7e3ff7040",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 0,
+      "triangles": 5580,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-bojong-gede.json",
+      "bytes": 391,
+      "sha256": "d61ee501216bfd66377241369411ea3a663d401c1f147eef14ef13af72badf2c",
+      "status": "PREPRODUCTION",
+      "category": "model-metadata",
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "station-bojong-gede-lod1.glb",
+      "bytes": 40044,
+      "sha256": "3cc00ae137cdfeeaf774ba5a8b2279b456eaa0c5c255a89450e20455efae7561",
+      "status": "PREPRODUCTION",
+      "category": "model",
+      "lod": 1,
+      "triangles": 444,
+      "provenance": "Original Lintas KRL, produced for this workspace"
+    },
+    {
+      "file": "track-graph.json",
+      "bytes": 116755,
+      "sha256": "1b4dc43881df045d728f47e117e03bfde57da2173fec5f88eef080fa60358d96",
+      "status": "PREPRODUCTION",
+      "category": "rail-graph",
+      "provenance": "OpenStreetMap via Overpass API",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "file": "corridor.geojson",
+      "bytes": 24314,
+      "sha256": "781483512c75242bb6be15b3af8cd0b2f3f5e0e8eaed70e86f140de563da0a0b",
+      "status": "PREPRODUCTION",
+      "category": "geographic-reference",
+      "provenance": "OpenStreetMap via Overpass API",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    }
+  ]
+}

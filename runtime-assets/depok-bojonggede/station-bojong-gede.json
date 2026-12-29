@@ -1,0 +1,22 @@
+{
+  "id": "bojong-gede",
+  "label": "Bojong Gede",
+  "canopyLength": 90,
+  "entranceZ": -46,
+  "trim": "brick",
+  "accuracyClass": "synthetic-modular",
+  "platformLengthMeters": 170,
+  "trackCenterOffsetsX": [
+    -2.35,
+    2.35
+  ],
+  "platformInnerEdgesX": [
+    -3.95,
+    3.95
+  ],
+  "platformHeightMeters": 1.1,
+  "signageNodes": [
+    "StationSign_West",
+    "StationSign_East"
+  ]
+}

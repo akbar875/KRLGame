@@ -1,0 +1,3 @@
+# Preserve the exact bytes used by the asset manifest checksums.
+/runtime-assets/** -text
+/source-art/depok-bojonggede/osm-overpass.json -text

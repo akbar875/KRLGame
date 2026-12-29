@@ -1,0 +1,6481 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T12:07:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 204537445,
+  "lat": -6.3911293,
+  "lon": 106.8216412,
+  "tags": {
+    "ele": "93",
+    "name": "Depok Baru",
+    "name:th": "เดปกบารู",
+    "network": "KAI Commuter",
+    "network:wikidata": "Q12501611",
+    "operator": "KAI Commuter",
+    "operator:website": "https://www.kci.id",
+    "operator:wikidata": "Q12501611",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "DPB",
+    "train": "yes",
+    "wikidata": "Q2204869",
+    "wikipedia": "id:Stasiun Depok Baru"
+  }
+},
+{
+  "type": "node",
+  "id": 318841469,
+  "lat": -6.4488237,
+  "lon": 106.8023619,
+  "tags": {
+    "addr:city": "Bogor",
+    "addr:country": "ID",
+    "addr:housenumber": "53",
+    "addr:postcode": "16320",
+    "addr:street": "Jalan Raya Citayam",
+    "alt_name": "Stasiun Citayam",
+    "ele": "120",
+    "name": "Citayam",
+    "name:th": "จีตายัม",
+    "network": "KAI Commuter",
+    "network:wikidata": "Q12501611",
+    "operator": "KAI Commuter",
+    "operator:website": "https://www.kci.id",
+    "operator:wikidata": "Q12501611",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "CTA",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q12516251",
+    "wikipedia": "id:Stasiun Citayam"
+  }
+},
+{
+  "type": "node",
+  "id": 1228345121,
+  "lat": -6.4607829,
+  "lon": 106.8242960,
+  "tags": {
+    "alt_name": "Stasiun Pondok Rajeg",
+    "ele": "121",
+    "name": "Pondok Rajeg",
+    "name:th": "ปนดกราเจ็ก",
+    "network": "KAI Commuter",
+    "network:wikidata": "Q12501611",
+    "operator": "KAI Commuter",
+    "operator:website": "https://www.kci.id",
+    "operator:wikidata": "Q12501611",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "PDRG",
+    "train": "yes",
+    "wikidata": "Q19741208",
+    "wikipedia": "id:Stasiun Pondok Rajeg"
+  }
+},
+{
+  "type": "node",
+  "id": 1642327224,
+  "lat": -6.4048263,
+  "lon": 106.8170842,
+  "tags": {
+    "alt_name": "Stasiun Depok",
+    "ele": "93",
+    "electrified": "yes",
+    "name": "Depok",
+    "name:th": "เดปก",
+    "network": "KAI Commuter",
+    "network:wikidata": "Q12501611",
+    "operator": "KAI Commuter",
+    "operator:website": "https://www.kci.id",
+    "operator:wikidata": "Q12501611",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "DP",
+    "train": "yes",
+    "wikidata": "Q1966687",
+    "wikipedia": "id:Stasiun Depok"
+  }
+},
+{
+  "type": "node",
+  "id": 1945783216,
+  "lat": -6.4605710,
+  "lon": 106.8257341,
+  "tags": {
+    "crossing": "traffic_signals",
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2649445526,
+  "lat": -6.4960136,
+  "lon": 106.7949555,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2946895376,
+  "lat": -6.5016720,
+  "lon": 106.7955355,
+  "tags": {
+    "crossing": "informal",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 3379250215,
+  "lat": -6.4862470,
+  "lon": 106.7968240,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 3379250216,
+  "lat": -6.4862590,
+  "lon": 106.7968636,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 3549665316,
+  "lat": -6.4505355,
+  "lon": 106.8019750,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 4541556750,
+  "lat": -6.4960068,
+  "lon": 106.7950034,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5391457910,
+  "lat": -6.5016620,
+  "lon": 106.7955087,
+  "tags": {
+    "crossing": "informal",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5481558868,
+  "lat": -6.4610852,
+  "lon": 106.8206624,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5498048344,
+  "lat": -6.4293779,
+  "lon": 106.8103996,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5498048345,
+  "lat": -6.4293954,
+  "lon": 106.8104448,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5541079384,
+  "lat": -6.4932345,
+  "lon": 106.7950250,
+  "tags": {
+    "alt_name": "Stasiun Bojonggede",
+    "ele": "140",
+    "name": "Bojonggede",
+    "name:th": "โบจงเกอเด",
+    "network": "KAI Commuter",
+    "network:wikidata": "Q12501611",
+    "operator": "KAI Commuter",
+    "operator:website": "https://www.kci.id",
+    "operator:wikidata": "Q12501611",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BJD",
+    "train": "yes",
+    "wikidata": "Q4440968",
+    "wikipedia": "id:Stasiun Bojonggede"
+  }
+},
+{
+  "type": "node",
+  "id": 5541728014,
+  "lat": -6.4617026,
+  "lon": 106.8063918,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5541728015,
+  "lat": -6.4620093,
+  "lon": 106.8104053,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5541728016,
+  "lat": -6.4584605,
+  "lon": 106.8018566,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5542466384,
+  "lat": -6.4618721,
+  "lon": 106.8123114,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5542466385,
+  "lat": -6.4619672,
+  "lon": 106.8074978,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5544156286,
+  "lat": -6.4505210,
+  "lon": 106.8020084,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5544156287,
+  "lat": -6.4505475,
+  "lon": 106.8019534,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5544156290,
+  "lat": -6.4433307,
+  "lon": 106.8046483,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5544156291,
+  "lat": -6.4433167,
+  "lon": 106.8046108,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5546829290,
+  "lat": -6.4340301,
+  "lon": 106.8088433,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5587467843,
+  "lat": -6.4340155,
+  "lon": 106.8087970,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5593787671,
+  "lat": -6.4871167,
+  "lon": 106.7963357,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5593787672,
+  "lat": -6.4870996,
+  "lon": 106.7962949,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5593787675,
+  "lat": -6.4730946,
+  "lon": 106.8027507,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5593787676,
+  "lat": -6.4731010,
+  "lon": 106.8028136,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5593972479,
+  "lat": -6.4694295,
+  "lon": 106.8027074,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5593972480,
+  "lat": -6.4694560,
+  "lon": 106.8026566,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5641006812,
+  "lat": -6.4244742,
+  "lon": 106.8121435,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5641006813,
+  "lat": -6.4244647,
+  "lon": 106.8121108,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5647255565,
+  "lat": -6.4411644,
+  "lon": 106.8056202,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5647255566,
+  "lat": -6.4411855,
+  "lon": 106.8056657,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 6216114596,
+  "lat": -6.4028727,
+  "lon": 106.8190484,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puskesmas Panmas",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6216124993,
+  "lat": -6.3949511,
+  "lon": 106.8228142,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Balaikota Depok 2",
+    "network": "Transjakarta",
+    "network:wikidata": "Q1671143",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6777659606,
+  "lat": -6.4375863,
+  "lon": 106.8073798,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 6777659607,
+  "lat": -6.4375730,
+  "lon": 106.8073381,
+  "tags": {
+    "crossing:barrier": "full",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 7068107943,
+  "lat": -6.3999456,
+  "lon": 106.8190820,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Scarlet Kartini",
+    "network": "Trans Depok",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 8076406395,
+  "lat": -6.4227038,
+  "lon": 106.8127636,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8076406396,
+  "lat": -6.4226876,
+  "lon": 106.8127203,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8272698081,
+  "lat": -6.4796085,
+  "lon": 106.8019011,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8272698082,
+  "lat": -6.4796294,
+  "lon": 106.8019408,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8377427356,
+  "lat": -6.5051114,
+  "lon": 106.7956972,
+  "tags": {
+    "crossing": "informal",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8377427357,
+  "lat": -6.5051131,
+  "lon": 106.7957357,
+  "tags": {
+    "crossing": "informal",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8589155448,
+  "lat": -6.3991927,
+  "lon": 106.8203196,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "KPP Sawangan",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 8589155452,
+  "lat": -6.3915286,
+  "lon": 106.8249893,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Plaza Depok",
+    "network": "04",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10075684049,
+  "lat": -6.4822311,
+  "lon": 106.8001739,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 10075684050,
+  "lat": -6.4822082,
+  "lon": 106.8001437,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 10119229157,
+  "lat": -6.4183077,
+  "lon": 106.8142328,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 10119229158,
+  "lat": -6.4183175,
+  "lon": 106.8142656,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 10119597581,
+  "lat": -6.4202590,
+  "lon": 106.8135762,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 10119597582,
+  "lat": -6.4202733,
+  "lon": 106.8136193,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 11688425952,
+  "lat": -6.3915952,
+  "lon": 106.8246515,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Terminal Depok",
+    "network": "Transjakarta",
+    "network:wikidata": "Q1671143",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12114498775,
+  "lat": -6.4098294,
+  "lon": 106.8161019,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 12114498776,
+  "lat": -6.4098211,
+  "lon": 106.8160580,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 12643166838,
+  "lat": -6.4175504,
+  "lon": 106.8215797,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Superindo GDC",
+    "network": "Trans Depok",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276430,
+  "lat": -6.4401034,
+  "lon": 106.8259239,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puri Insani 2",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276432,
+  "lat": -6.4367370,
+  "lon": 106.8259832,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cluster Azalea",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276439,
+  "lat": -6.4175020,
+  "lon": 106.8216194,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Superindo GDC",
+    "network": "Trans Depok",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276440,
+  "lat": -6.4116473,
+  "lon": 106.8192251,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Depo Bangunan Depok",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276441,
+  "lat": -6.4066886,
+  "lon": 106.8186612,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Yamaha Kartini",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276442,
+  "lat": -6.4056471,
+  "lon": 106.8188649,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Stasiun Depok Lama",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276443,
+  "lat": -6.3999981,
+  "lon": 106.8191204,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Scarlet Kartini",
+    "network": "Trans Depok",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276444,
+  "lat": -6.4028779,
+  "lon": 106.8190889,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puskesmas Panmas",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276445,
+  "lat": -6.3980129,
+  "lon": 106.8206865,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Apotek II",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276446,
+  "lat": -6.3969050,
+  "lon": 106.8209319,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Apotek I",
+    "network": "Trans Depok",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276447,
+  "lat": -6.3947892,
+  "lon": 106.8226064,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Balaikota Depok 1",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276448,
+  "lat": -6.3935211,
+  "lon": 106.8236585,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "ITC Depok",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276449,
+  "lat": -6.3931990,
+  "lon": 106.8241127,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Saladin",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276450,
+  "lat": -6.3996638,
+  "lon": 106.8227489,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jl. Kenanga",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276451,
+  "lat": -6.3996160,
+  "lon": 106.8230299,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mardi Yuana",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12644276452,
+  "lat": -6.3999565,
+  "lon": 106.8252238,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "RS Hermina",
+    "network": "Trans Depok",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12841465878,
+  "lat": -6.4125722,
+  "lon": 106.8135113,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 12841465879,
+  "lat": -6.4125897,
+  "lon": 106.8135540,
+  "tags": {
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 14058172357,
+  "lat": -6.4905871,
+  "lon": 106.7931446,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Terminal Bojonggede",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 28994183,
+  "bounds": {
+    "minlat": -6.4051153,
+    "minlon": 106.8169643,
+    "maxlat": -6.4028022,
+    "maxlon": 106.8174454
+  },
+  "nodes": [
+    318841356,
+    11611942195,
+    318841359
+  ],
+  "geometry": [
+    { "lat": -6.4028022, "lon": 106.8174454 },
+    { "lat": -6.4031582, "lon": 106.8173716 },
+    { "lat": -6.4051153, "lon": 106.8169643 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "3;4",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 44354872,
+  "bounds": {
+    "minlat": -6.4666634,
+    "minlon": 106.8165086,
+    "maxlat": -6.4605690,
+    "maxlon": 106.8733614
+  },
+  "nodes": [
+    1228345013,
+    1043726635,
+    5481558868,
+    1043726645,
+    11891806633,
+    11612184553,
+    1043726646,
+    1043726649,
+    1945783216,
+    1043726652,
+    1043726657,
+    5652767439,
+    11612184554,
+    1043726670,
+    203491007,
+    4948043339,
+    203491008,
+    5481627861,
+    203491009,
+    2649492596,
+    5487980811,
+    203491010,
+    203491011,
+    11140136565,
+    7135164246,
+    11612184556,
+    11612184557,
+    203491012,
+    11140136571,
+    1228345079,
+    2649492601,
+    104385394,
+    5542466380,
+    5542466382,
+    11140136572,
+    203491015,
+    5542466368,
+    5487646717,
+    5549302321,
+    203491018,
+    5487646715,
+    5487646734,
+    5070670133,
+    2703684418
+  ],
+  "geometry": [
+    { "lat": -6.4615427, "lon": 106.8165086 },
+    { "lat": -6.4614418, "lon": 106.8172855 },
+    { "lat": -6.4610852, "lon": 106.8206624 },
+    { "lat": -6.4607850, "lon": 106.8233631 },
+    { "lat": -6.4606886, "lon": 106.8242843 },
+    { "lat": -6.4606550, "lon": 106.8246050 },
+    { "lat": -6.4606031, "lon": 106.8251181 },
+    { "lat": -6.4605690, "lon": 106.8256437 },
+    { "lat": -6.4605710, "lon": 106.8257341 },
+    { "lat": -6.4605931, "lon": 106.8264157 },
+    { "lat": -6.4606518, "lon": 106.8270113 },
+    { "lat": -6.4607451, "lon": 106.8275189 },
+    { "lat": -6.4611224, "lon": 106.8292280 },
+    { "lat": -6.4618863, "lon": 106.8325828 },
+    { "lat": -6.4627818, "lon": 106.8366202 },
+    { "lat": -6.4628581, "lon": 106.8369613 },
+    { "lat": -6.4640700, "lon": 106.8423040 },
+    { "lat": -6.4641426, "lon": 106.8426063 },
+    { "lat": -6.4648709, "lon": 106.8458961 },
+    { "lat": -6.4649399, "lon": 106.8464363 },
+    { "lat": -6.4649481, "lon": 106.8465961 },
+    { "lat": -6.4649498, "lon": 106.8470882 },
+    { "lat": -6.4649117, "lon": 106.8474779 },
+    { "lat": -6.4647543, "lon": 106.8485788 },
+    { "lat": -6.4644225, "lon": 106.8505624 },
+    { "lat": -6.4641866, "lon": 106.8520415 },
+    { "lat": -6.4639777, "lon": 106.8533411 },
+    { "lat": -6.4638836, "lon": 106.8539252 },
+    { "lat": -6.4638068, "lon": 106.8544073 },
+    { "lat": -6.4637648, "lon": 106.8547604 },
+    { "lat": -6.4637425, "lon": 106.8552091 },
+    { "lat": -6.4637532, "lon": 106.8556481 },
+    { "lat": -6.4638187, "lon": 106.8564535 },
+    { "lat": -6.4639261, "lon": 106.8577588 },
+    { "lat": -6.4640040, "lon": 106.8585715 },
+    { "lat": -6.4640744, "lon": 106.8590726 },
+    { "lat": -6.4646783, "lon": 106.8622582 },
+    { "lat": -6.4649695, "lon": 106.8639372 },
+    { "lat": -6.4651097, "lon": 106.8646686 },
+    { "lat": -6.4653066, "lon": 106.8657357 },
+    { "lat": -6.4657117, "lon": 106.8678472 },
+    { "lat": -6.4658643, "lon": 106.8688175 },
+    { "lat": -6.4665475, "lon": 106.8725757 },
+    { "lat": -6.4666634, "lon": 106.8733614 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "70",
+    "name": "Jalur Kereta Api Citayam–Nambo",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "usage": "branch",
+    "voltage": "1500",
+    "wikidata": "Q25580789"
+  }
+},
+{
+  "type": "way",
+  "id": 106808149,
+  "bounds": {
+    "minlat": -6.4617481,
+    "minlon": 106.8146855,
+    "maxlat": -6.4615427,
+    "maxlon": 106.8165086
+  },
+  "nodes": [
+    1228345034,
+    1228345013
+  ],
+  "geometry": [
+    { "lat": -6.4617481, "lon": 106.8146855 },
+    { "lat": -6.4615427, "lon": 106.8165086 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Jalur Kereta Api Citayam–Nambo",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "usage": "branch",
+    "voltage": "1500",
+    "wikidata": "Q25580789"
+  }
+},
+{
+  "type": "way",
+  "id": 106808154,
+  "bounds": {
+    "minlat": -6.4620764,
+    "minlon": 106.8009828,
+    "maxlat": -6.4540379,
+    "maxlon": 106.8146855
+  },
+  "nodes": [
+    3549574264,
+    3426217475,
+    11611942207,
+    1043726577,
+    11611942206,
+    11611942203,
+    11611942205,
+    1043726584,
+    11611942204,
+    1043726592,
+    11611942208,
+    1043726597,
+    5541728016,
+    11611942209,
+    1043726601,
+    1043726606,
+    6062598884,
+    1228345007,
+    1043726611,
+    1043726617,
+    5541728014,
+    1228345028,
+    5542466385,
+    1043726623,
+    11612184551,
+    5541728015,
+    5542466384,
+    11612184552,
+    1228345034
+  ],
+  "geometry": [
+    { "lat": -6.4540379, "lon": 106.8012128 },
+    { "lat": -6.4551387, "lon": 106.8010722 },
+    { "lat": -6.4555704, "lon": 106.8010145 },
+    { "lat": -6.4559788, "lon": 106.8009828 },
+    { "lat": -6.4562104, "lon": 106.8009884 },
+    { "lat": -6.4563932, "lon": 106.8010065 },
+    { "lat": -6.4566103, "lon": 106.8010334 },
+    { "lat": -6.4568273, "lon": 106.8010841 },
+    { "lat": -6.4571370, "lon": 106.8011671 },
+    { "lat": -6.4575553, "lon": 106.8013272 },
+    { "lat": -6.4579395, "lon": 106.8015256 },
+    { "lat": -6.4583296, "lon": 106.8017587 },
+    { "lat": -6.4584605, "lon": 106.8018566 },
+    { "lat": -6.4586285, "lon": 106.8019990 },
+    { "lat": -6.4591316, "lon": 106.8024727 },
+    { "lat": -6.4599034, "lon": 106.8033394 },
+    { "lat": -6.4604411, "lon": 106.8040119 },
+    { "lat": -6.4604723, "lon": 106.8040509 },
+    { "lat": -6.4609591, "lon": 106.8047534 },
+    { "lat": -6.4616713, "lon": 106.8062817 },
+    { "lat": -6.4617026, "lon": 106.8063918 },
+    { "lat": -6.4619320, "lon": 106.8072837 },
+    { "lat": -6.4619672, "lon": 106.8074978 },
+    { "lat": -6.4620719, "lon": 106.8081735 },
+    { "lat": -6.4620764, "lon": 106.8090398 },
+    { "lat": -6.4620093, "lon": 106.8104053 },
+    { "lat": -6.4618721, "lon": 106.8123114 },
+    { "lat": -6.4617883, "lon": 106.8140172 },
+    { "lat": -6.4617481, "lon": 106.8146855 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "70",
+    "name": "Jalur Kereta Api Citayam–Nambo",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:preferred_direction": "both",
+    "usage": "branch",
+    "voltage": "1500",
+    "wikidata": "Q25580789"
+  }
+},
+{
+  "type": "way",
+  "id": 151304463,
+  "bounds": {
+    "minlat": -6.4129026,
+    "minlon": 106.8133847,
+    "maxlat": -6.4085281,
+    "maxlon": 106.8163242
+  },
+  "nodes": [
+    2649460268,
+    11611942197,
+    1641266980,
+    1641267234,
+    12841428889,
+    12841428888,
+    1641266752,
+    1641267252,
+    12841428867,
+    1641266800,
+    1641266854,
+    1641266846,
+    1641266723,
+    1641266727,
+    12841428868,
+    1641267236,
+    5413845176,
+    1641267124,
+    12841428892,
+    12841465878,
+    12841465601,
+    12841428900,
+    5541718351
+  ],
+  "geometry": [
+    { "lat": -6.4085281, "lon": 106.8163242 },
+    { "lat": -6.4090131, "lon": 106.8161779 },
+    { "lat": -6.4091707, "lon": 106.8161215 },
+    { "lat": -6.4092312, "lon": 106.8161034 },
+    { "lat": -6.4094291, "lon": 106.8160107 },
+    { "lat": -6.4096196, "lon": 106.8158884 },
+    { "lat": -6.4097944, "lon": 106.8157434 },
+    { "lat": -6.4099482, "lon": 106.8155766 },
+    { "lat": -6.4102243, "lon": 106.8152682 },
+    { "lat": -6.4105977, "lon": 106.8148515 },
+    { "lat": -6.4108340, "lon": 106.8145840 },
+    { "lat": -6.4110454, "lon": 106.8143525 },
+    { "lat": -6.4111476, "lon": 106.8142382 },
+    { "lat": -6.4112409, "lon": 106.8141502 },
+    { "lat": -6.4114157, "lon": 106.8140120 },
+    { "lat": -6.4116146, "lon": 106.8138922 },
+    { "lat": -6.4117715, "lon": 106.8138239 },
+    { "lat": -6.4119519, "lon": 106.8137474 },
+    { "lat": -6.4125345, "lon": 106.8135268 },
+    { "lat": -6.4125722, "lon": 106.8135113 },
+    { "lat": -6.4126118, "lon": 106.8134952 },
+    { "lat": -6.4127928, "lon": 106.8134278 },
+    { "lat": -6.4129026, "lon": 106.8133847 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 151304478,
+  "bounds": {
+    "minlat": -6.5138661,
+    "minlon": 106.7949826,
+    "maxlat": -6.4952527,
+    "maxlon": 106.7968248
+  },
+  "nodes": [
+    10054750907,
+    11612111666,
+    204525970,
+    204525972,
+    3784844568,
+    11612111665,
+    204525974,
+    11612111664,
+    11612111663,
+    204525975,
+    11612111661,
+    204525976,
+    8377427357,
+    2605924875,
+    204525978,
+    2605924876,
+    2946895376,
+    11612111660,
+    11612111659,
+    4541556750,
+    204525981,
+    12141875865
+  ],
+  "geometry": [
+    { "lat": -6.5138661, "lon": 106.7965971 },
+    { "lat": -6.5125233, "lon": 106.7967779 },
+    { "lat": -6.5119553, "lon": 106.7968248 },
+    { "lat": -6.5113588, "lon": 106.7968179 },
+    { "lat": -6.5107094, "lon": 106.7967325 },
+    { "lat": -6.5101885, "lon": 106.7966251 },
+    { "lat": -6.5088942, "lon": 106.7963609 },
+    { "lat": -6.5080530, "lon": 106.7961589 },
+    { "lat": -6.5066878, "lon": 106.7958672 },
+    { "lat": -6.5064815, "lon": 106.7958351 },
+    { "lat": -6.5061108, "lon": 106.7957981 },
+    { "lat": -6.5057074, "lon": 106.7957665 },
+    { "lat": -6.5051131, "lon": 106.7957357 },
+    { "lat": -6.5047210, "lon": 106.7957262 },
+    { "lat": -6.5027556, "lon": 106.7956348 },
+    { "lat": -6.5018918, "lon": 106.7955530 },
+    { "lat": -6.5016720, "lon": 106.7955355 },
+    { "lat": -6.5009315, "lon": 106.7954788 },
+    { "lat": -6.4973598, "lon": 106.7951430 },
+    { "lat": -6.4960068, "lon": 106.7950034 },
+    { "lat": -6.4956123, "lon": 106.7949850 },
+    { "lat": -6.4952527, "lon": 106.7949826 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 151411098,
+  "bounds": {
+    "minlat": -6.4051441,
+    "minlon": 106.8171025,
+    "maxlat": -6.4028326,
+    "maxlon": 106.8175760
+  },
+  "nodes": [
+    1642327333,
+    1642327270
+  ],
+  "geometry": [
+    { "lat": -6.4051441, "lon": 106.8171025 },
+    { "lat": -6.4028326, "lon": 106.8175760 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1;2",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 158620864,
+  "bounds": {
+    "minlat": -6.4197061,
+    "minlon": 106.8107452,
+    "maxlat": -6.4129026,
+    "maxlon": 106.8133847
+  },
+  "nodes": [
+    5541718351,
+    12841465610,
+    12841465689,
+    1641266844,
+    12841465624,
+    12841465647,
+    1641267149,
+    12841465671,
+    1641266809,
+    12841465698,
+    12841465805,
+    1707831986,
+    1707832070,
+    2037965344,
+    2649454101
+  ],
+  "geometry": [
+    { "lat": -6.4129026, "lon": 106.8133847 },
+    { "lat": -6.4136526, "lon": 106.8130905 },
+    { "lat": -6.4139534, "lon": 106.8129762 },
+    { "lat": -6.4139849, "lon": 106.8129642 },
+    { "lat": -6.4144056, "lon": 106.8127996 },
+    { "lat": -6.4147329, "lon": 106.8126702 },
+    { "lat": -6.4151589, "lon": 106.8125052 },
+    { "lat": -6.4159140, "lon": 106.8122129 },
+    { "lat": -6.4169407, "lon": 106.8118169 },
+    { "lat": -6.4183305, "lon": 106.8112740 },
+    { "lat": -6.4183646, "lon": 106.8112613 },
+    { "lat": -6.4187253, "lon": 106.8111279 },
+    { "lat": -6.4191387, "lon": 106.8109667 },
+    { "lat": -6.4194141, "lon": 106.8108584 },
+    { "lat": -6.4197061, "lon": 106.8107452 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193274655,
+  "bounds": {
+    "minlat": -6.4073656,
+    "minlon": 106.8166332,
+    "maxlat": -6.4001542,
+    "maxlon": 106.8181895
+  },
+  "nodes": [
+    11611942191,
+    2649460275,
+    2649460274,
+    11611942174,
+    1642327827,
+    2649460272,
+    2649460271,
+    11611942175
+  ],
+  "geometry": [
+    { "lat": -6.4073656, "lon": 106.8166332 },
+    { "lat": -6.4063984, "lon": 106.8168518 },
+    { "lat": -6.4053975, "lon": 106.8170757 },
+    { "lat": -6.4031832, "lon": 106.8175521 },
+    { "lat": -6.4028409, "lon": 106.8176172 },
+    { "lat": -6.4016300, "lon": 106.8178294 },
+    { "lat": -6.4006690, "lon": 106.8180467 },
+    { "lat": -6.4001542, "lon": 106.8181895 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 193280586,
+  "bounds": {
+    "minlat": -6.4066057,
+    "minlon": 106.8166772,
+    "maxlat": -6.4010124,
+    "maxlon": 106.8178768
+  },
+  "nodes": [
+    2037880858,
+    2037910393,
+    11611942169,
+    2037910395,
+    1642327182,
+    2037910389,
+    2037910391,
+    2649460277
+  ],
+  "geometry": [
+    { "lat": -6.4010124, "lon": 106.8178768 },
+    { "lat": -6.4017471, "lon": 106.8176683 },
+    { "lat": -6.4023121, "lon": 106.8175043 },
+    { "lat": -6.4028174, "lon": 106.8173901 },
+    { "lat": -6.4050226, "lon": 106.8169425 },
+    { "lat": -6.4051116, "lon": 106.8169263 },
+    { "lat": -6.4061838, "lon": 106.8167397 },
+    { "lat": -6.4066057, "lon": 106.8166772 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 193282120,
+  "bounds": {
+    "minlat": -6.4126557,
+    "minlon": 106.8154594,
+    "maxlat": -6.4125589,
+    "maxlon": 106.8154811
+  },
+  "nodes": [
+    2037930058,
+    2037930060
+  ],
+  "geometry": [
+    { "lat": -6.4125589, "lon": 106.8154811 },
+    { "lat": -6.4126557, "lon": 106.8154594 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "12000",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 193282180,
+  "bounds": {
+    "minlat": -6.4469163,
+    "minlon": 106.8029265,
+    "maxlat": -6.4126557,
+    "maxlon": 106.8154594
+  },
+  "nodes": [
+    2037930060,
+    2037931006,
+    6595534665,
+    2037931125,
+    2037931128,
+    2037931127,
+    2037931123,
+    2037931130,
+    10119229157,
+    2037931131,
+    2037931129,
+    2037931126,
+    10119597581,
+    2037931122,
+    2037931422,
+    8076406396,
+    6968673414,
+    3549665307,
+    5641006813,
+    3549665308,
+    10119229159,
+    3549665309,
+    5497953448,
+    10119726536,
+    5498048344,
+    5587467842,
+    5587467843,
+    3549665312,
+    6777659607,
+    10119775730,
+    5647255565,
+    5544156291,
+    3549665314,
+    11178100492
+  ],
+  "geometry": [
+    { "lat": -6.4126557, "lon": 106.8154594 },
+    { "lat": -6.4143530, "lon": 106.8150839 },
+    { "lat": -6.4151785, "lon": 106.8149049 },
+    { "lat": -6.4153445, "lon": 106.8148746 },
+    { "lat": -6.4164118, "lon": 106.8146606 },
+    { "lat": -6.4168755, "lon": 106.8145670 },
+    { "lat": -6.4176410, "lon": 106.8143998 },
+    { "lat": -6.4178687, "lon": 106.8143312 },
+    { "lat": -6.4183077, "lon": 106.8142328 },
+    { "lat": -6.4184548, "lon": 106.8141841 },
+    { "lat": -6.4195623, "lon": 106.8138082 },
+    { "lat": -6.4198109, "lon": 106.8137296 },
+    { "lat": -6.4202590, "lon": 106.8135762 },
+    { "lat": -6.4206992, "lon": 106.8134300 },
+    { "lat": -6.4218004, "lon": 106.8130304 },
+    { "lat": -6.4226876, "lon": 106.8127203 },
+    { "lat": -6.4238759, "lon": 106.8123059 },
+    { "lat": -6.4242595, "lon": 106.8121732 },
+    { "lat": -6.4244647, "lon": 106.8121108 },
+    { "lat": -6.4254049, "lon": 106.8117906 },
+    { "lat": -6.4261058, "lon": 106.8115430 },
+    { "lat": -6.4262411, "lon": 106.8114963 },
+    { "lat": -6.4269800, "lon": 106.8112531 },
+    { "lat": -6.4276972, "lon": 106.8110039 },
+    { "lat": -6.4293779, "lon": 106.8103996 },
+    { "lat": -6.4315482, "lon": 106.8096717 },
+    { "lat": -6.4340155, "lon": 106.8087970 },
+    { "lat": -6.4357735, "lon": 106.8081647 },
+    { "lat": -6.4375730, "lon": 106.8073381 },
+    { "lat": -6.4401586, "lon": 106.8060903 },
+    { "lat": -6.4411644, "lon": 106.8056202 },
+    { "lat": -6.4433167, "lon": 106.8046108 },
+    { "lat": -6.4463936, "lon": 106.8031445 },
+    { "lat": -6.4469163, "lon": 106.8029265 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 193282603,
+  "bounds": {
+    "minlat": -6.4197061,
+    "minlon": 106.8107452,
+    "maxlat": -6.4133199,
+    "maxlon": 106.8129824
+  },
+  "nodes": [
+    2649454101,
+    2649454099,
+    2037964123,
+    2037964124,
+    2037964122,
+    2037964120,
+    2037964119,
+    2037964121,
+    12841465795,
+    2037938970,
+    12841465675,
+    2037938960,
+    12841465665,
+    2037938967,
+    2037938963,
+    12841465679,
+    12841465638,
+    2037974551,
+    2037974548
+  ],
+  "geometry": [
+    { "lat": -6.4197061, "lon": 106.8107452 },
+    { "lat": -6.4195009, "lon": 106.8108054 },
+    { "lat": -6.4192746, "lon": 106.8108401 },
+    { "lat": -6.4190531, "lon": 106.8108470 },
+    { "lat": -6.4188338, "lon": 106.8108440 },
+    { "lat": -6.4186250, "lon": 106.8108444 },
+    { "lat": -6.4184597, "lon": 106.8108563 },
+    { "lat": -6.4183213, "lon": 106.8108838 },
+    { "lat": -6.4182267, "lon": 106.8109155 },
+    { "lat": -6.4182102, "lon": 106.8109210 },
+    { "lat": -6.4167988, "lon": 106.8114702 },
+    { "lat": -6.4162770, "lon": 106.8116589 },
+    { "lat": -6.4157737, "lon": 106.8118611 },
+    { "lat": -6.4150214, "lon": 106.8121532 },
+    { "lat": -6.4138439, "lon": 106.8126175 },
+    { "lat": -6.4138168, "lon": 106.8126306 },
+    { "lat": -6.4136820, "lon": 106.8126954 },
+    { "lat": -6.4135289, "lon": 106.8127928 },
+    { "lat": -6.4133199, "lon": 106.8129824 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193282846,
+  "bounds": {
+    "minlat": -6.4188338,
+    "minlon": 106.8108440,
+    "maxlat": -6.4126118,
+    "maxlon": 106.8134952
+  },
+  "nodes": [
+    2037964122,
+    2037965347,
+    2037965343,
+    12841465796,
+    2037940203,
+    2037940206,
+    12841465676,
+    12841465666,
+    2037940204,
+    2037940202,
+    12841465681,
+    12841465639,
+    2037974726,
+    12841465606,
+    2037974548,
+    2037974728,
+    2037975239,
+    2037974724,
+    12841465601
+  ],
+  "geometry": [
+    { "lat": -6.4188338, "lon": 106.8108440 },
+    { "lat": -6.4186177, "lon": 106.8108653 },
+    { "lat": -6.4183984, "lon": 106.8108992 },
+    { "lat": -6.4182394, "lon": 106.8109473 },
+    { "lat": -6.4182126, "lon": 106.8109554 },
+    { "lat": -6.4169886, "lon": 106.8114336 },
+    { "lat": -6.4168097, "lon": 106.8114977 },
+    { "lat": -6.4157866, "lon": 106.8118934 },
+    { "lat": -6.4150412, "lon": 106.8121855 },
+    { "lat": -6.4138563, "lon": 106.8126526 },
+    { "lat": -6.4138302, "lon": 106.8126645 },
+    { "lat": -6.4136937, "lon": 106.8127269 },
+    { "lat": -6.4135470, "lon": 106.8128136 },
+    { "lat": -6.4134516, "lon": 106.8128790 },
+    { "lat": -6.4133199, "lon": 106.8129824 },
+    { "lat": -6.4131565, "lon": 106.8131293 },
+    { "lat": -6.4129919, "lon": 106.8132760 },
+    { "lat": -6.4128077, "lon": 106.8133977 },
+    { "lat": -6.4126118, "lon": 106.8134952 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193282999,
+  "bounds": {
+    "minlat": -6.4192746,
+    "minlon": 106.8108401,
+    "maxlat": -6.4129919,
+    "maxlon": 106.8132760
+  },
+  "nodes": [
+    2037964123,
+    2037966220,
+    2037966216,
+    2037966214,
+    12841465798,
+    2037941046,
+    2037941050,
+    2037941048,
+    12841465661,
+    12841465652,
+    2037941049,
+    12841465682,
+    12841465695,
+    12841465605,
+    2037975238,
+    2037975239
+  ],
+  "geometry": [
+    { "lat": -6.4192746, "lon": 106.8108401 },
+    { "lat": -6.4188740, "lon": 106.8108881 },
+    { "lat": -6.4186349, "lon": 106.8109186 },
+    { "lat": -6.4184236, "lon": 106.8109663 },
+    { "lat": -6.4182687, "lon": 106.8110208 },
+    { "lat": -6.4182436, "lon": 106.8110296 },
+    { "lat": -6.4168422, "lon": 106.8115687 },
+    { "lat": -6.4158166, "lon": 106.8119701 },
+    { "lat": -6.4150680, "lon": 106.8122537 },
+    { "lat": -6.4143039, "lon": 106.8125542 },
+    { "lat": -6.4138858, "lon": 106.8127183 },
+    { "lat": -6.4138574, "lon": 106.8127333 },
+    { "lat": -6.4135653, "lon": 106.8128692 },
+    { "lat": -6.4133760, "lon": 106.8130001 },
+    { "lat": -6.4131930, "lon": 106.8131344 },
+    { "lat": -6.4129919, "lon": 106.8132760 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283004,
+  "bounds": {
+    "minlat": -6.4195009,
+    "minlon": 106.8108054,
+    "maxlat": -6.4128077,
+    "maxlon": 106.8133977
+  },
+  "nodes": [
+    2649454099,
+    12841465719,
+    2037963324,
+    2037963340,
+    2037963984,
+    2037966919,
+    12841465799,
+    2037941105,
+    2037941106,
+    2037943549,
+    12841465660,
+    2037946510,
+    12841465637,
+    2037977480,
+    12841465683,
+    12841465696,
+    2037977479,
+    2037977586,
+    2037974724
+  ],
+  "geometry": [
+    { "lat": -6.4195009, "lon": 106.8108054 },
+    { "lat": -6.4192942, "lon": 106.8108571 },
+    { "lat": -6.4191447, "lon": 106.8108939 },
+    { "lat": -6.4188866, "lon": 106.8109330 },
+    { "lat": -6.4186597, "lon": 106.8109611 },
+    { "lat": -6.4184381, "lon": 106.8110028 },
+    { "lat": -6.4182829, "lon": 106.8110564 },
+    { "lat": -6.4182601, "lon": 106.8110642 },
+    { "lat": -6.4168559, "lon": 106.8116071 },
+    { "lat": -6.4158308, "lon": 106.8120050 },
+    { "lat": -6.4150802, "lon": 106.8122935 },
+    { "lat": -6.4145762, "lon": 106.8124848 },
+    { "lat": -6.4143161, "lon": 106.8125894 },
+    { "lat": -6.4138971, "lon": 106.8127534 },
+    { "lat": -6.4138701, "lon": 106.8127655 },
+    { "lat": -6.4135938, "lon": 106.8129045 },
+    { "lat": -6.4133878, "lon": 106.8130429 },
+    { "lat": -6.4131188, "lon": 106.8132273 },
+    { "lat": -6.4128077, "lon": 106.8133977 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283047,
+  "bounds": {
+    "minlat": -6.4188621,
+    "minlon": 106.8109646,
+    "maxlat": -6.4133799,
+    "maxlon": 106.8130909
+  },
+  "nodes": [
+    12841465711,
+    12841465709,
+    12841465702,
+    12841465800,
+    2037941343,
+    2037941342,
+    12841465667,
+    12841465659,
+    2037946554,
+    2037977478,
+    12841465684,
+    12841465621,
+    12841465618,
+    2037976846
+  ],
+  "geometry": [
+    { "lat": -6.4188621, "lon": 106.8109646 },
+    { "lat": -6.4186761, "lon": 106.8109961 },
+    { "lat": -6.4184489, "lon": 106.8110357 },
+    { "lat": -6.4182968, "lon": 106.8110912 },
+    { "lat": -6.4182594, "lon": 106.8111048 },
+    { "lat": -6.4168713, "lon": 106.8116402 },
+    { "lat": -6.4158438, "lon": 106.8120360 },
+    { "lat": -6.4150883, "lon": 106.8123282 },
+    { "lat": -6.4143323, "lon": 106.8126242 },
+    { "lat": -6.4139170, "lon": 106.8127865 },
+    { "lat": -6.4138844, "lon": 106.8128015 },
+    { "lat": -6.4137380, "lon": 106.8128687 },
+    { "lat": -6.4135876, "lon": 106.8129552 },
+    { "lat": -6.4133799, "lon": 106.8130909 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283057,
+  "bounds": {
+    "minlat": -6.4191447,
+    "minlon": 106.8108939,
+    "maxlat": -6.4131188,
+    "maxlon": 106.8132273
+  },
+  "nodes": [
+    2037963324,
+    12841465711,
+    12841465703,
+    12841465801,
+    2037941447,
+    2037941448,
+    12841465668,
+    2037947689,
+    2037947692,
+    12841465619,
+    12841465685,
+    12841465620,
+    2037976846,
+    2037977586
+  ],
+  "geometry": [
+    { "lat": -6.4191447, "lon": 106.8108939 },
+    { "lat": -6.4188621, "lon": 106.8109646 },
+    { "lat": -6.4184624, "lon": 106.8110689 },
+    { "lat": -6.4183094, "lon": 106.8111229 },
+    { "lat": -6.4182745, "lon": 106.8111352 },
+    { "lat": -6.4168845, "lon": 106.8116694 },
+    { "lat": -6.4158560, "lon": 106.8120686 },
+    { "lat": -6.4151041, "lon": 106.8123612 },
+    { "lat": -6.4143461, "lon": 106.8126581 },
+    { "lat": -6.4139240, "lon": 106.8128225 },
+    { "lat": -6.4138975, "lon": 106.8128347 },
+    { "lat": -6.4137529, "lon": 106.8129012 },
+    { "lat": -6.4133799, "lon": 106.8130909 },
+    { "lat": -6.4131188, "lon": 106.8132273 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283060,
+  "bounds": {
+    "minlat": -6.4188513,
+    "minlon": 106.8110071,
+    "maxlat": -6.4134179,
+    "maxlon": 106.8131124
+  },
+  "nodes": [
+    2037963322,
+    12841465717,
+    12841465704,
+    12841465802,
+    2037941542,
+    2037941541,
+    12841465669,
+    2037948346,
+    12841465636,
+    12841465622,
+    12841465687,
+    2037976056,
+    12841465615,
+    2037975763
+  ],
+  "geometry": [
+    { "lat": -6.4188513, "lon": 106.8110071 },
+    { "lat": -6.4186265, "lon": 106.8110626 },
+    { "lat": -6.4184711, "lon": 106.8111089 },
+    { "lat": -6.4183246, "lon": 106.8111610 },
+    { "lat": -6.4182931, "lon": 106.8111722 },
+    { "lat": -6.4169005, "lon": 106.8117138 },
+    { "lat": -6.4158735, "lon": 106.8121122 },
+    { "lat": -6.4151222, "lon": 106.8124032 },
+    { "lat": -6.4143608, "lon": 106.8126995 },
+    { "lat": -6.4139480, "lon": 106.8128631 },
+    { "lat": -6.4139145, "lon": 106.8128777 },
+    { "lat": -6.4137711, "lon": 106.8129401 },
+    { "lat": -6.4136122, "lon": 106.8130154 },
+    { "lat": -6.4134179, "lon": 106.8131124 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283080,
+  "bounds": {
+    "minlat": -6.4194141,
+    "minlon": 106.8108584,
+    "maxlat": -6.4131597,
+    "maxlon": 106.8132518
+  },
+  "nodes": [
+    2037965344,
+    12841465729,
+    12841465718,
+    2037963322,
+    12841465707,
+    12841465705,
+    12841465803,
+    2037942078,
+    2037942080,
+    12841465670,
+    2037948399,
+    12841465635,
+    12841465623,
+    12841465688,
+    2037975763,
+    12841465602
+  ],
+  "geometry": [
+    { "lat": -6.4194141, "lon": 106.8108584 },
+    { "lat": -6.4192683, "lon": 106.8109028 },
+    { "lat": -6.4191348, "lon": 106.8109363 },
+    { "lat": -6.4188513, "lon": 106.8110071 },
+    { "lat": -6.4186982, "lon": 106.8110606 },
+    { "lat": -6.4184830, "lon": 106.8111395 },
+    { "lat": -6.4183378, "lon": 106.8111942 },
+    { "lat": -6.4182994, "lon": 106.8112086 },
+    { "lat": -6.4169146, "lon": 106.8117472 },
+    { "lat": -6.4158881, "lon": 106.8121450 },
+    { "lat": -6.4151336, "lon": 106.8124352 },
+    { "lat": -6.4143797, "lon": 106.8127363 },
+    { "lat": -6.4139579, "lon": 106.8128978 },
+    { "lat": -6.4139272, "lon": 106.8129099 },
+    { "lat": -6.4134179, "lon": 106.8131124 },
+    { "lat": -6.4131597, "lon": 106.8132518 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283573,
+  "bounds": {
+    "minlat": -6.4194296,
+    "minlon": 106.8109016,
+    "maxlat": -6.4126278,
+    "maxlon": 106.8135384
+  },
+  "nodes": [
+    12841465726,
+    12841465725,
+    2037968044,
+    12841465806,
+    2037944855,
+    2037944856,
+    12841465672,
+    12841465657,
+    2037949975,
+    12841465634,
+    12841465627,
+    12841465690,
+    2037977482,
+    2037978040,
+    2037978038
+  ],
+  "geometry": [
+    { "lat": -6.4194296, "lon": 106.8109016 },
+    { "lat": -6.4191580, "lon": 106.8110073 },
+    { "lat": -6.4187427, "lon": 106.8111708 },
+    { "lat": -6.4183833, "lon": 106.8113084 },
+    { "lat": -6.4183677, "lon": 106.8113144 },
+    { "lat": -6.4169572, "lon": 106.8118567 },
+    { "lat": -6.4159308, "lon": 106.8122551 },
+    { "lat": -6.4151755, "lon": 106.8125466 },
+    { "lat": -6.4147512, "lon": 106.8127120 },
+    { "lat": -6.4144251, "lon": 106.8128399 },
+    { "lat": -6.4139992, "lon": 106.8130043 },
+    { "lat": -6.4139692, "lon": 106.8130160 },
+    { "lat": -6.4136707, "lon": 106.8131327 },
+    { "lat": -6.4129189, "lon": 106.8134261 },
+    { "lat": -6.4126278, "lon": 106.8135384 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283574,
+  "bounds": {
+    "minlat": -6.4197262,
+    "minlon": 106.8107865,
+    "maxlat": -6.4129189,
+    "maxlon": 106.8134261
+  },
+  "nodes": [
+    2037967840,
+    12841465726,
+    12841465724,
+    12841465723,
+    12841465716,
+    12841465807,
+    2037944857,
+    2037944858,
+    12841465673,
+    12841465656,
+    2037950432,
+    12841465633,
+    12841465628,
+    12841465692,
+    2037977499,
+    12841465611,
+    2037978040
+  ],
+  "geometry": [
+    { "lat": -6.4197262, "lon": 106.8107865 },
+    { "lat": -6.4194296, "lon": 106.8109016 },
+    { "lat": -6.4191667, "lon": 106.8110342 },
+    { "lat": -6.4189637, "lon": 106.8111218 },
+    { "lat": -6.4187540, "lon": 106.8112030 },
+    { "lat": -6.4183972, "lon": 106.8113432 },
+    { "lat": -6.4183766, "lon": 106.8113513 },
+    { "lat": -6.4169702, "lon": 106.8118888 },
+    { "lat": -6.4159403, "lon": 106.8122867 },
+    { "lat": -6.4151894, "lon": 106.8125791 },
+    { "lat": -6.4147642, "lon": 106.8127448 },
+    { "lat": -6.4144361, "lon": 106.8128754 },
+    { "lat": -6.4140120, "lon": 106.8130397 },
+    { "lat": -6.4139830, "lon": 106.8130510 },
+    { "lat": -6.4136851, "lon": 106.8131664 },
+    { "lat": -6.4132666, "lon": 106.8133276 },
+    { "lat": -6.4129189, "lon": 106.8134261 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283597,
+  "bounds": {
+    "minlat": -6.4194643,
+    "minlon": 106.8109204,
+    "maxlat": -6.4129061,
+    "maxlon": 106.8134632
+  },
+  "nodes": [
+    2037967757,
+    12841465721,
+    12841465722,
+    2037967756,
+    12841465809,
+    2037945098,
+    2037945097,
+    2037946156,
+    12841465655,
+    2037950572,
+    12841465632,
+    12841465651,
+    12841465693,
+    2037977500,
+    12841428898,
+    2037978041
+  ],
+  "geometry": [
+    { "lat": -6.4194643, "lon": 106.8109204 },
+    { "lat": -6.4192062, "lon": 106.8110574 },
+    { "lat": -6.4189746, "lon": 106.8111568 },
+    { "lat": -6.4187677, "lon": 106.8112371 },
+    { "lat": -6.4184102, "lon": 106.8113756 },
+    { "lat": -6.4183897, "lon": 106.8113836 },
+    { "lat": -6.4169832, "lon": 106.8119224 },
+    { "lat": -6.4159550, "lon": 106.8123212 },
+    { "lat": -6.4152011, "lon": 106.8126142 },
+    { "lat": -6.4147832, "lon": 106.8127763 },
+    { "lat": -6.4144501, "lon": 106.8129078 },
+    { "lat": -6.4140263, "lon": 106.8130748 },
+    { "lat": -6.4139973, "lon": 106.8130870 },
+    { "lat": -6.4136907, "lon": 106.8132066 },
+    { "lat": -6.4131915, "lon": 106.8133905 },
+    { "lat": -6.4129061, "lon": 106.8134632 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193283637,
+  "bounds": {
+    "minlat": -6.4197262,
+    "minlon": 106.8107865,
+    "maxlat": -6.4098107,
+    "maxlon": 106.8157857
+  },
+  "nodes": [
+    2037967840,
+    2037967757,
+    12841465728,
+    12841465720,
+    2037967593,
+    12841465713,
+    12841465810,
+    2037945607,
+    2037945608,
+    2037946192,
+    2037950676,
+    12841465649,
+    12841465630,
+    12841465629,
+    12841465694,
+    2037975691,
+    12841465612,
+    2037978176,
+    12841465604,
+    2037978041,
+    12841428899,
+    2037978038,
+    12841465879,
+    12841428891,
+    2649472644,
+    5413845177,
+    2649472645,
+    12841428870,
+    12841428869,
+    2649472646,
+    2649472647,
+    2649472648,
+    2649472649,
+    2649472650
+  ],
+  "geometry": [
+    { "lat": -6.4197262, "lon": 106.8107865 },
+    { "lat": -6.4194643, "lon": 106.8109204 },
+    { "lat": -6.4193414, "lon": 106.8109979 },
+    { "lat": -6.4192079, "lon": 106.8110973 },
+    { "lat": -6.4189995, "lon": 106.8112266 },
+    { "lat": -6.4188010, "lon": 106.8113155 },
+    { "lat": -6.4184423, "lon": 106.8114563 },
+    { "lat": -6.4184254, "lon": 106.8114630 },
+    { "lat": -6.4170160, "lon": 106.8119992 },
+    { "lat": -6.4162181, "lon": 106.8123138 },
+    { "lat": -6.4152349, "lon": 106.8126962 },
+    { "lat": -6.4148159, "lon": 106.8128562 },
+    { "lat": -6.4144846, "lon": 106.8129860 },
+    { "lat": -6.4140583, "lon": 106.8131505 },
+    { "lat": -6.4140272, "lon": 106.8131628 },
+    { "lat": -6.4137189, "lon": 106.8132845 },
+    { "lat": -6.4135118, "lon": 106.8133521 },
+    { "lat": -6.4132961, "lon": 106.8134028 },
+    { "lat": -6.4131021, "lon": 106.8134309 },
+    { "lat": -6.4129061, "lon": 106.8134632 },
+    { "lat": -6.4127657, "lon": 106.8134982 },
+    { "lat": -6.4126278, "lon": 106.8135384 },
+    { "lat": -6.4125897, "lon": 106.8135540 },
+    { "lat": -6.4125505, "lon": 106.8135700 },
+    { "lat": -6.4119859, "lon": 106.8137974 },
+    { "lat": -6.4117996, "lon": 106.8138922 },
+    { "lat": -6.4116520, "lon": 106.8139655 },
+    { "lat": -6.4114699, "lon": 106.8140638 },
+    { "lat": -6.4113336, "lon": 106.8141516 },
+    { "lat": -6.4112047, "lon": 106.8142529 },
+    { "lat": -6.4110664, "lon": 106.8143830 },
+    { "lat": -6.4106243, "lon": 106.8148779 },
+    { "lat": -6.4102452, "lon": 106.8153031 },
+    { "lat": -6.4098107, "lon": 106.8157857 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285632,
+  "bounds": {
+    "minlat": -6.4235881,
+    "minlon": 106.8096971,
+    "maxlat": -6.4209584,
+    "maxlon": 106.8105112
+  },
+  "nodes": [
+    2037968899,
+    12841465763,
+    2037968900,
+    2037968896,
+    12841465762,
+    2037971524
+  ],
+  "geometry": [
+    { "lat": -6.4235881, "lon": 106.8096971 },
+    { "lat": -6.4217794, "lon": 106.8104035 },
+    { "lat": -6.4215699, "lon": 106.8104773 },
+    { "lat": -6.4213898, "lon": 106.8105108 },
+    { "lat": -6.4212037, "lon": 106.8105112 },
+    { "lat": -6.4209584, "lon": 106.8105005 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285675,
+  "bounds": {
+    "minlat": -6.4232334,
+    "minlon": 106.8089239,
+    "maxlat": -6.4211531,
+    "maxlon": 106.8099608
+  },
+  "nodes": [
+    2037969149,
+    2037969151,
+    12841465794,
+    2037969148,
+    12841465755,
+    2037969152
+  ],
+  "geometry": [
+    { "lat": -6.4232334, "lon": 106.8089239 },
+    { "lat": -6.4220207, "lon": 106.8093960 },
+    { "lat": -6.4216296, "lon": 106.8095635 },
+    { "lat": -6.4214614, "lon": 106.8096543 },
+    { "lat": -6.4213241, "lon": 106.8097717 },
+    { "lat": -6.4211531, "lon": 106.8099608 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285687,
+  "bounds": {
+    "minlat": -6.4232521,
+    "minlon": 106.8089668,
+    "maxlat": -6.4211531,
+    "maxlon": 106.8099608
+  },
+  "nodes": [
+    2037969628,
+    2037969630,
+    12841465793,
+    2037969626,
+    12841465754,
+    2037969152
+  ],
+  "geometry": [
+    { "lat": -6.4232521, "lon": 106.8089668 },
+    { "lat": -6.4220263, "lon": 106.8094498 },
+    { "lat": -6.4216437, "lon": 106.8095958 },
+    { "lat": -6.4214800, "lon": 106.8096851 },
+    { "lat": -6.4213411, "lon": 106.8097885 },
+    { "lat": -6.4211531, "lon": 106.8099608 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285711,
+  "bounds": {
+    "minlat": -6.4222947,
+    "minlon": 106.8094131,
+    "maxlat": -6.4210026,
+    "maxlon": 106.8101181
+  },
+  "nodes": [
+    5578084188,
+    2037969975,
+    2037969972,
+    2037969971,
+    2037969634
+  ],
+  "geometry": [
+    { "lat": -6.4222947, "lon": 106.8094131 },
+    { "lat": -6.4215010, "lon": 106.8097299 },
+    { "lat": -6.4213579, "lon": 106.8098175 },
+    { "lat": -6.4211959, "lon": 106.8099546 },
+    { "lat": -6.4210026, "lon": 106.8101181 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285739,
+  "bounds": {
+    "minlat": -6.4217471,
+    "minlon": 106.8097569,
+    "maxlat": -6.4208895,
+    "maxlon": 106.8102385
+  },
+  "nodes": [
+    12841465768,
+    2037970329,
+    2037970560,
+    2037970328,
+    2037971058
+  ],
+  "geometry": [
+    { "lat": -6.4217471, "lon": 106.8097569 },
+    { "lat": -6.4215060, "lon": 106.8098525 },
+    { "lat": -6.4212702, "lon": 106.8099840 },
+    { "lat": -6.4210894, "lon": 106.8101057 },
+    { "lat": -6.4208895, "lon": 106.8102385 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285766,
+  "bounds": {
+    "minlat": -6.4235209,
+    "minlon": 106.8091541,
+    "maxlat": -6.4217805,
+    "maxlon": 106.8098426
+  },
+  "nodes": [
+    2037970559,
+    12841465769
+  ],
+  "geometry": [
+    { "lat": -6.4235209, "lon": 106.8091541 },
+    { "lat": -6.4217805, "lon": 106.8098426 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285849,
+  "bounds": {
+    "minlat": -6.4234080,
+    "minlon": 106.8094354,
+    "maxlat": -6.4218598,
+    "maxlon": 106.8100356
+  },
+  "nodes": [
+    12841465781,
+    12841465771
+  ],
+  "geometry": [
+    { "lat": -6.4234080, "lon": 106.8094354 },
+    { "lat": -6.4218598, "lon": 106.8100356 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285910,
+  "bounds": {
+    "minlat": -6.4234381,
+    "minlon": 106.8095131,
+    "maxlat": -6.4218884,
+    "maxlon": 106.8101113
+  },
+  "nodes": [
+    12841465783,
+    12841465772
+  ],
+  "geometry": [
+    { "lat": -6.4234381, "lon": 106.8095131 },
+    { "lat": -6.4218884, "lon": 106.8101113 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 193285937,
+  "bounds": {
+    "minlat": -6.4234553,
+    "minlon": 106.8095574,
+    "maxlat": -6.4219066,
+    "maxlon": 106.8101547
+  },
+  "nodes": [
+    12841465784,
+    2037971527
+  ],
+  "geometry": [
+    { "lat": -6.4234553, "lon": 106.8095574 },
+    { "lat": -6.4219066, "lon": 106.8101547 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 259515225,
+  "bounds": {
+    "minlat": -6.4930298,
+    "minlon": 106.7949506,
+    "maxlat": -6.4919584,
+    "maxlon": 106.7949930
+  },
+  "nodes": [
+    7087872133,
+    12943265083,
+    2649445541
+  ],
+  "geometry": [
+    { "lat": -6.4930298, "lon": 106.7949506 },
+    { "lat": -6.4919690, "lon": 106.7949927 },
+    { "lat": -6.4919584, "lon": 106.7949930 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 259515226,
+  "bounds": {
+    "minlat": -6.4940199,
+    "minlon": 106.7949068,
+    "maxlat": -6.4934076,
+    "maxlon": 106.7949295
+  },
+  "nodes": [
+    2649445542,
+    2649445544
+  ],
+  "geometry": [
+    { "lat": -6.4940199, "lon": 106.7949068 },
+    { "lat": -6.4934076, "lon": 106.7949295 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 259515227,
+  "bounds": {
+    "minlat": -6.4938661,
+    "minlon": 106.7950439,
+    "maxlat": -6.4919856,
+    "maxlon": 106.7951260
+  },
+  "nodes": [
+    2649445547,
+    7087872137
+  ],
+  "geometry": [
+    { "lat": -6.4919856, "lon": 106.7951260 },
+    { "lat": -6.4938661, "lon": 106.7950439 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 309655706,
+  "bounds": {
+    "minlat": -6.4235081,
+    "minlon": 106.8096750,
+    "maxlat": -6.4217865,
+    "maxlon": 106.8103734
+  },
+  "nodes": [
+    3149907346,
+    7130219169,
+    7130219168,
+    7130219167,
+    3149907346
+  ],
+  "geometry": [
+    { "lat": -6.4217865, "lon": 106.8103415 },
+    { "lat": -6.4217998, "lon": 106.8103734 },
+    { "lat": -6.4235081, "lon": 106.8097066 },
+    { "lat": -6.4234970, "lon": 106.8096750 },
+    { "lat": -6.4217865, "lon": 106.8103415 }
+  ],
+  "tags": {
+    "building": "roof",
+    "public_transport": "platform",
+    "railway": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 348942967,
+  "bounds": {
+    "minlat": -6.4551590,
+    "minlon": 106.8009903,
+    "maxlat": -6.4540379,
+    "maxlon": 106.8012128
+  },
+  "nodes": [
+    2649445582,
+    3549574264
+  ],
+  "geometry": [
+    { "lat": -6.4551590, "lon": 106.8009903 },
+    { "lat": -6.4540379, "lon": 106.8012128 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 348957148,
+  "bounds": {
+    "minlat": -6.4508258,
+    "minlon": 106.8019033,
+    "maxlat": -6.4502213,
+    "maxlon": 106.8020703
+  },
+  "nodes": [
+    3426217471,
+    3549665316,
+    7732532711
+  ],
+  "geometry": [
+    { "lat": -6.4502213, "lon": 106.8020703 },
+    { "lat": -6.4505355, "lon": 106.8019750 },
+    { "lat": -6.4508258, "lon": 106.8019033 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "30",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 495428972,
+  "bounds": {
+    "minlat": -6.4819079,
+    "minlon": 106.8003921,
+    "maxlat": -6.4818336,
+    "maxlon": 106.8004557
+  },
+  "nodes": [
+    4871760324,
+    2649445560
+  ],
+  "geometry": [
+    { "lat": -6.4818336, "lon": 106.8004557 },
+    { "lat": -6.4819079, "lon": 106.8003921 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 495428973,
+  "bounds": {
+    "minlat": -6.4818336,
+    "minlon": 106.8004557,
+    "maxlat": -6.4682956,
+    "maxlon": 106.8027690
+  },
+  "nodes": [
+    4871760326,
+    5593972482,
+    2649445575,
+    5593972480,
+    2649445574,
+    2649445573,
+    2649445572,
+    5593787675,
+    2649445571,
+    2649445570,
+    2649445569,
+    2649445568,
+    11611942220,
+    2649445567,
+    2649445566,
+    13551471327,
+    2649445565,
+    2649445564,
+    8272698081,
+    2649445563,
+    8549520424,
+    8495712018,
+    2649445562,
+    11611942222,
+    2649445561,
+    11611942223,
+    4871760324
+  ],
+  "geometry": [
+    { "lat": -6.4682956, "lon": 106.8024620 },
+    { "lat": -6.4684040, "lon": 106.8024820 },
+    { "lat": -6.4690360, "lon": 106.8025937 },
+    { "lat": -6.4694560, "lon": 106.8026566 },
+    { "lat": -6.4697964, "lon": 106.8026924 },
+    { "lat": -6.4709557, "lon": 106.8027192 },
+    { "lat": -6.4723443, "lon": 106.8027425 },
+    { "lat": -6.4730946, "lon": 106.8027507 },
+    { "lat": -6.4734556, "lon": 106.8027568 },
+    { "lat": -6.4750623, "lon": 106.8027523 },
+    { "lat": -6.4760653, "lon": 106.8027690 },
+    { "lat": -6.4765231, "lon": 106.8027353 },
+    { "lat": -6.4772765, "lon": 106.8026408 },
+    { "lat": -6.4774986, "lon": 106.8025932 },
+    { "lat": -6.4780929, "lon": 106.8024778 },
+    { "lat": -6.4781442, "lon": 106.8024600 },
+    { "lat": -6.4786819, "lon": 106.8022740 },
+    { "lat": -6.4792469, "lon": 106.8020594 },
+    { "lat": -6.4796085, "lon": 106.8019011 },
+    { "lat": -6.4799576, "lon": 106.8017439 },
+    { "lat": -6.4801441, "lon": 106.8016500 },
+    { "lat": -6.4803021, "lon": 106.8015638 },
+    { "lat": -6.4805068, "lon": 106.8014423 },
+    { "lat": -6.4807434, "lon": 106.8012919 },
+    { "lat": -6.4809817, "lon": 106.8011293 },
+    { "lat": -6.4814189, "lon": 106.8008065 },
+    { "lat": -6.4818336, "lon": 106.8004557 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 495428974,
+  "bounds": {
+    "minlat": -6.4682956,
+    "minlon": 106.8024410,
+    "maxlat": -6.4681789,
+    "maxlon": 106.8024620
+  },
+  "nodes": [
+    4871760327,
+    4871760326
+  ],
+  "geometry": [
+    { "lat": -6.4681789, "lon": 106.8024410 },
+    { "lat": -6.4682956, "lon": 106.8024620 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 495428975,
+  "bounds": {
+    "minlat": -6.4681789,
+    "minlon": 106.8007257,
+    "maxlat": -6.4548947,
+    "maxlon": 106.8024410
+  },
+  "nodes": [
+    7732532710,
+    3549574263,
+    3549574262,
+    11611942210,
+    3549574261,
+    11611942212,
+    3549574260,
+    3549574259,
+    11611942215,
+    6062600101,
+    2649445581,
+    2649445580,
+    2649445579,
+    11611942217,
+    2649445578,
+    2649445577,
+    2649445576,
+    4871760327
+  ],
+  "geometry": [
+    { "lat": -6.4548947, "lon": 106.8009887 },
+    { "lat": -6.4554317, "lon": 106.8008950 },
+    { "lat": -6.4561686, "lon": 106.8007915 },
+    { "lat": -6.4568444, "lon": 106.8007401 },
+    { "lat": -6.4577676, "lon": 106.8007257 },
+    { "lat": -6.4583193, "lon": 106.8007281 },
+    { "lat": -6.4588284, "lon": 106.8007547 },
+    { "lat": -6.4598774, "lon": 106.8008924 },
+    { "lat": -6.4605054, "lon": 106.8010074 },
+    { "lat": -6.4607649, "lon": 106.8010584 },
+    { "lat": -6.4626378, "lon": 106.8013808 },
+    { "lat": -6.4645141, "lon": 106.8017456 },
+    { "lat": -6.4653216, "lon": 106.8018998 },
+    { "lat": -6.4660803, "lon": 106.8020414 },
+    { "lat": -6.4665210, "lon": 106.8021318 },
+    { "lat": -6.4667661, "lon": 106.8021721 },
+    { "lat": -6.4679648, "lon": 106.8024022 },
+    { "lat": -6.4681789, "lon": 106.8024410 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 495428976,
+  "bounds": {
+    "minlat": -6.4819318,
+    "minlon": 106.8004294,
+    "maxlat": -6.4818555,
+    "maxlon": 106.8004995
+  },
+  "nodes": [
+    4871760329,
+    4871760328
+  ],
+  "geometry": [
+    { "lat": -6.4819318, "lon": 106.8004294 },
+    { "lat": -6.4818555, "lon": 106.8004995 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 495428977,
+  "bounds": {
+    "minlat": -6.4818555,
+    "minlon": 106.8004995,
+    "maxlat": -6.4683170,
+    "maxlon": 106.8028136
+  },
+  "nodes": [
+    4871760328,
+    204525995,
+    11611942224,
+    204525996,
+    204525997,
+    8549520425,
+    8549520423,
+    8272698082,
+    204525998,
+    11611942221,
+    204525999,
+    204526000,
+    11611942219,
+    204526002,
+    204526003,
+    11611942218,
+    5593787676,
+    204526005,
+    204526007,
+    5593972479,
+    204526008,
+    12599792498,
+    4871760330
+  ],
+  "geometry": [
+    { "lat": -6.4818555, "lon": 106.8004995 },
+    { "lat": -6.4816341, "lon": 106.8006913 },
+    { "lat": -6.4814171, "lon": 106.8008559 },
+    { "lat": -6.4809006, "lon": 106.8012389 },
+    { "lat": -6.4804561, "lon": 106.8015253 },
+    { "lat": -6.4803172, "lon": 106.8016081 },
+    { "lat": -6.4801453, "lon": 106.8016925 },
+    { "lat": -6.4796294, "lon": 106.8019408 },
+    { "lat": -6.4792490, "lon": 106.8021108 },
+    { "lat": -6.4786729, "lon": 106.8023318 },
+    { "lat": -6.4781058, "lon": 106.8025184 },
+    { "lat": -6.4772469, "lon": 106.8026853 },
+    { "lat": -6.4765213, "lon": 106.8027774 },
+    { "lat": -6.4760526, "lon": 106.8028078 },
+    { "lat": -6.4755477, "lon": 106.8028077 },
+    { "lat": -6.4750517, "lon": 106.8028029 },
+    { "lat": -6.4731010, "lon": 106.8028136 },
+    { "lat": -6.4708139, "lon": 106.8027804 },
+    { "lat": -6.4696796, "lon": 106.8027375 },
+    { "lat": -6.4694295, "lon": 106.8027074 },
+    { "lat": -6.4685246, "lon": 106.8025434 },
+    { "lat": -6.4683966, "lon": 106.8025201 },
+    { "lat": -6.4683170, "lon": 106.8025033 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 495428978,
+  "bounds": {
+    "minlat": -6.4683170,
+    "minlon": 106.8024728,
+    "maxlat": -6.4681524,
+    "maxlon": 106.8025033
+  },
+  "nodes": [
+    4871760330,
+    4871760331
+  ],
+  "geometry": [
+    { "lat": -6.4683170, "lon": 106.8025033 },
+    { "lat": -6.4681524, "lon": 106.8024728 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 495428979,
+  "bounds": {
+    "minlat": -6.4476487,
+    "minlon": 106.8027309,
+    "maxlat": -6.4126634,
+    "maxlon": 106.8154970
+  },
+  "nodes": [
+    204526025,
+    11178100489,
+    204526027,
+    5544156290,
+    204526029,
+    5647255566,
+    10119775731,
+    204526030,
+    6777659606,
+    3549665313,
+    204526033,
+    3549665311,
+    204526035,
+    5546829290,
+    3549665310,
+    204526037,
+    5498048345,
+    10119726537,
+    5594277963,
+    10119229160,
+    5641006812,
+    8076406395,
+    204526041,
+    10119597582,
+    204526042,
+    204526044,
+    10119229158,
+    1741633610,
+    1641249959,
+    6595534663,
+    1741633612,
+    204537451,
+    7132603154
+  ],
+  "geometry": [
+    { "lat": -6.4476487, "lon": 106.8027309 },
+    { "lat": -6.4467309, "lon": 106.8030524 },
+    { "lat": -6.4464173, "lon": 106.8031837 },
+    { "lat": -6.4433307, "lon": 106.8046483 },
+    { "lat": -6.4419371, "lon": 106.8053110 },
+    { "lat": -6.4411855, "lon": 106.8056657 },
+    { "lat": -6.4401778, "lon": 106.8061310 },
+    { "lat": -6.4398408, "lon": 106.8062933 },
+    { "lat": -6.4375863, "lon": 106.8073798 },
+    { "lat": -6.4371854, "lon": 106.8075706 },
+    { "lat": -6.4366604, "lon": 106.8078107 },
+    { "lat": -6.4358101, "lon": 106.8082023 },
+    { "lat": -6.4355356, "lon": 106.8083095 },
+    { "lat": -6.4340301, "lon": 106.8088433 },
+    { "lat": -6.4317525, "lon": 106.8096443 },
+    { "lat": -6.4309371, "lon": 106.8099330 },
+    { "lat": -6.4293954, "lon": 106.8104448 },
+    { "lat": -6.4277096, "lon": 106.8110457 },
+    { "lat": -6.4269906, "lon": 106.8112873 },
+    { "lat": -6.4261144, "lon": 106.8115718 },
+    { "lat": -6.4244742, "lon": 106.8121435 },
+    { "lat": -6.4227038, "lon": 106.8127636 },
+    { "lat": -6.4218082, "lon": 106.8130563 },
+    { "lat": -6.4202733, "lon": 106.8136193 },
+    { "lat": -6.4201008, "lon": 106.8136777 },
+    { "lat": -6.4184119, "lon": 106.8142404 },
+    { "lat": -6.4183175, "lon": 106.8142656 },
+    { "lat": -6.4178687, "lon": 106.8143862 },
+    { "lat": -6.4163167, "lon": 106.8147265 },
+    { "lat": -6.4151288, "lon": 106.8149769 },
+    { "lat": -6.4143995, "lon": 106.8151306 },
+    { "lat": -6.4135315, "lon": 106.8153148 },
+    { "lat": -6.4126634, "lon": 106.8154970 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 510151042,
+  "bounds": {
+    "minlat": -6.3924182,
+    "minlon": 106.8212142,
+    "maxlat": -6.3903804,
+    "maxlon": 106.8220949
+  },
+  "nodes": [
+    4992176749,
+    14394763390,
+    14394763389,
+    4992176747,
+    4992176758,
+    4992176749
+  ],
+  "geometry": [
+    { "lat": -6.3903804, "lon": 106.8220680 },
+    { "lat": -6.3903916, "lon": 106.8220949 },
+    { "lat": -6.3924182, "lon": 106.8212415 },
+    { "lat": -6.3924068, "lon": 106.8212142 },
+    { "lat": -6.3911522, "lon": 106.8217428 },
+    { "lat": -6.3903804, "lon": 106.8220680 }
+  ],
+  "tags": {
+    "access": "customers",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 510151046,
+  "bounds": {
+    "minlat": -6.3923388,
+    "minlon": 106.8210379,
+    "maxlat": -6.3903114,
+    "maxlon": 106.8219302
+  },
+  "nodes": [
+    4992176752,
+    14394763392,
+    14394763391,
+    4992176750,
+    4992176757,
+    4992176752
+  ],
+  "geometry": [
+    { "lat": -6.3903114, "lon": 106.8218964 },
+    { "lat": -6.3903257, "lon": 106.8219302 },
+    { "lat": -6.3923388, "lon": 106.8210721 },
+    { "lat": -6.3923244, "lon": 106.8210379 },
+    { "lat": -6.3910789, "lon": 106.8215691 },
+    { "lat": -6.3903114, "lon": 106.8218964 }
+  ],
+  "tags": {
+    "access": "customers",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "3",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 510151050,
+  "bounds": {
+    "minlat": -6.3919217,
+    "minlon": 106.8213063,
+    "maxlat": -6.3904288,
+    "maxlon": 106.8219673
+  },
+  "nodes": [
+    4992176753,
+    4992176755,
+    14394763393,
+    14394763394,
+    4992176753
+  ],
+  "geometry": [
+    { "lat": -6.3919036, "lon": 106.8213063 },
+    { "lat": -6.3904288, "lon": 106.8219234 },
+    { "lat": -6.3904469, "lon": 106.8219673 },
+    { "lat": -6.3919217, "lon": 106.8213499 },
+    { "lat": -6.3919036, "lon": 106.8213063 }
+  ],
+  "tags": {
+    "access": "customers",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2;3",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 561417806,
+  "bounds": {
+    "minlat": -6.4681524,
+    "minlon": 106.8007634,
+    "maxlat": -6.4551590,
+    "maxlon": 106.8024728
+  },
+  "nodes": [
+    4871760331,
+    11611942216,
+    1694094662,
+    6062600100,
+    204526012,
+    11611942214,
+    204526015,
+    11611942213,
+    204526016,
+    11611942211,
+    204526018,
+    2649445582
+  ],
+  "geometry": [
+    { "lat": -6.4681524, "lon": 106.8024728 },
+    { "lat": -6.4660598, "lon": 106.8020768 },
+    { "lat": -6.4617089, "lon": 106.8012562 },
+    { "lat": -6.4607677, "lon": 106.8010952 },
+    { "lat": -6.4605179, "lon": 106.8010484 },
+    { "lat": -6.4598556, "lon": 106.8009400 },
+    { "lat": -6.4588144, "lon": 106.8007976 },
+    { "lat": -6.4583269, "lon": 106.8007726 },
+    { "lat": -6.4577567, "lon": 106.8007634 },
+    { "lat": -6.4568446, "lon": 106.8007868 },
+    { "lat": -6.4561658, "lon": 106.8008375 },
+    { "lat": -6.4551590, "lon": 106.8009903 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 561417810,
+  "bounds": {
+    "minlat": -6.4524795,
+    "minlon": 106.8015488,
+    "maxlat": -6.4523660,
+    "maxlon": 106.8015754
+  },
+  "nodes": [
+    5413600927,
+    5413600925
+  ],
+  "geometry": [
+    { "lat": -6.4523660, "lon": 106.8015754 },
+    { "lat": -6.4524795, "lon": 106.8015488 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 561417815,
+  "bounds": {
+    "minlat": -6.4524863,
+    "minlon": 106.8015835,
+    "maxlat": -6.4523664,
+    "maxlon": 106.8016103
+  },
+  "nodes": [
+    3426217474,
+    5413600926
+  ],
+  "geometry": [
+    { "lat": -6.4524863, "lon": 106.8015835 },
+    { "lat": -6.4523664, "lon": 106.8016103 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 561417817,
+  "bounds": {
+    "minlat": -6.4517452,
+    "minlon": 106.8017506,
+    "maxlat": -6.4502213,
+    "maxlon": 106.8020703
+  },
+  "nodes": [
+    12617728841,
+    3426217473,
+    5544156286,
+    12617728840,
+    3426217471
+  ],
+  "geometry": [
+    { "lat": -6.4517452, "lon": 106.8017506 },
+    { "lat": -6.4513740, "lon": 106.8018351 },
+    { "lat": -6.4505210, "lon": 106.8020084 },
+    { "lat": -6.4504242, "lon": 106.8020273 },
+    { "lat": -6.4502213, "lon": 106.8020703 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "50",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 578304793,
+  "bounds": {
+    "minlat": -6.4217805,
+    "minlon": 106.8098426,
+    "maxlat": -6.4208895,
+    "maxlon": 106.8102385
+  },
+  "nodes": [
+    12841465769,
+    12841465756,
+    2037971058
+  ],
+  "geometry": [
+    { "lat": -6.4217805, "lon": 106.8098426 },
+    { "lat": -6.4212882, "lon": 106.8100349 },
+    { "lat": -6.4208895, "lon": 106.8102385 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 578304794,
+  "bounds": {
+    "minlat": -6.4234974,
+    "minlon": 106.8090810,
+    "maxlat": -6.4217471,
+    "maxlon": 106.8097569
+  },
+  "nodes": [
+    2037970326,
+    12841465768
+  ],
+  "geometry": [
+    { "lat": -6.4234974, "lon": 106.8090810 },
+    { "lat": -6.4217471, "lon": 106.8097569 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 578304795,
+  "bounds": {
+    "minlat": -6.4218389,
+    "minlon": 106.8099923,
+    "maxlat": -6.4208738,
+    "maxlon": 106.8103589
+  },
+  "nodes": [
+    12841465770,
+    12841465757,
+    12841465760,
+    12841465752
+  ],
+  "geometry": [
+    { "lat": -6.4218389, "lon": 106.8099923 },
+    { "lat": -6.4213498, "lon": 106.8101843 },
+    { "lat": -6.4210914, "lon": 106.8102861 },
+    { "lat": -6.4208738, "lon": 106.8103589 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 578304796,
+  "bounds": {
+    "minlat": -6.4235633,
+    "minlon": 106.8096330,
+    "maxlat": -6.4209584,
+    "maxlon": 106.8105005
+  },
+  "nodes": [
+    12841465778,
+    12841465766,
+    12841465765,
+    12841465764,
+    12841465744,
+    12841465761,
+    2037971524
+  ],
+  "geometry": [
+    { "lat": -6.4235633, "lon": 106.8096330 },
+    { "lat": -6.4220523, "lon": 106.8102206 },
+    { "lat": -6.4217545, "lon": 106.8103354 },
+    { "lat": -6.4215438, "lon": 106.8104189 },
+    { "lat": -6.4213828, "lon": 106.8104653 },
+    { "lat": -6.4212043, "lon": 106.8104871 },
+    { "lat": -6.4209584, "lon": 106.8105005 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 578304797,
+  "bounds": {
+    "minlat": -6.4219066,
+    "minlon": 106.8101547,
+    "maxlat": -6.4207650,
+    "maxlon": 106.8104609
+  },
+  "nodes": [
+    2037971527,
+    12841465767,
+    12841465774,
+    12841465776,
+    12841465742,
+    12841465739
+  ],
+  "geometry": [
+    { "lat": -6.4219066, "lon": 106.8101547 },
+    { "lat": -6.4216619, "lon": 106.8102524 },
+    { "lat": -6.4214101, "lon": 106.8103448 },
+    { "lat": -6.4212771, "lon": 106.8103804 },
+    { "lat": -6.4211415, "lon": 106.8104063 },
+    { "lat": -6.4207650, "lon": 106.8104609 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 578304798,
+  "bounds": {
+    "minlat": -6.4218884,
+    "minlon": 106.8101113,
+    "maxlat": -6.4207650,
+    "maxlon": 106.8104609
+  },
+  "nodes": [
+    12841465772,
+    12841465773,
+    12841465775,
+    12841465777,
+    12841465743,
+    12841465739
+  ],
+  "geometry": [
+    { "lat": -6.4218884, "lon": 106.8101113 },
+    { "lat": -6.4216436, "lon": 106.8102049 },
+    { "lat": -6.4213963, "lon": 106.8102958 },
+    { "lat": -6.4212655, "lon": 106.8103369 },
+    { "lat": -6.4211260, "lon": 106.8103699 },
+    { "lat": -6.4207650, "lon": 106.8104609 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 578304799,
+  "bounds": {
+    "minlat": -6.4233906,
+    "minlon": 106.8093906,
+    "maxlat": -6.4218389,
+    "maxlon": 106.8099923
+  },
+  "nodes": [
+    12841465770,
+    12841465782
+  ],
+  "geometry": [
+    { "lat": -6.4218389, "lon": 106.8099923 },
+    { "lat": -6.4233906, "lon": 106.8093906 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 583457906,
+  "bounds": {
+    "minlat": -6.4226852,
+    "minlon": 106.8092640,
+    "maxlat": -6.4222947,
+    "maxlon": 106.8094131
+  },
+  "nodes": [
+    5578084187,
+    5578084188
+  ],
+  "geometry": [
+    { "lat": -6.4226852, "lon": 106.8092640 },
+    { "lat": -6.4222947, "lon": 106.8094131 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 583457907,
+  "bounds": {
+    "minlat": -6.4234938,
+    "minlon": 106.8089589,
+    "maxlat": -6.4226852,
+    "maxlon": 106.8092640
+  },
+  "nodes": [
+    2037969973,
+    5578084187
+  ],
+  "geometry": [
+    { "lat": -6.4234938, "lon": 106.8089589 },
+    { "lat": -6.4226852, "lon": 106.8092640 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 596619923,
+  "bounds": {
+    "minlat": -6.4548947,
+    "minlon": 106.8009887,
+    "maxlat": -6.4532216,
+    "maxlon": 106.8013741
+  },
+  "nodes": [
+    11611942201,
+    204526020,
+    7732532710
+  ],
+  "geometry": [
+    { "lat": -6.4532216, "lon": 106.8013741 },
+    { "lat": -6.4544773, "lon": 106.8010775 },
+    { "lat": -6.4548947, "lon": 106.8009887 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 596624914,
+  "bounds": {
+    "minlat": -6.4536241,
+    "minlon": 106.8013130,
+    "maxlat": -6.4528004,
+    "maxlon": 106.8015088
+  },
+  "nodes": [
+    11611942202,
+    13097731012
+  ],
+  "geometry": [
+    { "lat": -6.4536241, "lon": 106.8013130 },
+    { "lat": -6.4528004, "lon": 106.8015088 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 758888084,
+  "bounds": {
+    "minlat": -6.4934076,
+    "minlon": 106.7949295,
+    "maxlat": -6.4930298,
+    "maxlon": 106.7949506
+  },
+  "nodes": [
+    2649445544,
+    3447858074,
+    7087872133
+  ],
+  "geometry": [
+    { "lat": -6.4934076, "lon": 106.7949295 },
+    { "lat": -6.4931003, "lon": 106.7949478 },
+    { "lat": -6.4930298, "lon": 106.7949506 }
+  ],
+  "tags": {
+    "covered": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 763305251,
+  "bounds": {
+    "minlat": -6.4126634,
+    "minlon": 106.8154970,
+    "maxlat": -6.4125686,
+    "maxlon": 106.8155183
+  },
+  "nodes": [
+    7132603154,
+    2649460261
+  ],
+  "geometry": [
+    { "lat": -6.4126634, "lon": 106.8154970 },
+    { "lat": -6.4125686, "lon": 106.8155183 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 763305252,
+  "bounds": {
+    "minlat": -6.4125686,
+    "minlon": 106.8155183,
+    "maxlat": -6.4078619,
+    "maxlon": 106.8165182
+  },
+  "nodes": [
+    2649460261,
+    2649460262,
+    2649460263,
+    2649460264,
+    12114498775,
+    2649460265,
+    2649460266,
+    2649472652,
+    2649460267
+  ],
+  "geometry": [
+    { "lat": -6.4125686, "lon": 106.8155183 },
+    { "lat": -6.4117705, "lon": 106.8156992 },
+    { "lat": -6.4109842, "lon": 106.8158736 },
+    { "lat": -6.4102794, "lon": 106.8160058 },
+    { "lat": -6.4098294, "lon": 106.8161019 },
+    { "lat": -6.4097333, "lon": 106.8161218 },
+    { "lat": -6.4090304, "lon": 106.8162732 },
+    { "lat": -6.4088385, "lon": 106.8163123 },
+    { "lat": -6.4078619, "lon": 106.8165182 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 828291253,
+  "bounds": {
+    "minlat": -6.4508258,
+    "minlon": 106.8019033,
+    "maxlat": -6.4469163,
+    "maxlon": 106.8029265
+  },
+  "nodes": [
+    11178100492,
+    11178100491,
+    3549665315,
+    11611942199,
+    7801985487,
+    12617728842,
+    5544156287,
+    7732532711
+  ],
+  "geometry": [
+    { "lat": -6.4469163, "lon": 106.8029265 },
+    { "lat": -6.4471959, "lon": 106.8028191 },
+    { "lat": -6.4478169, "lon": 106.8026049 },
+    { "lat": -6.4490406, "lon": 106.8022907 },
+    { "lat": -6.4500288, "lon": 106.8020558 },
+    { "lat": -6.4504143, "lon": 106.8019797 },
+    { "lat": -6.4505475, "lon": 106.8019534 },
+    { "lat": -6.4508258, "lon": 106.8019033 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 901862700,
+  "bounds": {
+    "minlat": -6.5138634,
+    "minlon": 106.7949248,
+    "maxlat": -6.4947572,
+    "maxlon": 106.7967888
+  },
+  "nodes": [
+    12141875866,
+    11611942228,
+    2649445528,
+    2649445527,
+    2649445526,
+    2649445525,
+    2649445524,
+    2649445523,
+    2649445522,
+    2649445521,
+    5391457909,
+    5391457910,
+    2649445520,
+    2649445519,
+    2649445518,
+    2649445517,
+    8377427356,
+    2649445516,
+    2649445515,
+    11612111662,
+    2649445514,
+    2649445513,
+    2649445512,
+    2649445511,
+    5668195649,
+    2649445509,
+    2649445508,
+    11612111667,
+    10054750908
+  ],
+  "geometry": [
+    { "lat": -6.4947572, "lon": 106.7949342 },
+    { "lat": -6.4949798, "lon": 106.7949267 },
+    { "lat": -6.4952862, "lon": 106.7949248 },
+    { "lat": -6.4956782, "lon": 106.7949327 },
+    { "lat": -6.4960136, "lon": 106.7949555 },
+    { "lat": -6.4973610, "lon": 106.7951086 },
+    { "lat": -6.4981717, "lon": 106.7951853 },
+    { "lat": -6.4994941, "lon": 106.7953208 },
+    { "lat": -6.5005013, "lon": 106.7954102 },
+    { "lat": -6.5008805, "lon": 106.7954400 },
+    { "lat": -6.5014361, "lon": 106.7954839 },
+    { "lat": -6.5016620, "lon": 106.7955087 },
+    { "lat": -6.5020211, "lon": 106.7955355 },
+    { "lat": -6.5027113, "lon": 106.7956046 },
+    { "lat": -6.5035298, "lon": 106.7956512 },
+    { "lat": -6.5049247, "lon": 106.7956967 },
+    { "lat": -6.5051114, "lon": 106.7956972 },
+    { "lat": -6.5056647, "lon": 106.7957244 },
+    { "lat": -6.5061514, "lon": 106.7957614 },
+    { "lat": -6.5064833, "lon": 106.7957968 },
+    { "lat": -6.5066972, "lon": 106.7958230 },
+    { "lat": -6.5080717, "lon": 106.7961227 },
+    { "lat": -6.5093023, "lon": 106.7964063 },
+    { "lat": -6.5102116, "lon": 106.7965973 },
+    { "lat": -6.5107142, "lon": 106.7966967 },
+    { "lat": -6.5113637, "lon": 106.7967790 },
+    { "lat": -6.5119558, "lon": 106.7967888 },
+    { "lat": -6.5125170, "lon": 106.7967371 },
+    { "lat": -6.5138634, "lon": 106.7965558 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1107549480,
+  "bounds": {
+    "minlat": -6.3894076,
+    "minlon": 106.8223772,
+    "maxlat": -6.3755294,
+    "maxlon": 106.8299069
+  },
+  "nodes": [
+    10133857575,
+    2037912749,
+    13141328299,
+    13141328296,
+    2037912753,
+    2037912755,
+    2037912754,
+    2037912748,
+    2477163149,
+    2037912012,
+    6618389975,
+    2037912016,
+    2037912015,
+    2037912013,
+    13075809888,
+    2037912017,
+    13141370301,
+    13077390992,
+    11611869553
+  ],
+  "geometry": [
+    { "lat": -6.3755294, "lon": 106.8299069 },
+    { "lat": -6.3759079, "lon": 106.8297988 },
+    { "lat": -6.3786399, "lon": 106.8289062 },
+    { "lat": -6.3795915, "lon": 106.8285991 },
+    { "lat": -6.3799630, "lon": 106.8284556 },
+    { "lat": -6.3805760, "lon": 106.8281782 },
+    { "lat": -6.3811278, "lon": 106.8278805 },
+    { "lat": -6.3816853, "lon": 106.8275488 },
+    { "lat": -6.3822918, "lon": 106.8271226 },
+    { "lat": -6.3832054, "lon": 106.8264447 },
+    { "lat": -6.3833795, "lon": 106.8262979 },
+    { "lat": -6.3837698, "lon": 106.8259562 },
+    { "lat": -6.3850486, "lon": 106.8247793 },
+    { "lat": -6.3857087, "lon": 106.8242524 },
+    { "lat": -6.3861853, "lon": 106.8239325 },
+    { "lat": -6.3868398, "lon": 106.8235475 },
+    { "lat": -6.3874676, "lon": 106.8232360 },
+    { "lat": -6.3886740, "lon": 106.8227152 },
+    { "lat": -6.3894076, "lon": 106.8223772 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1107549481,
+  "bounds": {
+    "minlat": -6.3892463,
+    "minlon": 106.8225159,
+    "maxlat": -6.3755455,
+    "maxlon": 106.8299545
+  },
+  "nodes": [
+    2649472657,
+    13077390993,
+    7732525331,
+    7732525332,
+    13075809889,
+    7732525334,
+    7732525336,
+    7732525337,
+    7732525338,
+    7732525339,
+    7732525340,
+    7732525341,
+    7732525342,
+    13141328300,
+    7732525343,
+    13141328297,
+    11611869551,
+    7732525345,
+    10133857576
+  ],
+  "geometry": [
+    { "lat": -6.3892463, "lon": 106.8225159 },
+    { "lat": -6.3886924, "lon": 106.8227489 },
+    { "lat": -6.3874810, "lon": 106.8232624 },
+    { "lat": -6.3868561, "lon": 106.8235770 },
+    { "lat": -6.3862037, "lon": 106.8239725 },
+    { "lat": -6.3857204, "lon": 106.8242847 },
+    { "lat": -6.3850660, "lon": 106.8248034 },
+    { "lat": -6.3838102, "lon": 106.8259656 },
+    { "lat": -6.3833938, "lon": 106.8263346 },
+    { "lat": -6.3832318, "lon": 106.8264771 },
+    { "lat": -6.3823077, "lon": 106.8271548 },
+    { "lat": -6.3816964, "lon": 106.8275898 },
+    { "lat": -6.3811427, "lon": 106.8279314 },
+    { "lat": -6.3805944, "lon": 106.8282156 },
+    { "lat": -6.3799731, "lon": 106.8284926 },
+    { "lat": -6.3795915, "lon": 106.8286353 },
+    { "lat": -6.3786494, "lon": 106.8289357 },
+    { "lat": -6.3759145, "lon": 106.8298387 },
+    { "lat": -6.3755455, "lon": 106.8299545 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1206305903,
+  "bounds": {
+    "minlat": -6.4500904,
+    "minlon": 106.8021244,
+    "maxlat": -6.4479647,
+    "maxlon": 106.8026825
+  },
+  "nodes": [
+    11178100484,
+    11178100483,
+    11611942200
+  ],
+  "geometry": [
+    { "lat": -6.4500904, "lon": 106.8021244 },
+    { "lat": -6.4489688, "lon": 106.8023975 },
+    { "lat": -6.4479647, "lon": 106.8026825 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1206305904,
+  "bounds": {
+    "minlat": -6.4499758,
+    "minlon": 106.8020238,
+    "maxlat": -6.4481994,
+    "maxlon": 106.8024650
+  },
+  "nodes": [
+    11178100487,
+    11178100485,
+    11178100486
+  ],
+  "geometry": [
+    { "lat": -6.4481994, "lon": 106.8024650 },
+    { "lat": -6.4490789, "lon": 106.8022344 },
+    { "lat": -6.4499758, "lon": 106.8020238 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1206305905,
+  "bounds": {
+    "minlat": -6.4476487,
+    "minlon": 106.8027309,
+    "maxlat": -6.4469163,
+    "maxlon": 106.8029265
+  },
+  "nodes": [
+    11178100492,
+    11178100490,
+    204526025
+  ],
+  "geometry": [
+    { "lat": -6.4469163, "lon": 106.8029265 },
+    { "lat": -6.4471853, "lon": 106.8028513 },
+    { "lat": -6.4476487, "lon": 106.8027309 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297309,
+  "bounds": {
+    "minlat": -6.3900605,
+    "minlon": 106.8221411,
+    "maxlat": -6.3894076,
+    "maxlon": 106.8223772
+  },
+  "nodes": [
+    11611869553,
+    11611869554
+  ],
+  "geometry": [
+    { "lat": -6.3894076, "lon": 106.8223772 },
+    { "lat": -6.3900605, "lon": 106.8221411 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297310,
+  "bounds": {
+    "minlat": -6.3900605,
+    "minlon": 106.8221411,
+    "maxlat": -6.3892463,
+    "maxlon": 106.8225159
+  },
+  "nodes": [
+    11611869554,
+    2649472657
+  ],
+  "geometry": [
+    { "lat": -6.3900605, "lon": 106.8221411 },
+    { "lat": -6.3892463, "lon": 106.8225159 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297311,
+  "bounds": {
+    "minlat": -6.3928255,
+    "minlon": 106.8209852,
+    "maxlat": -6.3900605,
+    "maxlon": 106.8221411
+  },
+  "nodes": [
+    11611869558,
+    10067186916,
+    11611869556,
+    5421536907,
+    11611869554
+  ],
+  "geometry": [
+    { "lat": -6.3928255, "lon": 106.8209852 },
+    { "lat": -6.3919249, "lon": 106.8213674 },
+    { "lat": -6.3903627, "lon": 106.8220175 },
+    { "lat": -6.3902700, "lon": 106.8220550 },
+    { "lat": -6.3900605, "lon": 106.8221411 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "railway:track_ref": "2",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297312,
+  "bounds": {
+    "minlat": -6.3933137,
+    "minlon": 106.8208162,
+    "maxlat": -6.3928255,
+    "maxlon": 106.8209852
+  },
+  "nodes": [
+    11611869558,
+    11611869561
+  ],
+  "geometry": [
+    { "lat": -6.3928255, "lon": 106.8209852 },
+    { "lat": -6.3933137, "lon": 106.8208162 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297313,
+  "bounds": {
+    "minlat": -6.3940654,
+    "minlon": 106.8204279,
+    "maxlat": -6.3928255,
+    "maxlon": 106.8209852
+  },
+  "nodes": [
+    11611869564,
+    11611869562,
+    11611869558
+  ],
+  "geometry": [
+    { "lat": -6.3940654, "lon": 106.8204279 },
+    { "lat": -6.3932867, "lon": 106.8207892 },
+    { "lat": -6.3928255, "lon": 106.8209852 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "siding",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297315,
+  "bounds": {
+    "minlat": -6.4125589,
+    "minlon": 106.8154811,
+    "maxlat": -6.4066057,
+    "maxlon": 106.8166772
+  },
+  "nodes": [
+    2649460277,
+    11611942172,
+    2037880860,
+    2037923390,
+    2649460268,
+    2037923391,
+    2037923389,
+    12114498776,
+    2037926650,
+    2037926653,
+    2037926652,
+    2037926649,
+    2037926651,
+    2037930058
+  ],
+  "geometry": [
+    { "lat": -6.4066057, "lon": 106.8166772 },
+    { "lat": -6.4068207, "lon": 106.8166417 },
+    { "lat": -6.4074056, "lon": 106.8165535 },
+    { "lat": -6.4084267, "lon": 106.8163451 },
+    { "lat": -6.4085281, "lon": 106.8163242 },
+    { "lat": -6.4091003, "lon": 106.8162077 },
+    { "lat": -6.4095940, "lon": 106.8161025 },
+    { "lat": -6.4098211, "lon": 106.8160580 },
+    { "lat": -6.4102891, "lon": 106.8159653 },
+    { "lat": -6.4107653, "lon": 106.8158708 },
+    { "lat": -6.4116861, "lon": 106.8156690 },
+    { "lat": -6.4120326, "lon": 106.8155995 },
+    { "lat": -6.4124594, "lon": 106.8155056 },
+    { "lat": -6.4125589, "lon": 106.8154811 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297316,
+  "bounds": {
+    "minlat": -6.4055682,
+    "minlon": 106.8169463,
+    "maxlat": -6.4024394,
+    "maxlon": 106.8176077
+  },
+  "nodes": [
+    11611942180,
+    11611942181,
+    11611942185,
+    11611942186
+  ],
+  "geometry": [
+    { "lat": -6.4024394, "lon": 106.8176077 },
+    { "lat": -6.4028253, "lon": 106.8175264 },
+    { "lat": -6.4050534, "lon": 106.8170658 },
+    { "lat": -6.4055682, "lon": 106.8169463 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "operator": "Kereta Api Indonesia",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:track_ref": "2",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297317,
+  "bounds": {
+    "minlat": -6.4055715,
+    "minlon": 106.8169029,
+    "maxlat": -6.4024239,
+    "maxlon": 106.8175720
+  },
+  "nodes": [
+    11611942192,
+    1642327163,
+    2037880867,
+    11611942183
+  ],
+  "geometry": [
+    { "lat": -6.4055715, "lon": 106.8169029 },
+    { "lat": -6.4050523, "lon": 106.8170209 },
+    { "lat": -6.4028127, "lon": 106.8174911 },
+    { "lat": -6.4024239, "lon": 106.8175720 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "operator": "Kereta Api Indonesia",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:track_ref": "3",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297318,
+  "bounds": {
+    "minlat": -6.4024239,
+    "minlon": 106.8175720,
+    "maxlat": -6.4020532,
+    "maxlon": 106.8176918
+  },
+  "nodes": [
+    11611942182,
+    11611942184,
+    11611942183
+  ],
+  "geometry": [
+    { "lat": -6.4020532, "lon": 106.8176918 },
+    { "lat": -6.4022492, "lon": 106.8176284 },
+    { "lat": -6.4024239, "lon": 106.8175720 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297319,
+  "bounds": {
+    "minlat": -6.4024394,
+    "minlon": 106.8176077,
+    "maxlat": -6.4020466,
+    "maxlon": 106.8176505
+  },
+  "nodes": [
+    11611942170,
+    11611942184,
+    11611942180
+  ],
+  "geometry": [
+    { "lat": -6.4020466, "lon": 106.8176505 },
+    { "lat": -6.4022492, "lon": 106.8176284 },
+    { "lat": -6.4024394, "lon": 106.8176077 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297320,
+  "bounds": {
+    "minlat": -6.4058837,
+    "minlon": 106.8168320,
+    "maxlat": -6.4055682,
+    "maxlon": 106.8169463
+  },
+  "nodes": [
+    11611942171,
+    11611942194,
+    11611942186
+  ],
+  "geometry": [
+    { "lat": -6.4058837, "lon": 106.8168320 },
+    { "lat": -6.4057305, "lon": 106.8168875 },
+    { "lat": -6.4055682, "lon": 106.8169463 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297321,
+  "bounds": {
+    "minlat": -6.4058891,
+    "minlon": 106.8168721,
+    "maxlat": -6.4055715,
+    "maxlon": 106.8169029
+  },
+  "nodes": [
+    11611942192,
+    11611942194,
+    11611942193
+  ],
+  "geometry": [
+    { "lat": -6.4055715, "lon": 106.8169029 },
+    { "lat": -6.4057305, "lon": 106.8168875 },
+    { "lat": -6.4058891, "lon": 106.8168721 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297322,
+  "bounds": {
+    "minlat": -6.4084267,
+    "minlon": 106.8163451,
+    "maxlat": -6.4078619,
+    "maxlon": 106.8165182
+  },
+  "nodes": [
+    2649460267,
+    2037923390
+  ],
+  "geometry": [
+    { "lat": -6.4078619, "lon": 106.8165182 },
+    { "lat": -6.4084267, "lon": 106.8163451 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297323,
+  "bounds": {
+    "minlat": -6.4090131,
+    "minlon": 106.8161779,
+    "maxlat": -6.4075631,
+    "maxlon": 106.8164666
+  },
+  "nodes": [
+    11611942197,
+    11611942198,
+    12841428890
+  ],
+  "geometry": [
+    { "lat": -6.4090131, "lon": 106.8161779 },
+    { "lat": -6.4081038, "lon": 106.8163742 },
+    { "lat": -6.4075631, "lon": 106.8164666 }
+  ],
+  "tags": {
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297324,
+  "bounds": {
+    "minlat": -6.4536241,
+    "minlon": 106.8013130,
+    "maxlat": -6.4532216,
+    "maxlon": 106.8013741
+  },
+  "nodes": [
+    11611942201,
+    11611942202
+  ],
+  "geometry": [
+    { "lat": -6.4532216, "lon": 106.8013741 },
+    { "lat": -6.4536241, "lon": 106.8013130 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "gauge": "1067",
+    "maxspeed": "30",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297325,
+  "bounds": {
+    "minlat": -6.4540379,
+    "minlon": 106.8012128,
+    "maxlat": -6.4536241,
+    "maxlon": 106.8013130
+  },
+  "nodes": [
+    3549574264,
+    11611942202
+  ],
+  "geometry": [
+    { "lat": -6.4540379, "lon": 106.8012128 },
+    { "lat": -6.4536241, "lon": 106.8013130 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1249297326,
+  "bounds": {
+    "minlat": -6.4532216,
+    "minlon": 106.8013741,
+    "maxlat": -6.4524795,
+    "maxlon": 106.8015488
+  },
+  "nodes": [
+    5413600925,
+    13097731013,
+    11611942201
+  ],
+  "geometry": [
+    { "lat": -6.4524795, "lon": 106.8015488 },
+    { "lat": -6.4527881, "lon": 106.8014762 },
+    { "lat": -6.4532216, "lon": 106.8013741 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1281222559,
+  "bounds": {
+    "minlat": -6.4609362,
+    "minlon": 106.8224476,
+    "maxlat": -6.4607018,
+    "maxlon": 106.8245860
+  },
+  "nodes": [
+    11891806696,
+    11891788737
+  ],
+  "geometry": [
+    { "lat": -6.4609362, "lon": 106.8224476 },
+    { "lat": -6.4607018, "lon": 106.8245860 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751008,
+  "bounds": {
+    "minlat": -6.4010124,
+    "minlon": 106.8178768,
+    "maxlat": -6.3940654,
+    "maxlon": 106.8204279
+  },
+  "nodes": [
+    11611869564,
+    13141328295,
+    11611869566,
+    11611869567,
+    2037880863,
+    11611869568,
+    2037880858
+  ],
+  "geometry": [
+    { "lat": -6.3940654, "lon": 106.8204279 },
+    { "lat": -6.3947319, "lon": 106.8201850 },
+    { "lat": -6.3964501, "lon": 106.8194603 },
+    { "lat": -6.3978539, "lon": 106.8188922 },
+    { "lat": -6.3985789, "lon": 106.8186330 },
+    { "lat": -6.3996066, "lon": 106.8183080 },
+    { "lat": -6.4010124, "lon": 106.8178768 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751009,
+  "bounds": {
+    "minlat": -6.3933137,
+    "minlon": 106.8208162,
+    "maxlat": -6.3892463,
+    "maxlon": 106.8225159
+  },
+  "nodes": [
+    11611869561,
+    2649472655,
+    10067186915,
+    2649472656,
+    2649472657
+  ],
+  "geometry": [
+    { "lat": -6.3933137, "lon": 106.8208162 },
+    { "lat": -6.3922214, "lon": 106.8212731 },
+    { "lat": -6.3903704, "lon": 106.8220591 },
+    { "lat": -6.3902821, "lon": 106.8220961 },
+    { "lat": -6.3892463, "lon": 106.8225159 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751010,
+  "bounds": {
+    "minlat": -6.3940654,
+    "minlon": 106.8204279,
+    "maxlat": -6.3894076,
+    "maxlon": 106.8223772
+  },
+  "nodes": [
+    11611869553,
+    2037876499,
+    10067200217,
+    2037876497,
+    11611869564
+  ],
+  "geometry": [
+    { "lat": -6.3894076, "lon": 106.8223772 },
+    { "lat": -6.3902511, "lon": 106.8219794 },
+    { "lat": -6.3920709, "lon": 106.8212108 },
+    { "lat": -6.3931005, "lon": 106.8207771 },
+    { "lat": -6.3940654, "lon": 106.8204279 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751011,
+  "bounds": {
+    "minlat": -6.4001542,
+    "minlon": 106.8181895,
+    "maxlat": -6.3933137,
+    "maxlon": 106.8208162
+  },
+  "nodes": [
+    11611942175,
+    7068163558,
+    2649460269,
+    5572715183,
+    11611869565,
+    13141328294,
+    11611869561
+  ],
+  "geometry": [
+    { "lat": -6.4001542, "lon": 106.8181895 },
+    { "lat": -6.3995906, "lon": 106.8183723 },
+    { "lat": -6.3986098, "lon": 106.8186676 },
+    { "lat": -6.3978695, "lon": 106.8189330 },
+    { "lat": -6.3964706, "lon": 106.8195020 },
+    { "lat": -6.3947465, "lon": 106.8202266 },
+    { "lat": -6.3933137, "lon": 106.8208162 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751012,
+  "bounds": {
+    "minlat": -6.4024394,
+    "minlon": 106.8176077,
+    "maxlat": -6.4001542,
+    "maxlon": 106.8181895
+  },
+  "nodes": [
+    11611942175,
+    11611942176,
+    11611942177,
+    11611942178,
+    11611942179,
+    11611942182,
+    11611942180
+  ],
+  "geometry": [
+    { "lat": -6.4001542, "lon": 106.8181895 },
+    { "lat": -6.4003735, "lon": 106.8181031 },
+    { "lat": -6.4006516, "lon": 106.8180214 },
+    { "lat": -6.4011093, "lon": 106.8178928 },
+    { "lat": -6.4015446, "lon": 106.8178024 },
+    { "lat": -6.4020532, "lon": 106.8176918 },
+    { "lat": -6.4024394, "lon": 106.8176077 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "operator": "Kereta Api Indonesia",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "service": "siding",
+    "voltage": "1500",
+    "wikidata": "Q12487135"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751013,
+  "bounds": {
+    "minlat": -6.4024239,
+    "minlon": 106.8175720,
+    "maxlat": -6.4010124,
+    "maxlon": 106.8178768
+  },
+  "nodes": [
+    11611942183,
+    11611942170,
+    2037880858
+  ],
+  "geometry": [
+    { "lat": -6.4024239, "lon": 106.8175720 },
+    { "lat": -6.4020466, "lon": 106.8176505 },
+    { "lat": -6.4010124, "lon": 106.8178768 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "operator": "Kereta Api Indonesia",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "service": "siding",
+    "voltage": "1500",
+    "wikidata": "Q12487135"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751014,
+  "bounds": {
+    "minlat": -6.4073656,
+    "minlon": 106.8166332,
+    "maxlat": -6.4055682,
+    "maxlon": 106.8169463
+  },
+  "nodes": [
+    11611942186,
+    11611942193,
+    11611942187,
+    11611942188,
+    11611942189,
+    11611942190,
+    11611942191
+  ],
+  "geometry": [
+    { "lat": -6.4055682, "lon": 106.8169463 },
+    { "lat": -6.4058891, "lon": 106.8168721 },
+    { "lat": -6.4059700, "lon": 106.8168534 },
+    { "lat": -6.4064121, "lon": 106.8167630 },
+    { "lat": -6.4065987, "lon": 106.8167369 },
+    { "lat": -6.4069735, "lon": 106.8166848 },
+    { "lat": -6.4073656, "lon": 106.8166332 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "operator": "Kereta Api Indonesia",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751015,
+  "bounds": {
+    "minlat": -6.4066057,
+    "minlon": 106.8166772,
+    "maxlat": -6.4055715,
+    "maxlon": 106.8169029
+  },
+  "nodes": [
+    2649460277,
+    11611942171,
+    11611942192
+  ],
+  "geometry": [
+    { "lat": -6.4066057, "lon": 106.8166772 },
+    { "lat": -6.4058837, "lon": 106.8168320 },
+    { "lat": -6.4055715, "lon": 106.8169029 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "operator": "Kereta Api Indonesia",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "service": "siding",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751016,
+  "bounds": {
+    "minlat": -6.4078619,
+    "minlon": 106.8165182,
+    "maxlat": -6.4073656,
+    "maxlon": 106.8166332
+  },
+  "nodes": [
+    2649460267,
+    11611942191
+  ],
+  "geometry": [
+    { "lat": -6.4078619, "lon": 106.8165182 },
+    { "lat": -6.4073656, "lon": 106.8166332 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751017,
+  "bounds": {
+    "minlat": -6.4502213,
+    "minlon": 106.8020703,
+    "maxlat": -6.4476487,
+    "maxlon": 106.8027309
+  },
+  "nodes": [
+    3426217471,
+    204526024,
+    204526025
+  ],
+  "geometry": [
+    { "lat": -6.4502213, "lon": 106.8020703 },
+    { "lat": -6.4480084, "lon": 106.8026147 },
+    { "lat": -6.4476487, "lon": 106.8027309 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751018,
+  "bounds": {
+    "minlat": -6.4523660,
+    "minlon": 106.8015754,
+    "maxlat": -6.4508258,
+    "maxlon": 106.8019033
+  },
+  "nodes": [
+    7732532711,
+    11178100493,
+    12617728843,
+    5413600927
+  ],
+  "geometry": [
+    { "lat": -6.4508258, "lon": 106.8019033 },
+    { "lat": -6.4513750, "lon": 106.8017972 },
+    { "lat": -6.4517383, "lon": 106.8017159 },
+    { "lat": -6.4523660, "lon": 106.8015754 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751019,
+  "bounds": {
+    "minlat": -6.4952527,
+    "minlon": 106.7949342,
+    "maxlat": -6.4947572,
+    "maxlon": 106.7949826
+  },
+  "nodes": [
+    12141875865,
+    12141875866
+  ],
+  "geometry": [
+    { "lat": -6.4952527, "lon": 106.7949826 },
+    { "lat": -6.4947572, "lon": 106.7949342 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751020,
+  "bounds": {
+    "minlat": -6.4916056,
+    "minlon": 106.7950739,
+    "maxlat": -6.4819079,
+    "maxlon": 106.8003921
+  },
+  "nodes": [
+    2649445560,
+    10075684050,
+    2649445559,
+    2649445558,
+    2649445557,
+    2649445556,
+    3379250215,
+    2649445554,
+    2649445553,
+    5593787672,
+    11611942225,
+    2649445552,
+    2649445551,
+    2649445534,
+    2649445533,
+    2649445532,
+    12141875867
+  ],
+  "geometry": [
+    { "lat": -6.4819079, "lon": 106.8003921 },
+    { "lat": -6.4822082, "lon": 106.8001437 },
+    { "lat": -6.4826608, "lon": 106.7997473 },
+    { "lat": -6.4836815, "lon": 106.7988944 },
+    { "lat": -6.4849608, "lon": 106.7977947 },
+    { "lat": -6.4858694, "lon": 106.7970721 },
+    { "lat": -6.4862470, "lon": 106.7968240 },
+    { "lat": -6.4867228, "lon": 106.7965084 },
+    { "lat": -6.4869915, "lon": 106.7963436 },
+    { "lat": -6.4870996, "lon": 106.7962949 },
+    { "lat": -6.4875480, "lon": 106.7960860 },
+    { "lat": -6.4877923, "lon": 106.7959829 },
+    { "lat": -6.4886172, "lon": 106.7956677 },
+    { "lat": -6.4893827, "lon": 106.7954626 },
+    { "lat": -6.4904542, "lon": 106.7952099 },
+    { "lat": -6.4912103, "lon": 106.7950928 },
+    { "lat": -6.4916056, "lon": 106.7950739 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751021,
+  "bounds": {
+    "minlat": -6.4909476,
+    "minlon": 106.7951946,
+    "maxlat": -6.4819318,
+    "maxlon": 106.8004294
+  },
+  "nodes": [
+    12141875868,
+    204525984,
+    2649445536,
+    2649445535,
+    204525987,
+    11611942226,
+    204525988,
+    5593787671,
+    204525990,
+    3379250216,
+    204525991,
+    10075684049,
+    4871760329
+  ],
+  "geometry": [
+    { "lat": -6.4909476, "lon": 106.7951946 },
+    { "lat": -6.4908748, "lon": 106.7952022 },
+    { "lat": -6.4903410, "lon": 106.7952969 },
+    { "lat": -6.4895390, "lon": 106.7954787 },
+    { "lat": -6.4886286, "lon": 106.7957212 },
+    { "lat": -6.4878335, "lon": 106.7960059 },
+    { "lat": -6.4875682, "lon": 106.7961192 },
+    { "lat": -6.4871167, "lon": 106.7963357 },
+    { "lat": -6.4867412, "lon": 106.7965435 },
+    { "lat": -6.4862590, "lon": 106.7968636 },
+    { "lat": -6.4859021, "lon": 106.7971052 },
+    { "lat": -6.4822311, "lon": 106.8001739 },
+    { "lat": -6.4819318, "lon": 106.8004294 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751022,
+  "bounds": {
+    "minlat": -6.4916056,
+    "minlon": 106.7950739,
+    "maxlat": -6.4909476,
+    "maxlon": 106.7951946
+  },
+  "nodes": [
+    12141875867,
+    12141875868
+  ],
+  "geometry": [
+    { "lat": -6.4916056, "lon": 106.7950739 },
+    { "lat": -6.4909476, "lon": 106.7951946 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751023,
+  "bounds": {
+    "minlat": -6.4947572,
+    "minlon": 106.7949342,
+    "maxlat": -6.4916056,
+    "maxlon": 106.7950739
+  },
+  "nodes": [
+    12141875867,
+    10067186908,
+    12141875866
+  ],
+  "geometry": [
+    { "lat": -6.4916056, "lon": 106.7950739 },
+    { "lat": -6.4940161, "lon": 106.7949591 },
+    { "lat": -6.4947572, "lon": 106.7949342 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1311751024,
+  "bounds": {
+    "minlat": -6.4952527,
+    "minlon": 106.7949798,
+    "maxlat": -6.4909476,
+    "maxlon": 106.7951946
+  },
+  "nodes": [
+    12141875865,
+    11611942229,
+    11611942227,
+    1235347479,
+    10067186907,
+    204525983,
+    12141875868
+  ],
+  "geometry": [
+    { "lat": -6.4952527, "lon": 106.7949826 },
+    { "lat": -6.4948281, "lon": 106.7949798 },
+    { "lat": -6.4940281, "lon": 106.7950036 },
+    { "lat": -6.4931993, "lon": 106.7950422 },
+    { "lat": -6.4919607, "lon": 106.7950980 },
+    { "lat": -6.4916070, "lon": 106.7951261 },
+    { "lat": -6.4909476, "lon": 106.7951946 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "note:source": "partial tracing from Bing imagery",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167371,
+  "bounds": {
+    "minlat": -6.4102452,
+    "minlon": 106.8153031,
+    "maxlat": -6.4099482,
+    "maxlon": 106.8155766
+  },
+  "nodes": [
+    2649472649,
+    12841428865,
+    12841428866,
+    1641267252
+  ],
+  "geometry": [
+    { "lat": -6.4102452, "lon": 106.8153031 },
+    { "lat": -6.4101564, "lon": 106.8153894 },
+    { "lat": -6.4100408, "lon": 106.8154903 },
+    { "lat": -6.4099482, "lon": 106.8155766 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167376,
+  "bounds": {
+    "minlat": -6.4125345,
+    "minlon": 106.8135268,
+    "maxlat": -6.4119859,
+    "maxlon": 106.8137974
+  },
+  "nodes": [
+    12841428892,
+    12841428894,
+    12841428897,
+    2649472644
+  ],
+  "geometry": [
+    { "lat": -6.4125345, "lon": 106.8135268 },
+    { "lat": -6.4123370, "lon": 106.8136164 },
+    { "lat": -6.4122507, "lon": 106.8136609 },
+    { "lat": -6.4119859, "lon": 106.8137974 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167377,
+  "bounds": {
+    "minlat": -6.4125505,
+    "minlon": 106.8135700,
+    "maxlat": -6.4119519,
+    "maxlon": 106.8137474
+  },
+  "nodes": [
+    12841428891,
+    12841428895,
+    12841428897,
+    12841428896,
+    1641267124
+  ],
+  "geometry": [
+    { "lat": -6.4125505, "lon": 106.8135700 },
+    { "lat": -6.4123646, "lon": 106.8136291 },
+    { "lat": -6.4122507, "lon": 106.8136609 },
+    { "lat": -6.4121640, "lon": 106.8136851 },
+    { "lat": -6.4119519, "lon": 106.8137474 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167378,
+  "bounds": {
+    "minlat": -6.4131597,
+    "minlon": 106.8132518,
+    "maxlat": -6.4129026,
+    "maxlon": 106.8133847
+  },
+  "nodes": [
+    12841465602,
+    12841465603,
+    5541718351
+  ],
+  "geometry": [
+    { "lat": -6.4131597, "lon": 106.8132518 },
+    { "lat": -6.4130416, "lon": 106.8133151 },
+    { "lat": -6.4129026, "lon": 106.8133847 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167379,
+  "bounds": {
+    "minlat": -6.4190531,
+    "minlon": 106.8108470,
+    "maxlat": -6.4131565,
+    "maxlon": 106.8131293
+  },
+  "nodes": [
+    2037974728,
+    12841465607,
+    12841465608,
+    12841465609,
+    12841465680,
+    12841465640,
+    12841465641,
+    12841465642,
+    12841465664,
+    12841465678,
+    12841465700,
+    12841465797,
+    12841465708,
+    12841465710,
+    12841465712,
+    2037964124
+  ],
+  "geometry": [
+    { "lat": -6.4131565, "lon": 106.8131293 },
+    { "lat": -6.4133669, "lon": 106.8129756 },
+    { "lat": -6.4135550, "lon": 106.8128428 },
+    { "lat": -6.4137089, "lon": 106.8127552 },
+    { "lat": -6.4138434, "lon": 106.8126979 },
+    { "lat": -6.4138730, "lon": 106.8126852 },
+    { "lat": -6.4142936, "lon": 106.8125208 },
+    { "lat": -6.4150558, "lon": 106.8122194 },
+    { "lat": -6.4157986, "lon": 106.8119258 },
+    { "lat": -6.4168450, "lon": 106.8115244 },
+    { "lat": -6.4182205, "lon": 106.8109898 },
+    { "lat": -6.4182522, "lon": 106.8109795 },
+    { "lat": -6.4184109, "lon": 106.8109280 },
+    { "lat": -6.4186275, "lon": 106.8108910 },
+    { "lat": -6.4188623, "lon": 106.8108629 },
+    { "lat": -6.4190531, "lon": 106.8108470 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167380,
+  "bounds": {
+    "minlat": -6.4192062,
+    "minlon": 106.8110574,
+    "maxlat": -6.4131915,
+    "maxlon": 106.8133905
+  },
+  "nodes": [
+    12841428898,
+    12841465613,
+    12841465614,
+    12841465691,
+    12841465626,
+    12841465631,
+    12841465648,
+    12841465654,
+    12841465662,
+    12841465674,
+    12841465697,
+    12841465808,
+    12841465714,
+    12841465715,
+    12841465721
+  ],
+  "geometry": [
+    { "lat": -6.4131915, "lon": 106.8133905 },
+    { "lat": -6.4135038, "lon": 106.8133098 },
+    { "lat": -6.4137025, "lon": 106.8132389 },
+    { "lat": -6.4140099, "lon": 106.8131189 },
+    { "lat": -6.4140409, "lon": 106.8131068 },
+    { "lat": -6.4144652, "lon": 106.8129402 },
+    { "lat": -6.4148008, "lon": 106.8128111 },
+    { "lat": -6.4152139, "lon": 106.8126464 },
+    { "lat": -6.4159683, "lon": 106.8123578 },
+    { "lat": -6.4169975, "lon": 106.8119553 },
+    { "lat": -6.4184036, "lon": 106.8114165 },
+    { "lat": -6.4184234, "lon": 106.8114089 },
+    { "lat": -6.4187829, "lon": 106.8112707 },
+    { "lat": -6.4189842, "lon": 106.8111775 },
+    { "lat": -6.4192062, "lon": 106.8110574 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167381,
+  "bounds": {
+    "minlat": -6.4191348,
+    "minlon": 106.8109363,
+    "maxlat": -6.4131597,
+    "maxlon": 106.8132518
+  },
+  "nodes": [
+    12841465602,
+    12841465616,
+    12841465617,
+    12841465686,
+    12841465625,
+    12841465653,
+    12841465658,
+    12841465663,
+    12841465677,
+    12841465699,
+    12841465804,
+    12841465706,
+    12841465727,
+    12841465718
+  ],
+  "geometry": [
+    { "lat": -6.4131597, "lon": 106.8132518 },
+    { "lat": -6.4134319, "lon": 106.8131384 },
+    { "lat": -6.4136359, "lon": 106.8130693 },
+    { "lat": -6.4139401, "lon": 106.8129424 },
+    { "lat": -6.4139698, "lon": 106.8129300 },
+    { "lat": -6.4143927, "lon": 106.8127643 },
+    { "lat": -6.4151482, "lon": 106.8124737 },
+    { "lat": -6.4158986, "lon": 106.8121789 },
+    { "lat": -6.4169288, "lon": 106.8117805 },
+    { "lat": -6.4183189, "lon": 106.8112397 },
+    { "lat": -6.4183512, "lon": 106.8112277 },
+    { "lat": -6.4187179, "lon": 106.8110913 },
+    { "lat": -6.4189202, "lon": 106.8110120 },
+    { "lat": -6.4191348, "lon": 106.8109363 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167387,
+  "bounds": {
+    "minlat": -6.4202384,
+    "minlon": 106.8105941,
+    "maxlat": -6.4197944,
+    "maxlon": 106.8107609
+  },
+  "nodes": [
+    2649454114,
+    12841465736
+  ],
+  "geometry": [
+    { "lat": -6.4202384, "lon": 106.8105941 },
+    { "lat": -6.4197944, "lon": 106.8107609 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167388,
+  "bounds": {
+    "minlat": -6.4218598,
+    "minlon": 106.8100356,
+    "maxlat": -6.4205066,
+    "maxlon": 106.8104552
+  },
+  "nodes": [
+    2037970327,
+    12841465751,
+    12841465759,
+    12841465758,
+    12841465771
+  ],
+  "geometry": [
+    { "lat": -6.4205066, "lon": 106.8104552 },
+    { "lat": -6.4208859, "lon": 106.8103941 },
+    { "lat": -6.4211064, "lon": 106.8103268 },
+    { "lat": -6.4213652, "lon": 106.8102286 },
+    { "lat": -6.4218598, "lon": 106.8100356 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167389,
+  "bounds": {
+    "minlat": -6.4202213,
+    "minlon": 106.8105443,
+    "maxlat": -6.4197801,
+    "maxlon": 106.8107166
+  },
+  "nodes": [
+    12841465735,
+    12841465738
+  ],
+  "geometry": [
+    { "lat": -6.4197801, "lon": 106.8107166 },
+    { "lat": -6.4202213, "lon": 106.8105443 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167390,
+  "bounds": {
+    "minlat": -6.4202213,
+    "minlon": 106.8105443,
+    "maxlat": -6.4197944,
+    "maxlon": 106.8107609
+  },
+  "nodes": [
+    12841465738,
+    12841465732,
+    12841465737,
+    12841465731,
+    12841465736
+  ],
+  "geometry": [
+    { "lat": -6.4202213, "lon": 106.8105443 },
+    { "lat": -6.4200771, "lon": 106.8106153 },
+    { "lat": -6.4200086, "lon": 106.8106522 },
+    { "lat": -6.4199416, "lon": 106.8106883 },
+    { "lat": -6.4197944, "lon": 106.8107609 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167391,
+  "bounds": {
+    "minlat": -6.4202384,
+    "minlon": 106.8105941,
+    "maxlat": -6.4197801,
+    "maxlon": 106.8107166
+  },
+  "nodes": [
+    12841465735,
+    12841465730,
+    12841465737,
+    12841465733,
+    2649454114
+  ],
+  "geometry": [
+    { "lat": -6.4197801, "lon": 106.8107166 },
+    { "lat": -6.4199302, "lon": 106.8106723 },
+    { "lat": -6.4200086, "lon": 106.8106522 },
+    { "lat": -6.4200657, "lon": 106.8106376 },
+    { "lat": -6.4202384, "lon": 106.8105941 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167392,
+  "bounds": {
+    "minlat": -6.4208738,
+    "minlon": 106.8103589,
+    "maxlat": -6.4205066,
+    "maxlon": 106.8104552
+  },
+  "nodes": [
+    12841465752,
+    2037970327
+  ],
+  "geometry": [
+    { "lat": -6.4208738, "lon": 106.8103589 },
+    { "lat": -6.4205066, "lon": 106.8104552 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167393,
+  "bounds": {
+    "minlat": -6.4206819,
+    "minlon": 106.8103474,
+    "maxlat": -6.4202942,
+    "maxlon": 106.8105183
+  },
+  "nodes": [
+    2037969632,
+    12841465750,
+    12841465749,
+    2037969150
+  ],
+  "geometry": [
+    { "lat": -6.4206819, "lon": 106.8103474 },
+    { "lat": -6.4205359, "lon": 106.8104209 },
+    { "lat": -6.4204525, "lon": 106.8104542 },
+    { "lat": -6.4202942, "lon": 106.8105183 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167394,
+  "bounds": {
+    "minlat": -6.4205066,
+    "minlon": 106.8104552,
+    "maxlat": -6.4202942,
+    "maxlon": 106.8105183
+  },
+  "nodes": [
+    2037969150,
+    2037970327
+  ],
+  "geometry": [
+    { "lat": -6.4202942, "lon": 106.8105183 },
+    { "lat": -6.4205066, "lon": 106.8104552 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167395,
+  "bounds": {
+    "minlat": -6.4207650,
+    "minlon": 106.8104609,
+    "maxlat": -6.4203161,
+    "maxlon": 106.8105750
+  },
+  "nodes": [
+    12841465739,
+    2037968898
+  ],
+  "geometry": [
+    { "lat": -6.4207650, "lon": 106.8104609 },
+    { "lat": -6.4203161, "lon": 106.8105750 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167396,
+  "bounds": {
+    "minlat": -6.4203161,
+    "minlon": 106.8105750,
+    "maxlat": -6.4202384,
+    "maxlon": 106.8105941
+  },
+  "nodes": [
+    2037968898,
+    2649454114
+  ],
+  "geometry": [
+    { "lat": -6.4203161, "lon": 106.8105750 },
+    { "lat": -6.4202384, "lon": 106.8105941 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167397,
+  "bounds": {
+    "minlat": -6.4202942,
+    "minlon": 106.8105183,
+    "maxlat": -6.4202213,
+    "maxlon": 106.8105443
+  },
+  "nodes": [
+    12841465738,
+    2037969150
+  ],
+  "geometry": [
+    { "lat": -6.4202213, "lon": 106.8105443 },
+    { "lat": -6.4202942, "lon": 106.8105183 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167398,
+  "bounds": {
+    "minlat": -6.4210026,
+    "minlon": 106.8101181,
+    "maxlat": -6.4206819,
+    "maxlon": 106.8103474
+  },
+  "nodes": [
+    2037969634,
+    12841465753,
+    2037969632
+  ],
+  "geometry": [
+    { "lat": -6.4210026, "lon": 106.8101181 },
+    { "lat": -6.4208286, "lon": 106.8102535 },
+    { "lat": -6.4206819, "lon": 106.8103474 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167399,
+  "bounds": {
+    "minlat": -6.4211531,
+    "minlon": 106.8099608,
+    "maxlat": -6.4210026,
+    "maxlon": 106.8101181
+  },
+  "nodes": [
+    2037969152,
+    2037969634
+  ],
+  "geometry": [
+    { "lat": -6.4211531, "lon": 106.8099608 },
+    { "lat": -6.4210026, "lon": 106.8101181 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167400,
+  "bounds": {
+    "minlat": -6.4208895,
+    "minlon": 106.8102385,
+    "maxlat": -6.4206819,
+    "maxlon": 106.8103474
+  },
+  "nodes": [
+    2037971058,
+    2037969632
+  ],
+  "geometry": [
+    { "lat": -6.4208895, "lon": 106.8102385 },
+    { "lat": -6.4206819, "lon": 106.8103474 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167401,
+  "bounds": {
+    "minlat": -6.4209584,
+    "minlon": 106.8105005,
+    "maxlat": -6.4203161,
+    "maxlon": 106.8105750
+  },
+  "nodes": [
+    2037971524,
+    12841465740,
+    12841465741,
+    2037968898
+  ],
+  "geometry": [
+    { "lat": -6.4209584, "lon": 106.8105005 },
+    { "lat": -6.4206894, "lon": 106.8105210 },
+    { "lat": -6.4204890, "lon": 106.8105473 },
+    { "lat": -6.4203161, "lon": 106.8105750 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167402,
+  "bounds": {
+    "minlat": -6.4197944,
+    "minlon": 106.8107609,
+    "maxlat": -6.4197262,
+    "maxlon": 106.8107865
+  },
+  "nodes": [
+    12841465736,
+    2037967840
+  ],
+  "geometry": [
+    { "lat": -6.4197944, "lon": 106.8107609 },
+    { "lat": -6.4197262, "lon": 106.8107865 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1387167403,
+  "bounds": {
+    "minlat": -6.4197801,
+    "minlon": 106.8107166,
+    "maxlat": -6.4197061,
+    "maxlon": 106.8107452
+  },
+  "nodes": [
+    2649454101,
+    12841465735
+  ],
+  "geometry": [
+    { "lat": -6.4197061, "lon": 106.8107452 },
+    { "lat": -6.4197801, "lon": 106.8107166 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "railway": "rail",
+    "service": "yard",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 1408382680,
+  "bounds": {
+    "minlat": -6.4943363,
+    "minlon": 106.7950049,
+    "maxlat": -6.4938658,
+    "maxlon": 106.7950439
+  },
+  "nodes": [
+    12943265148,
+    12943265149,
+    7087872137
+  ],
+  "geometry": [
+    { "lat": -6.4943363, "lon": 106.7950049 },
+    { "lat": -6.4938658, "lon": 106.7950254 },
+    { "lat": -6.4938661, "lon": 106.7950439 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1408382681,
+  "bounds": {
+    "minlat": -6.4943301,
+    "minlon": 106.7949068,
+    "maxlat": -6.4940199,
+    "maxlon": 106.7949203
+  },
+  "nodes": [
+    12943265150,
+    12943265151,
+    2649445542
+  ],
+  "geometry": [
+    { "lat": -6.4943301, "lon": 106.7949122 },
+    { "lat": -6.4940199, "lon": 106.7949203 },
+    { "lat": -6.4940199, "lon": 106.7949068 }
+  ],
+  "tags": {
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1424931977,
+  "bounds": {
+    "minlat": -6.4528004,
+    "minlon": 106.8015088,
+    "maxlat": -6.4524863,
+    "maxlon": 106.8015835
+  },
+  "nodes": [
+    13097731012,
+    3426217474
+  ],
+  "geometry": [
+    { "lat": -6.4528004, "lon": 106.8015088 },
+    { "lat": -6.4524863, "lon": 106.8015835 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+},
+{
+  "type": "way",
+  "id": 1580325596,
+  "bounds": {
+    "minlat": -6.4523664,
+    "minlon": 106.8016103,
+    "maxlat": -6.4517452,
+    "maxlon": 106.8017506
+  },
+  "nodes": [
+    5413600926,
+    12617728841
+  ],
+  "geometry": [
+    { "lat": -6.4523664, "lon": 106.8016103 },
+    { "lat": -6.4517452, "lon": 106.8017506 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "maxspeed": "90",
+    "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+    "operator": "Kereta Api Indonesia;KAI Commuter",
+    "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+    "railway": "rail",
+    "railway:bidirectional": "signals",
+    "railway:preferred_direction": "forward",
+    "railway:traffic_mode": "mixed",
+    "sleeper:material": "concrete",
+    "usage": "main",
+    "voltage": "1500",
+    "wikidata": "Q12487121",
+    "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+  }
+}
+
+  ]
+}

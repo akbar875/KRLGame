@@ -1,0 +1,22 @@
+{
+  "id": "citayam",
+  "label": "Citayam",
+  "canopyLength": 62,
+  "entranceZ": 34,
+  "trim": "roof",
+  "accuracyClass": "synthetic-modular",
+  "platformLengthMeters": 170,
+  "trackCenterOffsetsX": [
+    -2.35,
+    2.35
+  ],
+  "platformInnerEdgesX": [
+    -3.95,
+    3.95
+  ],
+  "platformHeightMeters": 1.1,
+  "signageNodes": [
+    "StationSign_West",
+    "StationSign_East"
+  ]
+}
