@@ -95,6 +95,8 @@ Berlaku untuk dua model kereta, tiga prefab stasiun, lima file metadata model da
 
 Validasi paket mencakup 14 GLB, dua rute, 238 segmen tersambung dan 21 checksum file, ditambah pemeriksaan terpisah untuk checksum snapshot OSM. Validasi teknis tersebut menjadi bukti integritas file yang diaudit.
 
+Viewer lokal menampilkan atribusi OSM di bawah adegan 3D dengan tautan ke halaman hak cipta. Pemeriksaan mencakup dua model KRL pada LOD 0–3 dan kedua jalur di setiap stasiun. Citayam memerlukan koreksi posisi deck karena prefab masuk ke lebar model di kanan Jalur 1 dan kiri Jalur 2. [Hasil inspeksi 3D](ASET_DEPOK_CITAYAM_BOJONG_GEDE.md#hasil-inspeksi-viewer-3d)
+
 ## Audit sumber kandidat untuk semua lintas
 
 ID sumber menautkan ke URL model, paket atau rekaman di [katalog §2](ASSET_CATALOG_LINTAS_KRL_V1.md#2-daftar-sumber-kandidat-yang-telah-ditelusuri). Nama di kolom sumber merujuk pada pembuat jika diketahui, atau penerbit/akun unggah yang masih perlu dikonfirmasi sebagai pemegang hak. Lisensi yang dilaporkan berlaku sebagai bukti kandidat sampai berkas dan versi yang dipilih ditautkan ke bukti sumbernya.
@@ -118,6 +120,15 @@ ID sumber menautkan ke URL model, paket atau rekaman di [katalog §2](ASSET_CATA
 
 Saat memilih atau membuat file, catat ID varian, ID kebutuhan lintas, nama pembuat dan pemegang hak, sumber dan versi file, lisensi atau dokumen persetujuan, kewajiban kredit, status file dan checksum. Catat cakupan izin untuk salinan mentah, hasil modifikasi yang diperlukan, repo publik dan artefak web/CDN yang dapat diunduh jika relevan. Simpan bukti yang mengikat file pilihan dan versi lisensinya. Daftar kandidat di atas belum mewakili file yang diunduh atau disetujui untuk rilis.
 
+### Kandidat prefab dan rel dengan versi sumber
+
+Kandidat ini tercatat untuk dievaluasi pada kelima lintas. CC0 mengizinkan penyalinan, adaptasi, dan distribusi melalui repo publik maupun web tanpa kewajiban atribusi berdasarkan hak cipta yang tercakup. Kedua file masih berstatus **Peroleh dan uji**. Catat checksum dari unduhan yang benar-benar dipakai. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+| Sumber dan kebutuhan | File kandidat | Adaptasi yang perlu diuji |
+| --- | --- | --- |
+| S11 · tevy · ST-01, ST-05 | Station Platform v2, GLB LOD 0, CC0 1.0. [Halaman aset dan lisensi](https://tevy.dev/models/station-platform) · [File versi tetap](https://tevy.dev/models/station-platform/v2/lod0.glb) | Sesuaikan dimensi, bentuk dan posisi tepi peron berdasarkan rel serta sisi berhenti di tiap stasiun. Uji jarak di setiap pintu dan tinggi deck. |
+| S12 · tevy · RL-01 | Railway Track, Straight v1, GLB LOD 0, CC0 1.0. [Halaman aset dan lisensi](https://tevy.dev/models/rail-track-straight) · [File versi tetap](https://tevy.dev/models/rail-track-straight/v1/lod0.glb) | Model sumber memakai sepur standar. Cocokkan lebar sepur dengan kebutuhan rute, lalu evaluasi sambungan, kurva, dan biaya render. |
+
 ### Jadwal sintetis dan status sumber resmi
 
 Paket awal kelima lintas memakai jadwal buatan proyek. Jadwal S38, peta S39, logo, livery, foto dan rekaman resmi KAI Commuter dikecualikan dari impor serta publikasi selama hak penggunaan, pengolahan dan redistribusinya belum terdokumentasi. Tautan PPID membuktikan bahwa informasi jadwal tersedia untuk publik. [Daftar informasi publik PPID](https://kip.kci.id/info-publik)
@@ -131,3 +142,12 @@ Paket awal kelima lintas memakai jadwal buatan proyek. Jadwal S38, peta S39, log
 | TP-DATA-02 | Jakarta Kota–Tanjung Priok sesuai paket graf | Belum dibuat |
 
 Untuk #4, catat sumber dan versi graf berizin, versi konfigurasi/generator, interval buatan proyek, durasi perjalanan, dwell, kalender dan nomor perjalanan internal. Validasi jalur kontinu, urutan stop, kedua arah yang tersedia dan waktu perjalanan. Catat `scheduleSourceClass: synthetic` pada paket dan persyaratan label **Jadwal simulasi (sintetis)** untuk pemilihan trip, ringkasan dan HUD. [PRD §7 · FR-04](PRD_Lintas_KRL_Jabodetabek_V1.md#fr-04-jadwal-dan-kalender-layanan-p0)
+
+## Status kriteria ASSET-001
+
+| Kriteria issue #1 | Bukti dan pekerjaan yang terbuka |
+| --- | --- |
+| Inventaris per lintas dan kategori | Lima lintas tercatat dengan ID kebutuhan. Entri paket aktual menghubungkan file ke kebutuhan dan sumber. Pemilik hak serta izin web model prosedural masih perlu dikonfirmasi. |
+| Status file dan pengadaan | Paket Depok–Citayam–Bojong Gede berstatus `PREPRODUCTION`. Tabel inventaris mencatat pekerjaan buat, peroleh, dan verifikasi untuk kebutuhan yang tersisa. |
+| Aset khas orisinal dan materi resmi | Livery, kereta, stasiun, signage, UI dan pengumuman tercatat untuk produksi orisinal. Materi resmi KAI dan KAI Commuter dikecualikan dari V1. Jadwal simulator direncanakan sebagai data sintetis. |
+| Bukti distribusi komponen eksternal | Data OSM yang sudah ada memiliki bukti lisensi, sumber, atribusi, dan checksum. Pembuktian pemenuhan syarat ODbL pada rilis web masuk #4. Paket generik lain tercatat sebagai kandidat dengan tindakan verifikasi per file sebelum diadopsi pada #2. |

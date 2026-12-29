@@ -20,7 +20,9 @@ Lintas KRL adalah simulator masinis berbasis web yang memungkinkan pemain mengop
 
 Dunia dibangun dari geometri rel, posisi stasiun, jalan, bangunan dan perlintasan di Jabodetabek yang hak distribusinya telah diverifikasi. Dunia memiliki NPC kereta, penumpang, pejalan kaki, mobil dan motor yang bergerak. Pemain dapat berpindah antara empat mode kamera.
 
-Lintas KRL adalah proyek independen dan belum memiliki izin dari KAI Commuter. Identitas gim, model kereta dan stasiun, livery, papan nama, UI, efek suara dan pengumuman dibuat orisinal. Logo, livery, peta, foto, rekaman, jadwal dan materi resmi KAI Commuter dikecualikan selama hak penggunaan dan distribusinya belum terdokumentasi. Paket awal menggunakan geografi yang boleh didistribusikan dan jadwal buatan proyek berlabel **Jadwal simulasi (sintetis)**.
+**Lintas KRL adalah proyek independen yang tidak memiliki izin dari PT Kereta Api Indonesia (KAI) maupun KAI Commuter.** Untuk V1, gunakan identitas, model kereta dan stasiun, livery, papan nama, UI, efek suara dan pengumuman orisinal. Keluarkan logo, livery, peta, foto, rekaman, jadwal dan materi resmi KAI dan KAI Commuter. Paket awal menggunakan geografi yang boleh didistribusikan dan jadwal buatan proyek berlabel **Jadwal simulasi (sintetis)**.
+
+**Utamakan opsi gratis** untuk aset, data, alat dan layanan jika memenuhi kebutuhan proyek. Untuk aset dan data eksternal, periksa hak penggunaan dan redistribusi untuk web serta repositori publik, lalu catat sumber, lisensi dan atribusi.
 
 Game dapat langsung dimainkan melalui browser tanpa instalasi, login, registrasi, nama pemain atau akun. Seluruh state permainan hanya berada dalam memori selama halaman terbuka dan tidak dipersistenkan. Rendering menyesuaikan kemampuan perangkat dan tidak memuat seluruh jaringan sekaligus. Dunia disusun dalam paket geospasial dan chunk sehingga perangkat hanya merender bagian relevan di sekitar sudut pandang dan perjalanan aktif.
 
@@ -670,13 +672,13 @@ Target tambahan:
 
 Produk menggunakan snapshot paket data. Geometri rel, stasiun dan lingkungan berasal dari ekstrak OpenStreetMap atau sumber lain yang hak penggunaan dan redistribusinya telah diverifikasi untuk paket web dan repositori publik. Penuhi ketentuan lisensi dan atribusi tiap sumber.
 
-Paket jadwal awal dibuat oleh proyek untuk skenario simulasi, dengan waktu, kalender dan nomor perjalanan sintetis. Materi KAI Commuter baru dapat dipertimbangkan setelah bukti hak penggunaan, pengolahan dan redistribusi untuk artefak yang dimaksud tercatat di provenance. Publikasi sumber di situs atau kanal publik tidak memenuhi pemeriksaan hak distribusi proyek.
+Paket jadwal V1 dibuat oleh proyek untuk skenario simulasi, dengan waktu, kalender dan nomor perjalanan sintetis. Gunakan label **Jadwal simulasi (sintetis)** dan keluarkan materi resmi KAI dan KAI Commuter dari paket V1.
 
 ### 13.2 Data pipeline
 
 1. Periksa sumber geometri dan bukti hak pakai sebelum impor. Masukkan dataset eksternal ke repositori publik dan paket web hanya dalam cakupan yang diizinkan.
 2. Catat versi, checksum, URL, tanggal akses, lisensi, bukti hak distribusi dan atribusi. Untuk data sintetis, catat konfigurasi pembuat jadwal, versinya, dan parameter yang dipakai.
-3. Buat trip dan stop time sintetis yang dapat dihasilkan ulang. Jika jadwal resmi kelak disetujui, normalisasi sumber yang diizinkan dan tinjau hasil konversinya.
+3. Buat trip dan stop time sintetis yang dapat dihasilkan ulang.
 4. Import ekstrak OSM koridor Jabodetabek pada tahap build, bukan Overpass query untuk setiap pemain.
 5. Bersihkan rel, stasiun, jalan, crossing dan geometri. Snap stasiun secara konservatif dengan pemeriksaan manual, bukan nearest-neighbor tanpa validasi.
 6. Bentuk directed graph, segment chainage, koneksi, crossing refs dan station platform proxy.
@@ -788,6 +790,7 @@ Kontrak sengaja tidak memuat import Three.js, React atau DOM pada simulation. Hi
 - ADR untuk keputusan engine, CRS, streaming, worker, penyimpanan dan versi dataset.
 - AGENTS.md: aturan arsitektur, coding conventions, perintah CI, larangan dependency dan checklist test bagi kontributor/Codex.
 - Branch pendek, conventional commits, small pull requests, code review.
+- Setiap issue mencantumkan status proyek tanpa izin dari KAI maupun KAI Commuter serta prioritas opsi gratis jika memenuhi kebutuhan proyek. Terapkan pemeriksaan lisensi, atribusi dan hak redistribusi saat menggunakan aset atau data eksternal.
 - Definition of Ready: acceptance criteria, data/assets tersedia, risiko teridentifikasi.
 - Definition of Done: kode, test, dokumen, data provenance, accessibility dan performance impact lengkap.
 - CI memblokir merge pada type errors, test gagal, lint gagal, data validation gagal atau vulnerability kritis yang belum ditangani.
@@ -940,13 +943,13 @@ Produk dapat dinyatakan siap rilis apabila:
 
 | Risiko/keputusan | Penanganan |
 |---|---|
-| Hak penggunaan dan redistribusi jadwal resmi belum tersedia | Rilis jadwal sintetis berlabel pada lintas yang tervalidasi. Masukkan jadwal resmi hanya setelah haknya terdokumentasi dan datanya lulus QA |
+| Jadwal resmi KAI dan KAI Commuter di luar cakupan V1 | Rilis jadwal sintetis berlabel pada lintas yang tervalidasi |
 | Geometri rel/stasiun tidak sempurna | Audit koridor, metadata accuracyClass, validasi visual dan koreksi yang berizin |
 | Simulasi dipo tidak memiliki jadwal pergerakan kosong publik | Skenario dipo disederhanakan dan ditandai simulasi |
 | Mobile GPU dan RAM berbeda | Device benchmark, preset auto, dynamic resolution, low memory fallback |
 | Aset realistis mahal dibuat | Mulai stasiun percontohan, reusable procedural kits, LOD, prioritas landmark |
 | Banyak NPC dan kereta jadwal aktif | Simulation LOD, dispatcher abstrak, pooling, worker jika profiling membuktikan |
-| Proyek belum memiliki izin dari KAI Commuter | Gunakan identitas, model, livery, papan nama dan audio orisinal. Simpan bukti hak distribusi untuk setiap materi eksternal yang dipakai |
+| Proyek tidak memiliki izin dari KAI maupun KAI Commuter | Gunakan identitas, model, livery, papan nama dan audio orisinal. Simpan bukti hak distribusi untuk setiap materi eksternal yang dipakai |
 | Format jadwal berubah | Import adapter terpisah, schema/version migration, snapshot immutable |
 | Jadwal tidak cocok dengan fisika standar | Review trip feasibility, proper dwell estimation yang dilabeli, jangan memalsukan waktu |
 | Cakupan perangkat | Minimum support perlu ditetapkan sesudah benchmark; perangkat lawas tanpa WebGL2 tidak didukung |
