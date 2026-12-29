@@ -7,6 +7,8 @@ Dokumen terkait: PRD Lintas KRL versi 1.1.
 
 Paket awal segmen latihan tersedia di [Aset Depok–Citayam–Bojong Gede](ASET_DEPOK_CITAYAM_BOJONG_GEDE.md). Paket ini mencakup model modular KRL, prefab tiga stasiun, dan data rel OSM dengan status pra-produksi.
 
+[Register aset dan audit sumber ASSET-001](ASSET_REGISTER_LINTAS_KRL_V1.md) memetakan kebutuhan katalog ke lima lintas V1 dan mencatat file pra-produksi, bukti izin web serta verifikasi yang masih terbuka.
+
 ## 1. Prinsip pengadaan
 
 Sebelum mengembangkan game, tim wajib mencari, memperoleh, membuat, menormalisasi dan memeriksa semua aset sesuai cakupan yang disepakati. Katalog ini mencakup kategori aset lengkap untuk kebutuhan yang disebut dalam PRD, dilengkapi kandidat sumber spesifik jika ditemukan. Ini BUKAN bundel file aset yang sudah diunduh. Tautan yang tersedia bukan bukti bahwa aset sudah siap pakai. Jangan mulai pengembangan game hingga kebutuhan wajib benar-benar tersedia.
@@ -27,7 +29,7 @@ Tidak ada transaksi/pembelian aset, pengambilan aset game lain, maupun download 
 
 | ID | Kandidat | Sumber langsung (halaman model/paket) | Lisensi yang ditampilkan | Pemakaian |
 |---|---|---|---|---|
-| S01 | Quaternius Public Transport Pack | https://quaternius.com/packs/publictransport | CC0 | Kereta generik, bus, kendaraan publik; FBX/OBJ/Blend, base saja |
+| S01 | Quaternius Public Transport Pack | https://quaternius.com/packs/publictransport.html | CC0 | Kereta generik, bus, kendaraan publik; FBX/OBJ/Blend, base saja |
 | S02 | Quaternius Cars Pack | https://quaternius.com/packs/cars.html | CC0 | 8 model mobil generik, traffic |
 | S03 | Quaternius Downtown City MegaKit | https://quaternius.com/packs/downtowncitymegakit.html | CC0 | Modular gedung/jalan; bagian gratis saja, gaya Boston/NYC perlu adaptasi |
 | S04 | Quaternius Simple Nature Pack | https://quaternius.com/packs/simplenature.html | CC0 | Pohon, semak, rumput, batu low |
@@ -223,7 +225,7 @@ Contoh record awal kandidat (bukan file yang telah diunduh):
 
 Setelah file benar-benar diterima, isi author, sourceDate, exact license text/path, permission evidence, download date, file size, MIME, geometry stats, animation metadata, texture data, source hash, runtime derivatives dan hasil QA. Aset yang memiliki hak terbatas harus ditolak dari runtime pack sampai izin jelas.
 
-Gunakan daftar kategori di atas sebagai master procurement register. Tambahkan baris aktual per stasiun, unit kereta, model kendaraan, suara pengumuman dan varian aset setelah daftar dataset selesai. Jangan menandai sumber sebagai READY hanya berdasarkan lisensi yang ditampilkan di halaman.
+Gunakan ID kategori di atas pada [register per lintas dan audit sumber](ASSET_REGISTER_LINTAS_KRL_V1.md). Tambahkan baris aktual per stasiun, unit kereta, model kendaraan, suara pengumuman dan varian aset setelah daftar dataset selesai. Status READY memerlukan file yang diperoleh, bukti lisensi untuk file tersebut, serta hasil QA.
 
 ## 7. Asset & Data Gate, checklist wajib
 

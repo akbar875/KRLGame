@@ -2,6 +2,8 @@
 
 Paket ini menyiapkan model KRL original, prefab tiga stasiun, dan geometri dua jalur utama untuk segmen latihan. Paket berstatus **PREPRODUCTION**. Cakupan ini mengikuti segmen kandidat pada roadmap PRD.
 
+[Register ASSET-001](ASSET_REGISTER_LINTAS_KRL_V1.md#file-aktual--depokcitayambojong-gede) mencatat ID file paket, dasar izin ODbL untuk data, dan verifikasi izin web untuk model original.
+
 ## Isi paket
 
 | Kebutuhan katalog | Yang tersedia | Yang perlu diselesaikan |
