@@ -47,4 +47,6 @@ node tools/validate-depok-bojonggede-assets.mjs
 
 Pemeriksaan mencakup 14 GLB, 21 checksum file, klip dan node pintu, dua rute, 238 segmen rel, urutan marker stasiun, serta 10 geometri peron. Seluruh GLB lolos Khronos glTF Validator versi `2.0.0-dev.3.10`. Script validasi menerima path absolut paket npm `gltf-validator` sebagai argumen opsional untuk mengulangi pemeriksaan Khronos. [Khronos glTF Validator](https://github.com/KhronosGroup/glTF-Validator)
 
-Validasi visual melalui viewer, uji tampilan kaca dan animasi saat render, benchmark perangkat, dan verifikasi jadwal tetap terbuka. **Asset & Data Gate** V1 belum lulus.
+Viewer inspeksi lokal tersedia untuk memeriksa tampilan GLB, klip pintu, posisi prefab terhadap peron OSM serta jalur. [Petunjuk viewer](../viewer/README.md)
+
+Benchmark perangkat, penyesuaian prefab terhadap posisi dan elevasi aktual, serta verifikasi jadwal tetap terbuka. **Asset & Data Gate** V1 belum lulus.
