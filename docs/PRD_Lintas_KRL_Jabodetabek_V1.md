@@ -3,7 +3,7 @@
 
 | Informasi | Keterangan |
 |---|---|
-| Versi | 1.1 |
+| Versi | 1.2 |
 | Tanggal | 29 Desember 2026 |
 | Status | Draft pengembangan |
 | Platform | Web browser, desktop, tablet dan mobile |
@@ -18,7 +18,9 @@
 
 Lintas KRL adalah simulator masinis berbasis web yang memungkinkan pemain mengoperasikan rangkaian kereta rel listrik pada jaringan Jabodetabek. Pemain memilih lintas, titik awal, perjalanan terjadwal dan rangkaian KRL, kemudian mengoperasikan kereta hingga tujuan akhir dengan memperhatikan ketepatan waktu, pemberhentian, pertukaran penumpang, batas kecepatan simulasi, persinyalan dan lalu lintas kereta lain.
 
-Dunia dibangun berdasarkan geografi publik Jabodetabek: geometri rel, posisi stasiun, jalan, bangunan, perlintasan sebidang dan lingkungan perkotaan. Dunia memiliki NPC kereta, penumpang, pejalan kaki, mobil dan motor yang bergerak. Pemain dapat berpindah antara empat mode kamera.
+Dunia dibangun dari geometri rel, posisi stasiun, jalan, bangunan dan perlintasan di Jabodetabek yang hak distribusinya telah diverifikasi. Dunia memiliki NPC kereta, penumpang, pejalan kaki, mobil dan motor yang bergerak. Pemain dapat berpindah antara empat mode kamera.
+
+Lintas KRL adalah proyek independen dan belum memiliki izin dari KAI Commuter. Identitas gim, model kereta dan stasiun, livery, papan nama, UI, efek suara dan pengumuman dibuat orisinal. Logo, livery, peta, foto, rekaman, jadwal dan materi resmi KAI Commuter dikecualikan selama hak penggunaan dan distribusinya belum terdokumentasi. Paket awal menggunakan geografi yang boleh didistribusikan dan jadwal buatan proyek berlabel **Jadwal simulasi (sintetis)**.
 
 Game dapat langsung dimainkan melalui browser tanpa instalasi, login, registrasi, nama pemain atau akun. Seluruh state permainan hanya berada dalam memori selama halaman terbuka dan tidak dipersistenkan. Rendering menyesuaikan kemampuan perangkat dan tidak memuat seluruh jaringan sekaligus. Dunia disusun dalam paket geospasial dan chunk sehingga perangkat hanya merender bagian relevan di sekitar sudut pandang dan perjalanan aktif.
 
@@ -27,7 +29,7 @@ Referensi pengalaman adalah NYELIP! dari INSYNTIVE, khususnya konsep game kendar
 ## 2. Tujuan produk
 
 - Menghadirkan pengalaman mengemudi KRL yang menyenangkan dan terasa sesuai konteks perjalanan di Jabodetabek.
-- Membuat jaringan stasiun, percabangan dan urutan perjalanan berdasarkan data geografis dan jadwal publik yang dapat diverifikasi.
+- Membuat jaringan stasiun dan percabangan dari data geografis yang boleh didistribusikan, serta urutan perjalanan dari jadwal simulasi yang divalidasi terhadap jaringan.
 - Menyediakan dunia 3D yang hidup tanpa mengorbankan performa perangkat kelas rendah.
 - Menyediakan kontrol intuitif di desktop, tablet dan ponsel landscape.
 - Memisahkan engine simulasi, rendering, data jaringan dan UI agar penambahan lintas, rangkaian dan jadwal mudah dilakukan tanpa menulis ulang gameplay.
@@ -47,7 +49,7 @@ Game adalah simulasi hiburan independen. Aturan dan persinyalan di dalamnya meru
 | ID | User story |
 |---|---|
 | US-01 | Sebagai pemain, saya ingin memilih lintas dan asal perjalanan yang valid. |
-| US-02 | Saya ingin memilih nomor perjalanan dan jadwal resmi yang tersedia pada paket data. |
+| US-02 | Saya ingin memilih perjalanan, melihat jam dan stasiun pemberhentian, serta mengetahui jika jadwalnya sintetis. |
 | US-03 | Saya ingin memilih model dan formasi rangkaian KRL yang kompatibel. |
 | US-04 | Saya ingin mengoperasikan kereta dari dipo atau ujung lintas menuju stasiun tujuan. |
 | US-05 | Saya ingin berhenti, membuka pintu, menaikkan dan menurunkan penumpang, lalu melanjutkan perjalanan. |
@@ -62,7 +64,7 @@ Game adalah simulasi hiburan independen. Aturan dan persinyalan di dalamnya meru
 
 ### 4.1 Cakupan akhir versi pertama
 
-- Semua lintas KRL listrik Jabodetabek yang terdapat pada dataset jadwal terverifikasi.
+- Lima lintas pada §5.1, dengan geometri yang boleh didistribusikan serta skenario dan jadwal tervalidasi. Jadwal sintetis berlabel memenuhi cakupan jadwal V1.
 - Pemilihan titik awal berupa ujung layanan atau dipo yang tersedia pada skenario.
 - Pilihan rangkaian berbeda, masing-masing memiliki konfigurasi visual dan dinamika permainan sendiri.
 - Sistem jadwal, perhentian stasiun, pintu, penumpang, sinyal dan perlintasan sebidang.
@@ -83,7 +85,7 @@ Single-player berjalan sepenuhnya di browser. Hosting hanya menyajikan file publ
 
 ### 5.1 Katalog lintas
 
-Katalog awal mengikuti struktur jaringan publik KAI Commuter. Nama, terminus, arah, stasiun pemberhentian dan pola perjalanan harus divalidasi terhadap jadwal yang berlaku saat data diterbitkan.
+Katalog awal memakai nama geografis dan struktur jaringan yang dapat diverifikasi dari sumber yang boleh didistribusikan. Validasi terminus, arah dan urutan stasiun terhadap graf rel. Pola berhenti dan jam pada paket sintetis ditetapkan sebagai skenario gim. Peta dalam gim digambar dari data geografis tersebut dengan gaya visual orisinal.
 
 | Kode internal | Lintas | Cakupan geografis utama |
 |---|---|---|
@@ -97,23 +99,23 @@ Tabel merupakan ikhtisar lintas, bukan daftar pemberhentian lengkap atau jaminan
 
 ### 5.2 Titik awal
 
-- Start dari ujung lintas: pilihan dibuat berdasarkan terminus publik yang memang memiliki perjalanan tersedia pada arah tersebut.
+- Start dari ujung lintas mengikuti terminus yang tervalidasi pada graf dan perjalanan yang tersedia pada paket skenario untuk arah tersebut.
 - Start dari dipo: pemain memulai di area dipo versi game, menyelesaikan persiapan sederhana dan melanjutkan menuju layanan yang dipilih jika tersedia.
-- Contoh kandidat dipo: Depok, Bogor dan Bukit Duri, dengan ketersediaan skenario ditentukan berdasarkan data publik terverifikasi.
-- Jangan membuat keberangkatan dipo seolah-olah merupakan jadwal resmi jika data perjalanan non-penumpang tidak dipublikasikan. Gunakan perjalanan persiapan simulasi, berlabel simulasi, dengan geometri dipo yang digeneralisasi.
+- Depok, Bogor dan Bukit Duri adalah kandidat skenario dipo berdasarkan geometri dari sumber yang boleh didistribusikan.
+- Buat perjalanan persiapan dipo dengan waktu dan geometri yang digeneralisasi. Tampilkan label **Jadwal simulasi (sintetis)** untuk perjalanan tersebut.
 - Jika pilihan tidak kompatibel dengan lintas, waktu, formasi atau paket dunia, UI menonaktifkan pilihan beserta alasan singkat.
 - Arah perjalanan, titik balik dan stasiun tujuan mengikuti trip terpilih. Tidak ada pemindahan instan antarlintas yang tidak terhubung.
 
 ### 5.3 Model dunia
 
-Dunia harus mempertahankan posisi geografis relatif, urutan stasiun, arah rel, percabangan, tikungan, jarak perjalanan, jalan dan bentuk lingkungan yang dapat diketahui dari data publik.
+Dunia harus mempertahankan posisi geografis relatif, urutan stasiun, arah rel, percabangan, tikungan, jarak perjalanan, jalan dan bentuk lingkungan yang didukung sumber dengan hak distribusi terverifikasi.
 
 Lapisan:
 1. Rel utama dan jalur percabangan sebagai track graph.
 2. Stasiun, peron, atap, papan nama dan bangunan publik.
 3. Permukaan tanah, elevasi yang tersedia, jembatan, jalur layang dan terowongan bila relevan.
 4. Jaringan jalan, trotoar, perlintasan sebidang yang terverifikasi.
-5. Gedung, rumah, pertokoan, pepohonan dan landmark publik yang dibuat sebagai aset original atau berlisensi.
+5. Gedung, rumah, pertokoan, pepohonan dan landmark publik dengan representasi orisinal. Komponen generik pihak ketiga dapat digunakan sesuai §13.4.
 6. Infrastruktur visual generik seperti tiang, pagar, overhead line, kabel dan lampu.
 7. Entitas bergerak: kereta AI, penumpang, pejalan kaki, mobil dan motor.
 
@@ -142,9 +144,9 @@ Gunakan bentuk lingkungan semi-realistis pada preset rendah dan sedang, serta ma
 
 1. Pilih lintas melalui peta atau daftar kartu.
 2. Pilih arah dan asal yang diizinkan, terminus atau dipo.
-3. Pilih tanggal layanan dalam dataset dan nomor perjalanan dengan jadwal.
+3. Pilih tanggal dalam kalender skenario dan nomor perjalanan dari paket jadwal.
 4. Pilih rangkaian serta formasi kompatibel.
-5. Lihat ringkasan: perjalanan, stasiun pemberhentian, durasi, jam keberangkatan dan tujuan.
+5. Lihat ringkasan perjalanan, stasiun pemberhentian, durasi, jam keberangkatan, tujuan dan label jadwal sintetis bila berlaku.
 6. Pilih preset grafis dan kamera awal.
 7. Muat paket lintas dan model kereta, dengan progres dan tombol batal.
 8. Mulai sesi setelah chunk awal, track graph, sinyal simulasi dan aset penting siap.
@@ -171,7 +173,7 @@ Kriteria penerimaan: pemain tidak dapat memulai trip dengan asal yang salah atau
 
 ### FR-02 Pemilihan rangkaian KRL (P0/P1)
 
-Pemain memilih tipe rangkaian dari katalog. Kandidat aset dapat terinspirasi karakteristik umum armada publik, misalnya keluarga seri 205, 203, 6000/7000 dan generasi KRL baru jika ketersediaannya pada era tersebut tervalidasi dan hak aset memadai. Jangan menganggap daftar kandidat semuanya masih beroperasi pada suatu tanggal.
+Pemain memilih rangkaian fiktif dari katalog dengan model, kabin, nama dan livery orisinal. Rancang dari karakteristik umum kereta komuter dan dokumentasikan parameter gameplay sintetis, termasuk panjang, kapasitas dan formasi.
 
 Setiap TrainDefinition memiliki:
 - ID, nama produk dalam game, era, data sumber dan status verifikasi.
@@ -180,7 +182,7 @@ Setiap TrainDefinition memiliki:
 - Percepatan, kurva perlambatan dan respons kendali permainan.
 - Model eksterior, interior kabin, LOD, tekstur, animasi pintu dan audio set khusus.
 
-Pada layar seleksi tersedia preview 3D yang dapat diputar ringan, informasi formasi dan kompatibilitas. Gunakan model original atau aset berlisensi. Nama/livery/logo resmi digunakan hanya jika hak pemakaian memadai.
+Pada layar seleksi tersedia preview 3D yang dapat diputar, informasi formasi dan kompatibilitas. Tampilkan nama rangkaian dalam gim dan identitas visual orisinal.
 
 Kriteria penerimaan: kereta terdiri atas sejumlah unit visual yang tepat, sambungan mengikuti rel, pintu sesuai peron, dan formasi yang tidak cocok tidak dapat dipilih.
 
@@ -201,13 +203,14 @@ Engine tidak mereplikasi kendali internal perangkat kereta sungguhan; label dan 
 
 ### FR-04 Jadwal dan kalender layanan (P0)
 
-Jadwal menjadi basis sesi, tidak ditentukan secara acak.
+Jadwal menjadi basis sesi. Selama hak penggunaan dan redistribusi jadwal resmi belum terdokumentasi, sediakan jadwal sintetis untuk lintas yang dirilis.
 - Dataset memuat service date, kalender operasi, nomor perjalanan, urutan stop, waktu kedatangan/keberangkatan dan pola lintas.
+- Susun jadwal sintetis dari graf yang tervalidasi, durasi tempuh simulasi, dwell dan interval buatan proyek. Gunakan nomor perjalanan internal dan tandai paket dengan `scheduleSourceClass: synthetic`.
+- Tampilkan **Jadwal simulasi (sintetis)** pada pemilihan perjalanan, ringkasan pra-sesi dan HUD yang menampilkan jam target. Jadwal berlaku untuk permainan.
 - Zona waktu Asia/Jakarta; waktu disimpan sebagai offset dari hari layanan untuk perjalanan melewati tengah malam.
 - Jam virtual dimulai sebelum keberangkatan berdasarkan skenario.
 - UI menampilkan waktu sekarang, waktu target tiba/berangkat, keterlambatan dan countdown berhenti.
-- Jika dokumen hanya memuat waktu keberangkatan, kolom kedatangan tetap tidak diketahui; model dwell estimasi diberi label simulasi, tidak ditampilkan sebagai catatan resmi.
-- Nomor perjalanan non-penumpang, formasi aktual dan data yang tidak ada tidak boleh direka sebagai fakta.
+- Jika paket resmi kelak disetujui dan sumber hanya memuat waktu keberangkatan, biarkan waktu kedatangan tidak diketahui. Tandai nilai dwell yang dihitung gim sebagai estimasi simulasi.
 - Paket jadwal diberi version ID dan tanggal mulai berlaku. Sesi mengunci versi hingga perjalanan selesai.
 
 Aturan keterlambatan:
@@ -232,7 +235,7 @@ APPROACH → STOPPED → DOORS_OPENING → ALIGHTING/BOARDING → DWELL → DOOR
 - Pintu tidak dapat menyelesaikan penutupan saat animasi penumpang melintasi area yang ditetapkan; model ini disederhanakan.
 - Berangkat setelah pintu tertutup dan waktu/izin simulasi memenuhi syarat.
 - Aktivitas tidak berhenti karena pemain memindahkan kamera.
-- Dwell target mengikuti data bila tersedia. Bila tidak tersedia, gunakan parameter simulasi yang terdokumentasi.
+- Dwell target mengikuti paket jadwal yang aktif. Gunakan parameter simulasi terdokumentasi untuk nilai yang belum tersedia.
 
 Kriteria penerimaan: pemain tidak dapat berangkat dengan pintu terbuka; total penumpang sebelum + naik - turun = total sesudah pada setiap gerbong; perubahan jadwal dan jumlah penumpang hanya tercatat di state aktif.
 
@@ -469,10 +472,10 @@ flowchart TD
     SIM --> SIMDATA[Track graph dan timetable package]
     STREAM --> CDN[CDN immutable route packs]
     SIMDATA --> CDN
-    SOURCE[Data jadwal publik dan data peta berizin] --> BUILD[ETL dan validasi dataset]
+    SOURCE[Jadwal simulasi dan data peta berizin] --> BUILD[ETL dan validasi dataset]
     BUILD --> PACK[Versioned world dan schedule packs]
     PACK --> CDN
-    MODELS[Aset Blender original dan berlisensi] --> PACK
+    MODELS[Aset orisinal dan komponen generik berlisensi] --> PACK
 ```
 
 ### 10.3 Pemisahan engine
@@ -665,20 +668,15 @@ Target tambahan:
 
 ### 13.1 Strategi data
 
-Produk menggunakan snapshot paket data, bukan live scraping setiap kali pengguna bermain.
+Produk menggunakan snapshot paket data. Geometri rel, stasiun dan lingkungan berasal dari ekstrak OpenStreetMap atau sumber lain yang hak penggunaan dan redistribusinya telah diverifikasi untuk paket web dan repositori publik. Penuhi ketentuan lisensi dan atribusi tiap sumber.
 
-Sumber utama:
-- Jadwal KRL dan peta resmi pada situs KAI Commuter: https://www.kci.id/
-- Referensi peta historis pada laporan KCI: https://www.kci.id/files/download/annual_report/AR%20KCI%2019082024%20LR%20-%20LK%20under%2010MB.pdf#page=70
-- Geometri dan lingkungan publik: https://www.openstreetmap.org/ dan ekstrak berizin.
-
-KAI Commuter mengumumkan pemberlakuan Gapeka 2026 sejak 1 Desember 2026. Jadwal publik untuk periode itu menjadi kandidat snapshot awal. Tim harus mengunduh/ memperoleh jadwal yang boleh digunakan, memverifikasi kelengkapan stop times dan versi berlaku sebelum menyatakan cakupan tersedia. PRD ini tidak memuat file jadwal lengkap dan tidak menyatakan angka jadwal yang belum diuji. Tidak ada asumsi API resmi publik atau feed GTFS tersedia.
+Paket jadwal awal dibuat oleh proyek untuk skenario simulasi, dengan waktu, kalender dan nomor perjalanan sintetis. Materi KAI Commuter baru dapat dipertimbangkan setelah bukti hak penggunaan, pengolahan dan redistribusi untuk artefak yang dimaksud tercatat di provenance. Publikasi sumber di situs atau kanal publik tidak memenuhi pemeriksaan hak distribusi proyek.
 
 ### 13.2 Data pipeline
 
-1. Ambil referensi peta dan jadwal publik melalui mekanisme yang diizinkan.
-2. Simpan sumber asli yang boleh disimpan, checksum, URL, tanggal akses, lisensi, cakupan dan versi.
-3. Konversi jadwal menjadi struktur normalized trip dan stop time. Jika PDF, gunakan parser lalu review manusia terhadap hasil ekstraksi.
+1. Periksa sumber geometri dan bukti hak pakai sebelum impor. Masukkan dataset eksternal ke repositori publik dan paket web hanya dalam cakupan yang diizinkan.
+2. Catat versi, checksum, URL, tanggal akses, lisensi, bukti hak distribusi dan atribusi. Untuk data sintetis, catat konfigurasi pembuat jadwal, versinya, dan parameter yang dipakai.
+3. Buat trip dan stop time sintetis yang dapat dihasilkan ulang. Jika jadwal resmi kelak disetujui, normalisasi sumber yang diizinkan dan tinjau hasil konversinya.
 4. Import ekstrak OSM koridor Jabodetabek pada tahap build, bukan Overpass query untuk setiap pemain.
 5. Bersihkan rel, stasiun, jalan, crossing dan geometri. Snap stasiun secara konservatif dengan pemeriksaan manual, bukan nearest-neighbor tanpa validasi.
 6. Bentuk directed graph, segment chainage, koneksi, crossing refs dan station platform proxy.
@@ -692,8 +690,8 @@ KAI Commuter mengumumkan pemberlakuan Gapeka 2026 sejak 1 Desember 2026. Jadwal 
 
 | Entitas | Kolom/kontrak inti |
 |---|---|
-| DatasetVersion | id, effectiveFrom, sourceRefs, contentHash, publishedAt, validationStatus |
-| SourceProvenance | id, URL, retrievedAt, license, checksum, accuracyClass |
+| DatasetVersion | id, effectiveFrom, sourceRefs, contentHash, publishedAt, validationStatus, scheduleSourceClass (synthetic atau official-approved untuk paket jadwal) |
+| SourceProvenance | id, sourceRef (URL atau path konfigurasi), retrievedAt, license, redistributionEvidenceRef, attribution, checksum, accuracyClass |
 | Line | id, code, name, color, routePatternIds |
 | RoutePattern | id, lineId, orderedEdgeIds, origin, destination, direction |
 | Station | id, publicName, coordinates, lineIds, verifiedStatus |
@@ -702,7 +700,7 @@ KAI Commuter mengumumkan pemberlakuan Gapeka 2026 sejak 1 Desember 2026. Jadwal 
 | TrackEdge | id, fromNodeId, toNodeId, geometry, length, simulationSpeedProfile, blockId, sourceRef |
 | DepotScenario | id, depotLabel, allowedTrainIds, allowedTripIds, syntheticApproach, spawnRef |
 | ServiceCalendar | id, dateRanges, exceptions, timezone |
-| Trip | id, publicServiceNumber, lineId, patternId, calendarId, stopTimeIds |
+| Trip | id, serviceNumber (internal untuk jadwal sintetis), lineId, patternId, calendarId, stopTimeIds |
 | StopTime | tripId, stationId, sequence, arrivalSec(optional), departureSec(optional), sourceRef, estimateFlag |
 | TrainDefinition | id, family, era, allowedFormations, performanceProfile, assetRefs, licenseRef |
 | Consist | id, trainDefinitionId, units[], length, doorLayout |
@@ -722,9 +720,9 @@ Gunakan ID stabil, tipe enum, satuan eksplisit (meter, detik, m/s), referential 
 
 - Pisahkan database turunan OSM dari aset proprietary dan kode game. Tampilkan atribusi © OpenStreetMap contributors serta https://www.openstreetmap.org/copyright. Evaluasi kewajiban ODbL sebelum menyediakan database turunan.
 - Jangan mengunduh massal tile dari tile server publik OSM untuk paket offline; gunakan ekstrak atau penyedia yang mengizinkan kebutuhan tersebut.
-- Catat lisensi setiap model, tekstur, audio, font dan data jadwal. Jangan mengasumsikan konten yang bisa dilihat publik bebas didistribusikan ulang.
-- Jika data resmi tidak boleh didistribusikan, gunakan integrasi/izin yang sesuai atau paket contoh sintetis berlabel sampai hak tersedia.
-- Brand simulator dibuat independen. Penggunaan logo, tampilan livery atau materi resmi tunduk pada izin yang berlaku.
+- Gunakan aset identitas dan aset khas KRL yang orisinal. Komponen generik pihak ketiga, seperti font, tekstur atau props, boleh digunakan setelah hak distribusi dan modifikasi yang diperlukan untuk proyek diverifikasi.
+- Catat pembuat, sumber dan lisensi per file. Simpan bukti hak distribusi dan atribusi yang berlaku untuk salinan publik, termasuk hasil konversi dan file yang dapat diunduh dari browser.
+- Build rilis dan publikasi menolak aset atau dataset eksternal dengan status hak distribusi belum disetujui. Untuk jadwal sintetis, validasi asal-usul, klasifikasi dan label di manifest serta UI.
 
 ## 14. Kontrak konten statis dan paket dunia
 
@@ -736,7 +734,7 @@ Game hanya menggunakan static content delivery. Path berikut adalah URL file pub
 | GET /content/{version}/manifest.json | Hash, dependensi, ukuran, schema version dan tier |
 | GET /content/{hash}/asset.glb | Aset immutable berdasarkan content hash |
 | GET /content/{hash}/chunk.bin | Chunk geometri dan metadata |
-| GET /content/{hash}/timetable.json | Snapshot jadwal tervalidasi |
+| GET /content/{hash}/timetable.json | Snapshot jadwal tervalidasi dengan klasifikasi sumber dan metadata label |
 
 Tidak ada POST/PUT/PATCH/DELETE gameplay, API login, API riwayat atau endpoint penyimpanan. Gunakan JSON Schema/Zod untuk manifest/payload, batas ukuran dan checksum paket. CDN menyajikan ETag dan cache-control immutable pada aset hash; katalog latest memiliki TTL pendek. Jangan memakai service worker untuk menyimpan data pemain. Tidak menjanjikan dukungan offline persistensi.
 
@@ -861,8 +859,9 @@ Contoh kasus wajib:
 14. Alighting dan boarding memenuhi conservation per gerbong, kapasitas maksimal dan antrean tersisa.
 15. Preset rendah, sedang dan tinggi menjaga logical occupancy yang identik; visual dan audio mencerminkan rasio aktual.
 16. Semua aset yang dipakai lulus validasi lisensi, hash, GLB/glTF, material, animasi, LOD, audio dan performa sebelum implementasi gameplay.
+17. Paket sintetis menampilkan label pada pemilihan trip, ringkasan dan HUD. Build rilis menolak paket yang diberi klasifikasi resmi tanpa bukti hak penggunaan dan distribusi, serta geometri atau aset eksternal tanpa status hak yang disetujui.
 
-Ambang CI awal: coverage branch ≥80% pada modul domain/simulation kritis. Jangan mengandalkan coverage sebagai pengganti skenario dan invariant. Gunakan golden fixture synthetic untuk CI, data resmi terverifikasi untuk integration staging.
+Ambang CI awal: coverage branch ≥80% pada modul domain/simulation kritis. Uji skenario dan invariant dengan golden fixture sintetis di CI dan jadwal sintetis berlabel di staging. Dataset resmi hanya masuk staging setelah pemeriksaan hak dan kualitas data lulus.
 
 ## 19. Roadmap pengembangan
 
@@ -870,8 +869,8 @@ Pengembangan seluruh Jabodetabek adalah proyek besar terutama untuk geometri, as
 
 | Fase | Prioritas | Deliverable dan exit gate |
 |---|---|---|
-| 0A. Asset discovery dan procurement | P0 BLOCKER | Inventaris lengkap seluruh kategori aset rilis, sumber berlisensi, unduh aset yang diizinkan, buat seluruh aset khas yang belum tersedia, manifest dan quality gate |
-| 0B. Data & preproduction validation | P0 BLOCKER | Jadwal/geometri terverifikasi dan paket lintas tersedia; validasi lisensi/sumber, schema dan tes aset di viewer/benchmark terisolasi, bukan implementasi gameplay |
+| 0A. Produksi dan verifikasi aset | P0 BLOCKER | Inventaris seluruh kategori aset rilis, produksi aset khas orisinal, audit komponen generik berlisensi, manifest dan quality gate |
+| 0B. Data & preproduction validation | P0 BLOCKER | Paket geometri yang boleh didistribusikan, jadwal sintetis berlabel, validasi schema dan sumber, serta uji aset di viewer/benchmark terisolasi |
 | 1A. Prototype teknis | P0 | Hanya setelah 0A/0B lulus: benchmark WebGL2, track graph, 1 kereta, 1 chunk |
 | 1. Vertical slice | P0 | Segmen Depok–Citayam–Bojong Gede sebagai kandidat latihan, lintasan terverifikasi, fixed step, HUD, empat kamera, kontrol mobile |
 | 2. Operasional | P0 | Jadwal, stop state machine, pintu/boarding, NPC train, blok abstrak, hasil sementara dan crowd per gerbong |
@@ -889,18 +888,18 @@ Segmen prototipe adalah pilihan awal yang dapat diganti. Rute latihan pendek mer
 | ID | Judul | Dependensi |
 |---|---|---|
 | ASSET-001 | Inventaris seluruh aset, cari sumber legal, catat lisensi, status unduh dan gap | - |
-| ASSET-002 | Peroleh/produksi aset seluruh lintas, kereta, stasiun, interior, peron, crossing, NPC, jalan, audio, UI | ASSET-001 |
+| ASSET-002 | Produksi aset khas orisinal seluruh lintas dan verifikasi hak distribusi komponen generik | ASSET-001 |
 | ASSET-003 | Siapkan LOD, GLB/KTX2/audio, rig, animasi, manifest hash, provenance dan benchmark aset | ASSET-002 |
-| ASSET-004 | Dataset jadwal dan geometri publik, validasi hak distribusi, audit kualitas, lulus Asset & Data Gate | ASSET-001–003 |
+| ASSET-004 | Siapkan jadwal sintetis berlabel dan geometri yang boleh didistribusikan, audit hak dan kualitas, lulus Asset & Data Gate | ASSET-001–003 |
 | KRL-001 | Setup pnpm monorepo, TypeScript strict, lint, format dan CI | ASSET-004 (blocker) |
 | KRL-002 | Define contracts untuk track, station, calendar, trip, train, manifest | 001 |
 | KRL-003 | Buat ETL geometri dan validation report pada segmen latihan | 002 |
-| KRL-004 | Parser jadwal versioned dan golden fixture | 002 |
+| KRL-004 | Parser jadwal versioned, klasifikasi sumber dan golden fixture sintetis | 002 |
 | KRL-005 | Implement track cursor, spline sampling dan floating origin | 003 |
 | KRL-006 | Simulation clock, input commands dan fixed step | 002 |
 | KRL-007 | Train dynamics, bogie pose dan consist renderer | 005, 006 |
 | KRL-008 | Original cab/exterior asset dan LOD pipeline | 007 |
-| KRL-009 | Wizard line/origin/trip/consist | 002, 004 |
+| KRL-009 | Wizard lintas, asal, trip dan rangkaian dengan label jadwal sintetis | 002, 004 |
 | KRL-010 | Empat camera modes + keyboard/touch adapters | 007 |
 | KRL-011 | HUD, minimap dan landscape handling | 006, 009 |
 | KRL-012 | World chunk streaming, culling dan LRU resource lifecycle | 003, 005 |
@@ -932,7 +931,7 @@ Produk dapat dinyatakan siap rilis apabila:
 - Ponsel dan tablet landscape serta desktop dapat menggunakan seluruh kontrol inti dengan browser yang didukung.
 - Loading progresif, culling, LOD dan cleanup telah diuji pada perjalanan panjang.
 - Pengumuman stasiun, klakson, pintu, penumpang, rel dan alarm terdengar dengan kontrol mute/subtitle yang sesuai.
-- Seluruh aset dan data memiliki provenance/lisensi; tidak ada rute atau jadwal rekaan yang disajikan sebagai resmi.
+- Aset khas dan identitas gim dibuat orisinal. Seluruh konten eksternal memiliki provenance dan bukti hak distribusi. Jadwal sintetis dapat dipakai untuk rilis setelah lulus QA serta pemeriksaan label di manifest dan UI.
 - Tidak ada login, data pemain persisten, cookie gameplay, analytics, riwayat atau backend gameplay. Reset setelah reload dan audit network/storage berhasil.
 - Asset & Data Gate lulus sebelum mulai pengembangan, tidak ada aset wajib berstatus pending.
 - Tidak ada bug kritis keamanan/regresi yang belum ditangani dan rollback deployment berhasil diuji.
@@ -941,13 +940,13 @@ Produk dapat dinyatakan siap rilis apabila:
 
 | Risiko/keputusan | Penanganan |
 |---|---|
-| Jadwal lengkap tidak tersedia dalam format mesin atau dengan hak redistribusi | Peroleh izin bila dibutuhkan, ekstrak dan review struktur; jika tidak tersedia gunakan latihan sintetis terlabel |
+| Hak penggunaan dan redistribusi jadwal resmi belum tersedia | Rilis jadwal sintetis berlabel pada lintas yang tervalidasi. Masukkan jadwal resmi hanya setelah haknya terdokumentasi dan datanya lulus QA |
 | Geometri rel/stasiun tidak sempurna | Audit koridor, metadata accuracyClass, validasi visual dan koreksi yang berizin |
 | Simulasi dipo tidak memiliki jadwal pergerakan kosong publik | Skenario dipo disederhanakan dan ditandai simulasi |
 | Mobile GPU dan RAM berbeda | Device benchmark, preset auto, dynamic resolution, low memory fallback |
 | Aset realistis mahal dibuat | Mulai stasiun percontohan, reusable procedural kits, LOD, prioritas landmark |
 | Banyak NPC dan kereta jadwal aktif | Simulation LOD, dispatcher abstrak, pooling, worker jika profiling membuktikan |
-| Penggunaan nama/logo/livery tanpa hak | Model dan branding original; izin diperlukan untuk penggunaan aset resmi |
+| Proyek belum memiliki izin dari KAI Commuter | Gunakan identitas, model, livery, papan nama dan audio orisinal. Simpan bukti hak distribusi untuk setiap materi eksternal yang dipakai |
 | Format jadwal berubah | Import adapter terpisah, schema/version migration, snapshot immutable |
 | Jadwal tidak cocok dengan fisika standar | Review trip feasibility, proper dwell estimation yang dilabeli, jangan memalsukan waktu |
 | Cakupan perangkat | Minimum support perlu ditetapkan sesudah benchmark; perangkat lawas tanpa WebGL2 tidak didukung |
@@ -960,13 +959,13 @@ Asset sourcing merupakan stage gate, bukan pekerjaan yang ditunda hingga fitur g
 
 ### 23.1 Urutan kerja yang wajib
 1. Buat asset register yang mencakup semua lintas, semua formasi akan dirilis, stasiun/peron, kabin dan interior, material, rel, perlintasan, lingkungan, NPC, kendaraan, audio, UI, jadwal dan peta.
-2. Cari aset yang diperbolehkan untuk distribusi web. Preferensi CC0, lalu CC BY dengan atribusi dan pemeriksaan asal karya. Jangan mengunduh aset dari game lain.
-3. Unduh aset yang diizinkan; aset yang tidak tersedia (terutama bentuk KRL, gerbong, dipo, stasiun Indonesia, signage serta pengumuman Indonesia) diproduksi original atau diperoleh dengan izin. Tidak cukup memiliki tautan pencarian atau thumbnail.
+2. Untuk komponen generik pihak ketiga, prioritaskan CC0 atau CC BY dengan pemeriksaan asal karya, syarat distribusi dan atribusi.
+3. Produksi aset khas orisinal untuk KRL, gerbong, dipo, stasiun, signage dan pengumuman. Gunakan hanya komponen generik dengan hak yang terverifikasi.
 4. Verifikasi lisensi per file dan bukti sumber; catat asset ID, URL, pembuat, lisensi, versi/hash, format, ukuran, polygon, material, animasi, dimensi dan status.
 5. Siapkan master source, runtime GLB/texture/audio serta LOD. Periksa orientation, scale, pivot, material, rig, animation clips dan metadata domain.
 6. Validasi visual serta performa di viewer/benchmark terisolasi, tanpa mulai implementasi fitur permainan.
-7. Validasi data jadwal dan jaringan untuk seluruh cakupan. Pastikan paket statis dapat dibuat tanpa ketergantungan API tidak resmi.
-8. Asset & Data Gate: seluruh aset wajib berstatus APPROVED/READY, izin jelas, file aktual tersedia, aset khusus selesai, dan dataset lolos QA. Setelah gate tercapai baru mulai setup dan pengembangan game. Jangan meloloskan gate hanya karena kandidat sumber telah ditemukan.
+7. Validasi geometri yang boleh didistribusikan dan jadwal sintetis berlabel untuk seluruh cakupan. Buat paket statis dari snapshot dan input proyek yang terdokumentasi.
+8. Asset & Data Gate lulus setelah semua file aset wajib orisinal atau berlisensi sesuai §13.4 dan berstatus APPROVED/READY, geometri memiliki bukti hak distribusi, serta jadwal lulus QA dan pemeriksaan klasifikasi. Jadwal sintetis berlabel memenuhi gate. Setup dan pengembangan game dimulai setelah gate lulus.
 9. Jika cakupan perlu diturunkan, minta keputusan pengguna dahulu. Jangan mengklaim seluruh aset lengkap hanya karena ada model generik.
 
 ### 23.2 Struktur dan validasi
@@ -975,7 +974,7 @@ Asset sourcing merupakan stage gate, bukan pekerjaan yang ditunda hingga fitur g
 - Stasiun: prefab modul peron, atap, tangga, papan nama original, bangku, area tunggu; landmark khusus per stasiun yang dibutuhkan.
 - Lingkungan: rumah dan ruko Indonesia, vegetasi, trotoar, jalan, kendaraan, perlintasan, jembatan dan props yang sesuai koridor.
 - Audio: loop traksi/roda/crowd sepi–ramai–padat, horn, pintu, alarm, traffic, announcer original; normalize, trim, crossfade dan encode format browser.
-- Manifest memuat sourceRef dan licenseRef; proses build menolak asset ID yang tidak terverifikasi.
+- Manifest memuat sourceRef, licenseRef, bukti hak distribusi untuk konten eksternal dan klasifikasi sumber jadwal. Proses build menolak konten yang gagal pemeriksaan.
 - Untuk asset pack yang melarang distribusi file mentah, jangan gunakan pada web jika output dapat diunduh dan lisensinya tidak mengizinkan skenario itu. Catat keputusan per aset.
 
 Status saat revisi: sumber kandidat telah ditelusuri, belum seluruh file diunduh atau diproduksi. Asset & Data Gate belum lulus dan pengembangan gameplay belum dimulai.
@@ -983,9 +982,6 @@ Status saat revisi: sumber kandidat telah ditelusuri, belum seluruh file diunduh
 ## 24. Referensi teknis dan data
 
 - INSYNTIVE, NYELIP! TB Simatupang, referensi konsep game kendaraan browser (menu dan dukungan perangkat diperiksa): https://insyntive.com/tbsimatupang/
-- KAI Commuter, situs jadwal dan peta perjalanan: https://www.kci.id/
-- KAI Commuter, peta jaringan pada laporan KCI: https://www.kci.id/files/download/annual_report/AR%20KCI%2019082024%20LR%20-%20LK%20under%2010MB.pdf#page=70
-- KAI Commuter, informasi versi Gapeka 2026 melalui kanal publik resmi: https://x.com/CommuterLine
 - Three.js, dokumentasi dan WebGPURenderer: https://threejs.org/docs/ dan https://threejs.org/manual/pages/webgpurenderer
 - MDN, Screen Orientation API dan keterbatasan lock: https://developer.mozilla.org/en-US/docs/Web/API/ScreenOrientation/lock
 - OpenStreetMap, penggunaan data dan atribusi: https://wiki.openstreetmap.org/wiki/Using_OpenStreetMap dan https://www.openstreetmap.org/copyright
