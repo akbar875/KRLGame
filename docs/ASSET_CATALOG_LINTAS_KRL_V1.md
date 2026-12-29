@@ -3,7 +3,7 @@
 
 Tanggal pencarian: 29 Desember 2026  
 Status: pra-produksi, Asset & Data Gate BELUM LULUS.  
-Dokumen terkait: PRD Lintas KRL versi 1.1.
+Dokumen terkait [PRD Lintas KRL versi 1.2](PRD_Lintas_KRL_Jabodetabek_V1.md).
 
 Paket awal segmen latihan tersedia di [Aset Depok–Citayam–Bojong Gede](ASET_DEPOK_CITAYAM_BOJONG_GEDE.md). Paket ini mencakup model modular KRL, prefab tiga stasiun, dan data rel OSM dengan status pra-produksi.
 
@@ -13,7 +13,7 @@ Paket awal segmen latihan tersedia di [Aset Depok–Citayam–Bojong Gede](ASET_
 
 Sebelum mengembangkan game, tim wajib mencari, memperoleh, membuat, menormalisasi dan memeriksa semua aset sesuai cakupan yang disepakati. Katalog ini mencakup kategori aset lengkap untuk kebutuhan yang disebut dalam PRD, dilengkapi kandidat sumber spesifik jika ditemukan. Ini BUKAN bundel file aset yang sudah diunduh. Tautan yang tersedia bukan bukti bahwa aset sudah siap pakai. Jangan mulai pengembangan game hingga kebutuhan wajib benar-benar tersedia.
 
-Prioritas: aset original/CC0, lalu CC BY dengan atribusi dan hak distribusi yang dapat dipastikan. Visual yang khas KRL Indonesia perlu dibuat original atau diperoleh dari pembuat yang berhak. Aset dari game lain tidak diperbolehkan. Aset generik hanya dapat dipakai sebagai base/modular kit setelah adaptasi; bukan klaim telah menyediakan model asli Jabodetabek.
+Produksi identitas, kereta, livery, stasiun, papan nama, UI, efek suara dan pengumuman orisinal. Untuk komponen generik pihak ketiga, prioritaskan CC0 atau CC BY dan dokumentasikan hak distribusi, kewajiban atribusi dan modifikasi yang diperlukan. Sumber S38–S43 dicatat untuk audit. Materi resmi dan model armada pihak ketiga pada daftar tersebut dikecualikan, dan foto S40 hanya menjadi referensi observasi.
 
 Status:
 - FOUND: halaman kandidat dan informasi lisensi ditemukan, tetapi file belum diperoleh/diuji.
@@ -29,7 +29,7 @@ Tidak ada transaksi/pembelian aset, pengambilan aset game lain, maupun download 
 
 | ID | Kandidat | Sumber langsung (halaman model/paket) | Lisensi yang ditampilkan | Pemakaian |
 |---|---|---|---|---|
-| S01 | Quaternius Public Transport Pack | https://quaternius.com/packs/publictransport.html | CC0 | Kereta generik, bus, kendaraan publik; FBX/OBJ/Blend, base saja |
+| S01 | Quaternius Public Transport Pack | https://quaternius.com/packs/publictransport.html | CC0 | Kandidat bus dan kendaraan lingkungan generik. Model kereta gim diproduksi orisinal |
 | S02 | Quaternius Cars Pack | https://quaternius.com/packs/cars.html | CC0 | 8 model mobil generik, traffic |
 | S03 | Quaternius Downtown City MegaKit | https://quaternius.com/packs/downtowncitymegakit.html | CC0 | Modular gedung/jalan; bagian gratis saja, gaya Boston/NYC perlu adaptasi |
 | S04 | Quaternius Simple Nature Pack | https://quaternius.com/packs/simplenature.html | CC0 | Pohon, semak, rumput, batu low |
@@ -41,8 +41,8 @@ Tidak ada transaksi/pembelian aset, pengambilan aset game lain, maupun download 
 | S10 | Quaternius Universal Animation Library | https://quaternius.com/packs/universalanimationlibrary.html | CC0 | Bagian gratis walk/idle/sit sesuai isi unduhan, retarget rig |
 | S11 | Tevy Station Platform | https://tevy.dev/models/station-platform | CC0 1.0 | Peron modular generik, 3 LOD GLB |
 | S12 | Tevy Railway Track, Straight | https://tevy.dev/models/rail-track-straight | CC0 1.0 | Rel dasar generik, 3 LOD GLB, dimensi/geometri harus disesuaikan |
-| S13 | Tevy Level Crossing Barrier | https://tevy.dev/models/railway-crossing | CC0 1.0 | Palang generik beranimasi, adaptasi warna dan bentuk lokal |
-| S14 | Tevy Level Crossing Gate | https://tevy.dev/models/level-crossing-gate | CC0 1.0 | Varian palang generic Asia, 3 LOD GLB |
+| S13 | Tevy Level Crossing Barrier | https://tevy.dev/models/railway-crossing | CC0 1.0 | Referensi mekanisme palang untuk model orisinal |
+| S14 | Tevy Level Crossing Gate | https://tevy.dev/models/level-crossing-gate | CC0 1.0 | Referensi mekanisme palang untuk model orisinal |
 | S15 | Tevy Buffer Stop | https://tevy.dev/models/rail-buffer-stop | CC0 1.0 | Dekorasi ujung rel; base generik |
 | S16 | Innerscene Road motorcycle | https://www.innerscene.com/tools/library/3d-parts/road-motorcycle-f2519759 | CC0 berdasarkan halaman | GLB 627 KB, motor generik tanpa merek, roda perlu dipisah |
 | S17 | Mint Low-Poly Motorcycle & Scooter | https://mint.gg/free-3d-models/collection/motorcycles/low-poly | CC0 1.0 berdasarkan halaman | Kandidat motor dan skuter; sekitar 19k tris, wajib optimasi untuk banyak NPC |
@@ -66,12 +66,12 @@ Tidak ada transaksi/pembelian aset, pengambilan aset game lain, maupun download 
 | S35 | Lucide icons | https://lucide.dev/license | ISC dan MIT pada ikon turunan tertentu | Camera, audio, settings, pause, controls, map; simpan notices |
 | S36 | Inter font | https://rsms.me/inter/ | SIL OFL 1.1 | Font UI self-hosted, sertakan lisensi |
 | S37 | Geofabrik public Java OSM extract | https://download.geofabrik.de/asia/indonesia/java/ | OSM ODbL dengan kewajiban atribusi dan database turunan | Geometri rel, stasiun, jalan, bangunan, crossing; PBF, crop build-time, bukan download oleh pemain |
-| S38 | KAI Commuter, peta/jadwal | https://www.kci.id/ | Hak penggunaan/redistribusi jadwal wajib diverifikasi | Versi GAPEKA 2026 kandidat, data asli belum diperoleh seluruhnya |
-| S39 | KAI Commuter, peta jaringan publik | https://www.kci.id/files/download/annual_report/AR%20KCI%2019082024%20LR%20-%20LK%20under%2010MB.pdf#page=70 | Akses publik bukan izin redistribusi ilustrasi | Referensi silang struktur jaringan, bukan menyalin gambar untuk UI |
+| S38 | KAI Commuter, jadwal | https://kip.kci.id/info-publik | Hak penggunaan dan redistribusi belum terdokumentasi | Dikecualikan. Gunakan jadwal sintetis berlabel |
+| S39 | KAI Commuter, peta jaringan publik | https://www.kci.id/files/download/annual_report/AR%20KCI%2019082024%20LR%20-%20LK%20under%2010MB.pdf#page=70 | Hak penggunaan dan redistribusi belum terdokumentasi | Dikecualikan. Gambar peta orisinal dari geometri berizin |
 | S40 | Wikimedia Commons, foto KRL (Andra Radithya) | https://commons.wikimedia.org/wiki/File:KRL_Commuter_Line_yang_merupakan_kereta_api_komuter_di_wilayah_Jabodetabek.jpg | CC BY-SA 4.0 | Referensi observasi, patuhi atribusi dan share-alike bila memakai/mengadaptasi foto; jangan menjadikannya tekstur identik |
-| S41 | Sketchfab, KRL Commuter Line JR 205 (raunicilo18) | https://sketchfab.com/3d-models/krl-commuter-line-jr-205-42a0349e6eec4864ba7bffe8ee20d144 | Tidak terverifikasi izin unduh/redistribusi pada halaman hasil | Referensi kandidat saja, jangan unduh atau pakai tanpa izin |
-| S42 | 3D Warehouse, KRL JR 205 TC (Affandi F.) | https://embed-3dwarehouse-classic.sketchup.com/model/674c11d8-78e4-4468-825e-557244145939/KRL-JR-205-TC | Syarat pemakaian web dan hak model belum terverifikasi | REVIEW, jangan menggunakan hingga izin jelas |
-| S43 | 3D Warehouse, Indo KRL Tokyo Metro 6000 | https://3dwarehouse.sketchup.com/model/4209f1b4-83f2-49b5-98ea-d803329cc075/Indonesian-Commuter-line-KRL-Tokyo-Metro-6000-Series | Syarat pemakaian web dan hak model belum terverifikasi | REVIEW, bukan model siap distribusi |
+| S41 | Sketchfab, KRL Commuter Line JR 205 (raunicilo18) | https://sketchfab.com/3d-models/krl-commuter-line-jr-205-42a0349e6eec4864ba7bffe8ee20d144 | Hak redistribusi belum terverifikasi | Dikecualikan. Produksi model fiktif orisinal |
+| S42 | 3D Warehouse, KRL JR 205 TC (Affandi F.) | https://embed-3dwarehouse-classic.sketchup.com/model/674c11d8-78e4-4468-825e-557244145939/KRL-JR-205-TC | Hak redistribusi belum terverifikasi | Dikecualikan. Produksi model fiktif orisinal |
+| S43 | 3D Warehouse, Indo KRL Tokyo Metro 6000 | https://3dwarehouse.sketchup.com/model/4209f1b4-83f2-49b5-98ea-d803329cc075/Indonesian-Commuter-line-KRL-Tokyo-Metro-6000-Series | Hak redistribusi belum terverifikasi | Dikecualikan. Produksi model fiktif orisinal |
 
 Tidak semua paket gratis memiliki seluruh isi gratis. Cek halaman download, license file, asal file dan syarat web distribution untuk setiap aset aktual. Jangan mengandalkan kata 'free' semata. Pada Freesound, sebagian unduhan membutuhkan akun developer; jangan membuat akun atau mengunduh melalui jalur yang tidak diizinkan. Sampel audio dari berbagai negara merupakan bahan sound design generik, bukan bukti keaslian audio KRL Indonesia.
 
@@ -81,7 +81,7 @@ Setiap baris mewakili paket kebutuhan. Setelah menentukan semua rute dan jenis k
 
 | ID | Kategori / aset | Sumber kandidat | Status | Pekerjaan sebelum coding |
 |---|---|---|---|---|
-| TR-01 | Model kepala rangkaian KRL per keluarga yang sudah diverifikasi | S01, S40 sebagai observasi; S41–43 review saja | CREATE | Buat sendiri/izin model: kabin, badan, bogie, detail eksterior; satu paket tiap keluarga |
+| TR-01 | Model kepala rangkaian KRL per keluarga fiktif | Produksi orisinal | CREATE | Buat kabin, badan, bogie dan detail eksterior dalam satu paket tiap keluarga fiktif |
 | TR-02 | Gerbong tengah dan akhir kompatibel tiap keluarga | S01 sebagai inspirasi generic | CREATE | Model modular original dan variasi per jenis car |
 | TR-03 | Interior gerbong: kursi, aisle, handrail, grab handle, pintu, jendela, lantai, panel | Blender original, S20/S21 untuk material | CREATE | Interior lengkap dan dapat terlihat dari luar |
 | TR-04 | Kabin masinis: panel permainan, kursi, kaca, wiper, instrumen visual | Blender original | CREATE | Desain original dan simplified gameplay; bukan panel resmi yang disalin |
@@ -94,7 +94,7 @@ Setiap baris mewakili paket kebutuhan. Setelah menentukan semua rute dan jenis k
 | ST-03 | Stasiun besar dan transit (mis. Manggarai, Tanah Abang, Jakarta Kota) | S37–39 | CREATE | Model original prioritas detail, audit bentuk publik |
 | ST-04 | Papan nama stasiun, display, info arah dan signage | S35/S36 + grafis sendiri | CREATE | Template papan original, data nama otomatis, tanpa menyalin branding |
 | ST-05 | Props stasiun (tiang, pintu, tempat sampah, pagar, kursi, tangga, vending generik) | S03, S11 | ADAPT | Cari atau buat modular props dan LOD |
-| ST-06 | Area dipo permainan dan terminus | S37–39, desain sendiri | CREATE | Visual dipo generik dari geografi publik, skenario dipo sintetis, tanpa menggandakan detail sensitif |
+| ST-06 | Area dipo permainan dan terminus | S37 dan desain orisinal | CREATE | Buat visual dipo dari geografi berizin dan skenario persiapan sintetis |
 | RL-01 | Rel lurus, kurva dan ballast | S12, S21 | ADAPT | Rel prosedural dari geometrical track graph; modular base generik perlu penyesuaian skala |
 | RL-02 | Percabangan, elevasi/jembatan dan penyangga | S37, Blender original | CREATE | Spline mesh dan modular structures, parameter gameplay |
 | RL-03 | Buffer stop dan end props | S15 | ADAPT | Pastikan cocok dengan skala rel dan tampilan lokal |
@@ -108,7 +108,7 @@ Setiap baris mewakili paket kebutuhan. Setelah menentukan semua rute dan jenis k
 | CITY-06 | Jembatan jalan, jalur layang, underpass, tanggul visual | S37, Blender original | CREATE | Modular environment sesuai data publik |
 | CITY-07 | Mobil (sedan, hatchback, MPV, van) dan bus | S01, S02 | ADAPT | Varian kategori kendaraan, roda terpisah, penumpang/pengemudi generik |
 | CITY-08 | Motor jalan (skuter, motor bebek, motor sport) | S16, S17 | ADAPT | Decimate, rig roda/pivot kemudi; buat motor bebek/skuter lokal original jika kandidat kurang |
-| CROSS-01 | Palang, housing, lampu dan warning post | S13, S14 | ADAPT | Minimal dua varian original/generik yang disesuaikan, pivot/clip barrier |
+| CROSS-01 | Palang, housing, lampu dan warning post | Desain orisinal, S13 dan S14 sebagai referensi mekanisme | CREATE | Buat dua varian palang dengan pivot dan klip animasi |
 | CROSS-02 | Aspal crossing dan marka virtual, antrean area | S18, S19, S37 | ADAPT | Prop dan boundary road graph; state game-only |
 | NPC-01 | Penumpang pria/wanita dengan pakaian kasual/kerja | S06–S09 | ADAPT | Pilih subset, variasi warna/penampilan lokal nonstereotip, LOD |
 | NPC-02 | Model duduk di interior | S09, S10 | ADAPT | Sit pose, seat slot, kaki sesuai posisi kursi |
@@ -123,10 +123,10 @@ Setiap baris mewakili paket kebutuhan. Setelah menentukan semua rute dan jenis k
 | MAT-05 | Ballast, tanah, rumput, atap, tembok lokal | S21 | ADAPT | Pilih file spesifik dan optimasi |
 | LIGHT-01 | HDRI langit, pencahayaan siang/pagi | S22, S23 | FOUND/ADAPT | Environment reflection/lighting, jangan jadikan foto lingkungan asing sebagai backplate autentik |
 | LIGHT-02 | Lampu kereta, stasiun dan indikator visual | Original shader/material | CREATE | Emissive, bake/lighting generik sesuai tier |
-| AUD-01 | Loop traksi kereta, accel/decel | S24–26 | ADAPT | Trim dan layering original agar loop tidak putus; varian per keluarga bila perlu |
-| AUD-02 | Rel/rattle/rolling, angin, rem, pass-by | S25/S26/S33 | ADAPT | Isolasi efek nonmusik, buat variasi legal/original, normalisasi |
-| AUD-03 | Klakson/air horn generik per keluarga | S32 untuk bahan; original sound design | CREATE | Buat/rekam efek original; jangan meniru atau mengklaim horn resmi tanpa sumber |
-| AUD-04 | Pintu buka dan tutup | S27, S28 | FOUND/ADAPT | One-shot, volume, trim |
+| AUD-01 | Loop traksi kereta, accel/decel | Produksi orisinal, S24–S26 sebagai kandidat bahan generik berizin | CREATE | Buat loop dan varian traksi tiap keluarga |
+| AUD-02 | Rel/rattle/rolling, angin, rem, pass-by | Produksi orisinal, S25/S26/S33 sebagai kandidat bahan generik berizin | CREATE | Buat variasi nonmusik dan normalisasi level |
+| AUD-03 | Klakson/air horn generik per keluarga | Produksi orisinal | CREATE | Buat atau rekam klakson untuk keluarga rangkaian fiktif |
+| AUD-04 | Pintu buka dan tutup | Produksi orisinal, S27 dan S28 sebagai kandidat bahan generik berizin | CREATE | Buat efek pintu kiri/kanan dan sesuaikan durasi dengan animasi |
 | AUD-05 | Chime pintu dan peringatan nonmusik | Original sound design | CREATE | Efek original, bukan melodi khas pihak lain |
 | AUD-06 | Crowd peron dan gerbong: sepi, normal, ramai, padat | S30 | ADAPT | Buat ambience looping/variasi; tidak menggunakan dialog pribadi teridentifikasi |
 | AUD-07 | Langkah kaki naik/turun dan peron | S31 | FOUND/ADAPT | Potong one-shots, random pitch kecil |
@@ -137,21 +137,21 @@ Setiap baris mewakili paket kebutuhan. Setelah menentukan semua rute dan jenis k
 | AUD-12 | Mesin mobil/motor, lalu lintas bergerak dan idle | S34 untuk motor, suara original mobil | ADAPT/CREATE | Varian motor/mobil idle & pass-by |
 | UI-01 | Logo Lintas KRL, cover, ikon kamera, minimap dan button design | S35 untuk ikon, artwork original | CREATE | Identitas independen, UI responsive |
 | UI-02 | Font HUD (angka tabular, label), menu | S36 | FOUND | Self-host WOFF2 dan lisensi |
-| UI-03 | Route map vector dan label | S37–39 sebagai sumber data, rendering original | DATA/CREATE | Bentuk geografi dan skema jaringan sendiri, bukan salin artwork map pihak lain |
-| DATA-01 | Seluruh graph rel, node, edge, koordinat stasiun dan area peron | S37–39 | DATA | Download public extract build-time, clip koridor, bersihkan, cek kontinuitas, atribusi |
-| DATA-02 | Seluruh trip, stop times, kalender, tujuan, nomor perjalanan | S38 | DATA | Peroleh snapshot resmi yang boleh dipakai, review hasil ekstraksi dan hak distribusi |
+| UI-03 | Route map vector dan label | S37, gaya visual orisinal | DATA/CREATE | Gambar skema jaringan dan label dari geometri yang boleh didistribusikan |
+| DATA-01 | Seluruh graph rel, node, edge, koordinat stasiun dan area peron | S37, ekstrak OSM atau sumber setara yang hak distribusinya terverifikasi | DATA | Potong dan bersihkan ekstrak koridor saat build, periksa kontinuitas dan sertakan atribusi |
+| DATA-02 | Seluruh trip, stop times, kalender, tujuan, nomor perjalanan | Konfigurasi jadwal sintetis proyek | CREATE | Gunakan nomor internal dan graf yang boleh didistribusikan. Validasi pola berhenti, durasi dan kalender. Tandai paket `scheduleSourceClass: synthetic` dan tampilkan **Jadwal simulasi (sintetis)** |
 | DATA-03 | Road graph, trotoar, bangunan, crossing | S37 | DATA | Geometri publik, spatial validation, ODbL |
-| DATA-04 | Katalog kendaraan/train family, config formasi, kapasitas dan performance game | Data publik berizin + parameter sintetis | CREATE/DATA | Validasi era/kompatibilitas; tandai data gameplay sintetis |
+| DATA-04 | Katalog armada, konfigurasi formasi, kapasitas dan performa | Konfigurasi rangkaian fiktif proyek | CREATE | Tandai parameter sintetis dan validasi kecocokan formasi dengan lintas serta peron |
 | DATA-05 | Demand per stasiun/jam, tujuan dan distribusi per gerbong | Model sintetis original | CREATE | Preset sepi–ramai, arah, kapasitas tiap car, seed deterministik |
 | DATA-06 | Manifest assets, route packs, license register dan checksums | Tim build | CREATE | Seluruh file terversi, schema validated |
 
 ## 4. Urutan kerja pengadaan sebelum coding
 
-1. Tetapkan daftar aktual stasiun, rute, kendaraan dan formasi dari data publik yang terverifikasi. Jadikan setiap kebutuhan file sebagai satu asset ID.
+1. Tetapkan daftar stasiun dan rute dari geometri yang boleh didistribusikan, lalu tentukan rangkaian fiktif dan formasi yang cocok. Beri setiap kebutuhan file satu asset ID.
 2. Peroleh aset FOUND/ADAPT melalui halaman sumber. Simpan master file dan bukti lisensi jika diizinkan. Jangan membeli aset tanpa persetujuan.
 3. Produksi aset CREATE di Blender, software material/audio atau melalui pembuat yang memberi izin tertulis untuk distribusi web; buat brief per keluarga kereta dan stasiun.
-4. Review kandidat S41–43; apabila tidak jelas, jangan gunakan, buat original sebagai pengganti.
-5. Preprocessing data OSM, jadwal, demand sintetis dan metadata. Jangan masukkan data personal dari sumber internal.
+4. Produksi aset khas dan identitas orisinal sesuai register.
+5. Olah geometri dari sumber yang boleh didistribusikan. Buat jadwal dan demand sintetis beserta provenance dan klasifikasi.
 6. Audit material, model dan audio. Buang aset duplikat, berlogo pihak lain tanpa izin, malware atau script tersemat.
 7. Bake dan export runtime optimized assets. Uji model di viewer/benchmark terisolasi. Ini merupakan pekerjaan aset, bukan implementasi gameplay.
 8. Cek setiap baris daftar wajib memiliki file READY dan semua route packs ditandatangani reviewer. Jangan membuka backlog KRL-001 jika ASSET-004 belum lulus.
@@ -229,10 +229,10 @@ Gunakan ID kategori di atas pada [register per lintas dan audit sumber](ASSET_RE
 
 ## 7. Asset & Data Gate, checklist wajib
 
-- [ ] Seluruh route/stop/cabang dan trip resmi yang dipakai telah divalidasi; status data yang tidak diketahui ditandai.
-- [ ] Seluruh model KRL yang dipilih telah diperoleh atau diproduksi original, termasuk interior, pintu, kabin dan slot penumpang.
+- [ ] Seluruh rute, stop, cabang dan trip yang dirilis telah divalidasi terhadap graf berizin. Jadwal sintetis memiliki metadata dan label **Jadwal simulasi (sintetis)**.
+- [ ] Seluruh model KRL untuk rilis dibuat orisinal, termasuk interior, pintu, kabin dan slot penumpang.
 - [ ] Semua stasiun/peron, lingkungan, rel, crossing, props, kendaraan, karakter dan animasi cakupan rilis tersedia.
-- [ ] Semua audio, termasuk variasi crowd dan pengumuman tiap stasiun, tersedia, original atau berizin.
+- [ ] Efek suara dan pengumuman orisinal tersedia. Komponen generik, termasuk bahan crowd yang digunakan, memiliki bukti hak distribusi.
 - [ ] Semua file source/runtime valid; provenance/lisensi dan checksum diisi.
 - [ ] Aset telah diuji pada viewer untuk GLB parsing, pivot, dimensi, animasi, tekstur, transparansi dan LOD.
 - [ ] Aset crowd mendukung gerbong sepi/ramai/penuh dan okupansi per car tanpa mempertahankan semua mesh setiap saat.
@@ -241,7 +241,7 @@ Gunakan ID kategori di atas pada [register per lintas dan audit sumber](ASSET_RE
 - [ ] Tidak ada aset wajib berstatus FOUND, ADAPT, CREATE, DATA atau REVIEW.
 - [ ] Komponen PRD dan backlog ASSET-004 telah disetujui.
 
-Belum boleh mulai pengembangan berdasarkan gate ini. Status saat ini: 43 sumber/referensi kandidat telah dicatat dan seluruh jenis kebutuhan utama telah dipetakan, tetapi file aktual belum lengkap dan model khas Jabodetabek masih harus dibuat/diizinkan.
+Asset & Data Gate masih terbuka. Katalog mencatat 43 sumber atau referensi dan register memetakan kebutuhan lima lintas. Lengkapi aset orisinal, bukti hak distribusi, paket geometri dan jadwal sintetis sebelum penilaian gate.
 
 ## 8. Referensi lisensi
 

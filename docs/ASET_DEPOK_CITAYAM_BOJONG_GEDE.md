@@ -49,4 +49,25 @@ Pemeriksaan mencakup 14 GLB, 21 checksum file, klip dan node pintu, dua rute, 23
 
 Viewer inspeksi lokal tersedia untuk memeriksa tampilan GLB, klip pintu, posisi prefab terhadap peron OSM serta jalur. [Petunjuk viewer](../viewer/README.md)
 
+### Hasil inspeksi viewer 3D
+
+Kereta kepala dan kereta tengah berhasil dimuat pada LOD 0–3. Kontrol kiri dan kanan masing-masing mencapai kondisi terbuka dan tertutup pada semua LOD. Pada LOD 0 terlihat bodi, jendela, bogie, dan bukaan pintu pada kedua tipe model. Inspeksi stasiun memakai kereta kepala dan prefab LOD 0 di marker berhenti simulasi yang sudah ada.
+
+Semua angka di tabel dalam meter. Kolom OSM mencatat rentang jarak horizontal ke garis atau tepi terdekat yang ditemukan pada empat potongan pintu per sisi. Semua sel OSM berangka mencakup 4 dari 4 pintu. Tanda `—` berarti viewer tidak menemukan potongan dalam jangkauan pencarian 12 m dari sumbu kereta. Angka prefab adalah jarak minimum ke deck. Angka negatif menunjukkan deck beririsan dengan lebar model pada potongan pintu.
+
+| Stasiun | Jalur uji | OSM kiri | OSM kanan | Prefab kiri | Prefab kanan | Jarak sumbu OSM / prefab |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Depok | 1 | 3,11–3,12 | — | 2,39 | — | 23,39 / 4,70 |
+| Depok | 2 | — | 1,85–1,90 | — | 2,39 | 23,39 / 4,70 |
+| Citayam | 1 | 8,20–8,56 | 3,30–3,42 | 6,13 | −1,14 | 7,27 / 4,70 |
+| Citayam | 2 | 0,93–1,29 | — | −1,14 | 6,13 | 7,27 / 4,70 |
+| Bojong Gede | 1 | 6,82–6,86 | 4,70–4,85 | 4,94 | 0,05 | 4,88 / 4,70 |
+| Bojong Gede | 2 | 1,94–1,98 | 9,59–9,73 | 0,05 | 4,94 | 4,88 / 4,70 |
+
+- **Depok.** Selisih jarak sumbu mencapai 18,69 m antara dua jalur uji dan acuan prefab. Cocokkan pemilihan rel dan marker berhenti dengan kelompok peron Depok sebelum menyusun ulang tata letak prefab.
+- **Citayam.** Deck sintetis beririsan 1,14 m pada kanan Jalur 1 dan kiri Jalur 2. Sesuaikan posisi deck terhadap masing-masing sumbu rel, lalu uji ulang keempat pintu di kedua sisi.
+- **Bojong Gede.** Jarak sumbu prefab berselisih 0,18 m dari dua jalur uji. Deck sintetis berjarak 0,05 m di sisi dekat, sementara potongan geometri OSM di sisi yang sama menunjukkan 4,70–4,85 m pada Jalur 1 dan 1,94–1,98 m pada Jalur 2. Verifikasi tepi peron dan marker sebelum memakai jarak deck untuk skenario naik-turun.
+
+Inspeksi ini menguji satu unit kereta pada setiap marker. Tinggi peron, elevasi rel dan cakupan pintu satu rangkaian penuh masih memerlukan verifikasi. Hasil diteruskan ke produksi prefab dan validasi aset. [Produksi aset #2](https://github.com/akbar875/KRLGame/issues/2) · [Validasi aset #3](https://github.com/akbar875/KRLGame/issues/3)
+
 Benchmark perangkat, penyesuaian prefab terhadap posisi dan elevasi aktual, serta verifikasi jadwal tetap terbuka. **Asset & Data Gate** V1 belum lulus.
