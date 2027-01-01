@@ -1,0 +1,14 @@
+{
+  "id": "cc0-lamp",
+  "label": "Lampu lingkungan Tevy",
+  "category": "scenery",
+  "fit": {
+    "scale": 0.65
+  },
+  "provenance": "Tevy",
+  "version": "v1",
+  "source": "https://tevy.dev/models/street-lamp",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "cc0-models-notice.txt"
+}

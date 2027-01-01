@@ -1,0 +1,14 @@
+{
+  "lengthMeters": 7.2,
+  "gaugeMeters": 1.067,
+  "railWidthMeters": 0.086,
+  "railHeightMeters": 0.13,
+  "sleeperWidthMeters": 1.9,
+  "sleeperDepthMeters": 0.22,
+  "sleeperHeightMeters": 0.12,
+  "sleeperSpacingMeters": 0.72,
+  "ballastTopWidthMeters": 2.4,
+  "ballastBaseWidthMeters": 3.2,
+  "ballastDepthMeters": 0.26,
+  "verticalDatum": "railhead at Y=0; nominal flat prototype"
+}

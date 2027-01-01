@@ -28,6 +28,7 @@
         <h2>Objek inspeksi</h2>
         <button type="button" class="nav-button" data-view="train" aria-pressed="false"><span class="nav-glyph">▣</span><span>Model KRL</span><span class="shortcut">1</span></button>
         <button type="button" class="nav-button" data-view="corridor" aria-pressed="false"><span class="nav-glyph">⇌</span><span>Koridor rel</span><span class="shortcut">2</span></button>
+        <button type="button" class="nav-button" data-view="library" aria-pressed="false"><span class="nav-glyph" aria-hidden="true">◇</span><span>Katalog aset V1</span></button>
       </div>
       <div class="nav-section">
         <h2>Stasiun</h2>
@@ -58,11 +59,16 @@
         <div id="viewport-hints">Seret untuk putar <span>·</span> Gulir untuk zoom</div>
         <div id="viewport-key" class="legend" aria-label="Legenda">
           <span><i class="key-rail"></i>Rel OSM</span>
-          <span><i class="key-prefab"></i>Prefab sintetis</span>
+          <span><i class="key-prefab"></i><span id="prefab-legend">Prefab sintetis</span></span>
           <span><i class="key-osm"></i>Peron OSM</span>
         </div>
       </div>
-      <footer class="scene-footer"><span id="scene-info"></span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></footer>
+      <footer class="scene-footer">
+        <span id="scene-info"></span>
+        <button type="button" id="benchmark-start" hidden>Ukur render</button>
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+      </footer>
+      <p id="benchmark-result" class="field-note" role="status"></p>
     </section>
 
     <aside class="controls panel" aria-label="Pengaturan inspeksi">
@@ -76,6 +82,10 @@
           <label for="train-lod">Detail KRL</label>
           <select id="train-lod"><option value="0">LOD 0</option><option value="1">LOD 1</option><option value="2">LOD 2</option><option value="3">LOD 3</option></select>
         </div>
+        <div id="train-livery-control" class="field-row">
+          <label for="train-livery">Varian KRL</label>
+          <select id="train-livery"></select>
+        </div>
         <div class="door-buttons">
           <button type="button" id="door-left" aria-pressed="false" disabled>Kiri</button>
           <button type="button" id="door-right" aria-pressed="false" disabled>Kanan</button>
@@ -85,6 +95,7 @@
           <button type="button" id="look-right">Lihat kanan</button>
         </div>
         <p id="door-state" class="field-note" aria-live="polite">Kedua sisi tertutup</p>
+        <label class="check-row"><input id="door-sound" type="checkbox"> Putar efek pintu</label>
         <label class="check-row"><input id="show-door-markers" type="checkbox" checked> Penanda bukaan pintu</label>
       </section>
       <section id="station-controls" class="control-section">
@@ -99,17 +110,74 @@
         </div>
         <label class="check-row"><input id="show-prefab" type="checkbox" checked> Prefab stasiun</label>
         <label class="check-row"><input id="show-osm" type="checkbox" checked> Geometri peron OSM</label>
+        <label class="check-row"><input id="show-cc0-kit" type="checkbox"> Bandingkan aset CC0 di marker</label>
+        <div id="cc0-context-control" class="field-row" hidden>
+          <label for="cc0-context">Adegan uji</label>
+          <select id="cc0-context">
+            <option value="vehicle">Kendaraan</option>
+            <option value="depot">Dipo</option>
+            <option value="crossing">Perlintasan</option>
+            <option value="scenery">Lingkungan stasiun</option>
+            <option value="npc">NPC peron</option>
+          </select>
+        </div>
+        <div id="cc0-vehicle-control" class="field-row" hidden>
+          <label for="cc0-vehicle">Kendaraan uji</label>
+          <select id="cc0-vehicle"></select>
+        </div>
+        <label id="cc0-gate-control" class="check-row" hidden><input id="cc0-gate-raised" type="checkbox"> Angkat palang uji</label>
+        <p id="cc0-fit-note" class="field-note" hidden></p>
         <div class="metric-card">
           <p id="platform-source" class="eyebrow">JARAK HORIZONTAL DARI SISI KRL</p>
           <p id="track-spacing" class="field-note"></p>
           <dl id="platform-results"><div><dt>Kiri</dt><dd id="gap-left">—</dd></div><div><dt>Kanan</dt><dd id="gap-right">—</dd></div></dl>
           <p id="platform-note" class="field-note"></p>
+          <p id="mapped-stop-note" class="field-note"><a id="mapped-stop-link" href="https://www.openstreetmap.org/" target="_blank" rel="noopener"></a><span id="mapped-stop-offset"></span></p>
+          <p id="platform-height-evidence" class="field-note"></p>
         </div>
       </section>
       <section id="corridor-controls" class="control-section" hidden>
         <h2>Data koridor</h2>
         <p id="corridor-summary" class="field-note"></p>
         <div id="corridor-stations"></div>
+      </section>
+      <section id="library-controls" class="control-section" hidden>
+        <h2>Model katalog</h2>
+        <div class="field-row">
+          <label for="library-line">Lintas</label>
+          <select id="library-line"></select>
+        </div>
+        <div class="field-row">
+          <label for="library-model">Aset</label>
+          <select id="library-model"></select>
+        </div>
+        <div class="field-row">
+          <label for="library-lod">Detail</label>
+          <select id="library-lod"></select>
+        </div>
+        <p id="library-routes" class="field-note"></p>
+        <button id="library-motion" type="button" hidden>Putar animasi</button>
+        <h2 class="audio-title">Pratinjau efek suara</h2>
+        <div id="audio-previews" class="audio-previews"></div>
+        <details class="announcement-preview">
+          <summary>Pengumuman Bahasa Indonesia</summary>
+          <div class="field-row">
+            <label for="announcement-station">Stasiun</label>
+            <select id="announcement-station"></select>
+          </div>
+          <div class="field-row">
+            <label for="announcement-cue">Jenis</label>
+            <select id="announcement-cue">
+              <option value="arriving">Tiba</option>
+              <option value="next">Berikutnya</option>
+              <option value="terminating">Tujuan akhir</option>
+            </select>
+          </div>
+          <p id="announcement-text" class="field-note" lang="id"></p>
+          <button id="announcement-play" type="button">Putar pengumuman</button>
+        </details>
+        <button id="audio-stop" type="button" hidden>Hentikan audio</button>
+        <p id="audio-status" class="field-note" role="status"></p>
       </section>
     </aside>
   </main>

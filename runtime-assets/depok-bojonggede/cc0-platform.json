@@ -1,0 +1,17 @@
+{
+  "id": "cc0-platform",
+  "label": "Peron Tevy",
+  "category": "station",
+  "fit": {
+    "lengthMeters": 12,
+    "widthMeters": 3.68,
+    "frontZMeters": 1.75,
+    "deckMeters": 1.19
+  },
+  "provenance": "Tevy",
+  "version": "v2",
+  "source": "https://tevy.dev/models/station-platform",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "cc0-models-notice.txt"
+}

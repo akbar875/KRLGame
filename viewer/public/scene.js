@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { KTX2Loader } from 'three/addons/loaders/KTX2Loader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const railColor = 0x6ed9eb;
@@ -8,7 +10,7 @@ const lightRail = 0xb6edf2;
 const mutedRail = 0x537e85;
 const osmColor = 0xf877e7;
 const up = new THREE.Vector3(0, 1, 0);
-const loader = new GLTFLoader();
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
 const pendingModels = new Map();
 
 export async function loadModel(file) {
@@ -53,7 +55,7 @@ function strip(points, width, offset, height, color) {
   return mesh(geometry, new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide }));
 }
 
-function sleepers(points) {
+function sleepers(points, profile) {
   const positions = [];
   let remaining = 0;
   for (let i = 1; i < points.length; i++) {
@@ -63,18 +65,18 @@ function sleepers(points) {
     const yaw = Math.atan2(to.x - from.x, to.z - from.z);
     while (remaining < length) {
       positions.push([from.clone().lerp(to, remaining / length), yaw]);
-      remaining += .72;
+      remaining += profile.sleeperSpacingMeters;
     }
     remaining -= length;
   }
   const object = new THREE.InstancedMesh(
-    new THREE.BoxGeometry(1.68, .026, .18),
-    new THREE.MeshBasicMaterial({ color: 0x455354 }),
+    new THREE.BoxGeometry(profile.sleeperWidthMeters, profile.sleeperHeightMeters, profile.sleeperDepthMeters),
+    new THREE.MeshStandardMaterial({ color: 0x706963, roughness: .9 }),
     positions.length,
   );
   const transform = new THREE.Object3D();
   positions.forEach(([point, yaw], index) => {
-    transform.position.copy(point).setY(-.027);
+    transform.position.copy(point).setY(-profile.railHeightMeters - profile.sleeperHeightMeters / 2);
     transform.rotation.y = yaw;
     transform.updateMatrix();
     object.setMatrixAt(index, transform.matrix);
@@ -83,7 +85,30 @@ function sleepers(points) {
   return object;
 }
 
-export function rails(points, { overview = false, context = false, selected = false } = {}) {
+function sweep(points, section, material) {
+  const rings = points.map((point, i) => {
+    const tangent = points[Math.min(i + 1, points.length - 1)].clone().sub(points[Math.max(i - 1, 0)]).normalize();
+    return section.map(([x, y]) => [point.x + tangent.z * x, y, point.z - tangent.x * x]);
+  });
+  const vertices = [];
+  for (let i = 1; i < rings.length; i++) {
+    for (let j = 0; j < section.length; j++) {
+      const k = (j + 1) % section.length;
+      const [a, b, c, d] = [rings[i - 1][j], rings[i - 1][k], rings[i][j], rings[i][k]];
+      vertices.push(...a, ...b, ...c, ...b, ...d, ...c);
+    }
+  }
+  for (let j = 1; j < section.length - 1; j++) {
+    vertices.push(...rings[0][0], ...rings[0][j + 1], ...rings[0][j]);
+    vertices.push(...rings.at(-1)[0], ...rings.at(-1)[j], ...rings.at(-1)[j + 1]);
+  }
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3));
+  geometry.computeVertexNormals();
+  return mesh(geometry, material);
+}
+
+export function rails(points, { overview = false, context = false, selected = false, profile } = {}) {
   const group = new THREE.Group();
   if (points.length < 2) return group;
   if (overview) {
@@ -91,11 +116,20 @@ export function rails(points, { overview = false, context = false, selected = fa
   } else if (context) {
     group.add(strip(points, .10, -.534, -.011, mutedRail), strip(points, .10, .534, -.011, mutedRail));
   } else {
-    group.add(
-      strip(points, .095, -.534, .014, selected ? lightRail : railColor),
-      strip(points, .095, .534, .014, selected ? lightRail : railColor),
-      sleepers(points),
-    );
+    const ballastTop = -profile.railHeightMeters - profile.sleeperHeightMeters;
+    const ballastBase = ballastTop - profile.ballastDepthMeters;
+    const ballast = new THREE.MeshStandardMaterial({ color: 0x645a50, roughness: 1 });
+    const steel = new THREE.MeshStandardMaterial({ color: selected ? lightRail : railColor, metalness: .45, roughness: .36 });
+    group.add(sweep(points, [
+      [-profile.ballastBaseWidthMeters / 2, ballastBase], [profile.ballastBaseWidthMeters / 2, ballastBase],
+      [profile.ballastTopWidthMeters / 2, ballastTop], [-profile.ballastTopWidthMeters / 2, ballastTop],
+    ], ballast), sleepers(points, profile));
+    for (const side of [-1, 1]) {
+      const x = side * (profile.gaugeMeters + profile.railWidthMeters) / 2;
+      const left = x - profile.railWidthMeters / 2;
+      const right = x + profile.railWidthMeters / 2;
+      group.add(sweep(points, [[left, -profile.railHeightMeters], [right, -profile.railHeightMeters], [right, 0], [left, 0]], steel));
+    }
   }
   return group;
 }
@@ -128,9 +162,9 @@ export function platformOverlay(platforms) {
 export function ground(size, divisions) {
   const floor = mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshBasicMaterial({ color: 0x18272e }));
   floor.rotation.x = -Math.PI / 2;
-  floor.position.y = -.2;
+  floor.position.y = -.512;
   const grid = new THREE.GridHelper(size, divisions, 0x42656a, 0x2a3e45);
-  grid.position.y = -.064;
+  grid.position.y = -.508;
   grid.material.depthWrite = false;
   return new THREE.Group().add(floor, grid);
 }
@@ -181,6 +215,9 @@ export function createScene(viewport, labelLayer) {
   const renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
   renderer.setClearColor(0x172429);
+  loader.setKTX2Loader(new KTX2Loader()
+    .setTranscoderPath('/three/examples/jsm/libs/basis/')
+    .detectSupport(renderer));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
   viewport.prepend(renderer.domElement);
@@ -288,5 +325,14 @@ export function createScene(viewport, labelLayer) {
     }
   }
 
-  return { draw, label, setWorld, setCamera, invalidate };
+  function renderStats() {
+    const { calls, triangles } = renderer.info.render;
+    const { width, height } = renderer.domElement;
+    const context = renderer.getContext();
+    const debugInfo = context.getExtension('WEBGL_debug_renderer_info');
+    const gpu = debugInfo ? context.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL) : 'GPU tidak terdeteksi';
+    return { calls, triangles, width, height, gpu };
+  }
+
+  return { draw, label, setWorld, setCamera, invalidate, renderStats };
 }

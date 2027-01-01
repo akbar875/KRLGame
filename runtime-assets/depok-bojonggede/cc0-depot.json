@@ -1,0 +1,14 @@
+{
+  "id": "cc0-depot",
+  "label": "Bangunan dipo kayu Mint",
+  "category": "depot",
+  "fit": {
+    "scale": 7.8
+  },
+  "provenance": "Mint",
+  "version": "2026-12-31",
+  "source": "https://mint.gg/free-3d-models/wooden-train-depot",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "cc0-models-notice.txt"
+}

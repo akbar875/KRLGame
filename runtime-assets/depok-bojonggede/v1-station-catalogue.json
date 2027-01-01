@@ -1,0 +1,578 @@
+{
+  "accuracyClass": "osm-membership-synthetic-prefabs",
+  "serviceStatus": "not-verified",
+  "snapshot": "../../source-art/depok-bojonggede/osm-v1-station-members.json",
+  "provenance": "https://api.openstreetmap.org/api/0.6/",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "sourceSha256": "ed03bb5e8d9f08f3ed79f9a7850d1e702e71f1236a9620e962f8f9b6d515657c",
+  "lines": [
+    {
+      "name": "Bogor",
+      "relations": [
+        {
+          "id": 16877210,
+          "version": 25
+        },
+        {
+          "id": 16877211,
+          "version": 25
+        },
+        {
+          "id": 16877212,
+          "version": 32
+        },
+        {
+          "id": 16877213,
+          "version": 30
+        }
+      ],
+      "stations": [
+        {
+          "id": "bogor",
+          "label": "Bogor",
+          "asset": "station-bogor"
+        },
+        {
+          "id": "bojong-gede",
+          "label": "Bojong Gede",
+          "asset": "station-bojong-gede"
+        },
+        {
+          "id": "cawang",
+          "label": "Cawang",
+          "asset": "station-cawang"
+        },
+        {
+          "id": "cibinong",
+          "label": "Cibinong",
+          "asset": "station-cibinong"
+        },
+        {
+          "id": "cikini",
+          "label": "Cikini",
+          "asset": "station-cikini"
+        },
+        {
+          "id": "cilebut",
+          "label": "Cilebut",
+          "asset": "station-cilebut"
+        },
+        {
+          "id": "citayam",
+          "label": "Citayam",
+          "asset": "station-citayam"
+        },
+        {
+          "id": "depok",
+          "label": "Depok",
+          "asset": "station-depok"
+        },
+        {
+          "id": "depok-baru",
+          "label": "Depok Baru",
+          "asset": "station-depok-baru"
+        },
+        {
+          "id": "duren-kalibata",
+          "label": "Duren Kalibata",
+          "asset": "station-duren-kalibata"
+        },
+        {
+          "id": "gondangdia",
+          "label": "Gondangdia",
+          "asset": "station-gondangdia"
+        },
+        {
+          "id": "jakarta-kota",
+          "label": "Jakarta Kota",
+          "asset": "station-jakarta-kota"
+        },
+        {
+          "id": "jayakarta",
+          "label": "Jayakarta",
+          "asset": "station-jayakarta"
+        },
+        {
+          "id": "juanda",
+          "label": "Juanda",
+          "asset": "station-juanda"
+        },
+        {
+          "id": "lenteng-agung",
+          "label": "Lenteng Agung",
+          "asset": "station-lenteng-agung"
+        },
+        {
+          "id": "mangga-besar",
+          "label": "Mangga Besar",
+          "asset": "station-mangga-besar"
+        },
+        {
+          "id": "manggarai",
+          "label": "Manggarai",
+          "asset": "station-manggarai"
+        },
+        {
+          "id": "nambo",
+          "label": "Nambo",
+          "asset": "station-nambo"
+        },
+        {
+          "id": "pasar-minggu",
+          "label": "Pasar Minggu",
+          "asset": "station-pasar-minggu"
+        },
+        {
+          "id": "pasar-minggu-baru",
+          "label": "Pasar Minggu Baru",
+          "asset": "station-pasar-minggu-baru"
+        },
+        {
+          "id": "pondok-cina",
+          "label": "Pondok Cina",
+          "asset": "station-pondok-cina"
+        },
+        {
+          "id": "sawah-besar",
+          "label": "Sawah Besar",
+          "asset": "station-sawah-besar"
+        },
+        {
+          "id": "tanjung-barat",
+          "label": "Tanjung Barat",
+          "asset": "station-tanjung-barat"
+        },
+        {
+          "id": "tebet",
+          "label": "Tebet",
+          "asset": "station-tebet"
+        },
+        {
+          "id": "universitas-indonesia",
+          "label": "Universitas Indonesia",
+          "asset": "station-universitas-indonesia"
+        },
+        {
+          "id": "universitas-pancasila",
+          "label": "Universitas Pancasila",
+          "asset": "station-universitas-pancasila"
+        }
+      ]
+    },
+    {
+      "name": "Cikarang",
+      "relations": [
+        {
+          "id": 2922163,
+          "version": 129
+        },
+        {
+          "id": 15094545,
+          "version": 67
+        },
+        {
+          "id": 15097496,
+          "version": 44
+        },
+        {
+          "id": 15097497,
+          "version": 49
+        },
+        {
+          "id": 15097498,
+          "version": 35
+        },
+        {
+          "id": 15097499,
+          "version": 33
+        },
+        {
+          "id": 15097500,
+          "version": 41
+        },
+        {
+          "id": 15097501,
+          "version": 53
+        },
+        {
+          "id": 15097502,
+          "version": 32
+        },
+        {
+          "id": 15097503,
+          "version": 24
+        },
+        {
+          "id": 15097504,
+          "version": 27
+        },
+        {
+          "id": 15097505,
+          "version": 25
+        },
+        {
+          "id": 15097506,
+          "version": 50
+        },
+        {
+          "id": 15097507,
+          "version": 48
+        }
+      ],
+      "stations": [
+        {
+          "id": "angke",
+          "label": "Angke",
+          "asset": "station-angke"
+        },
+        {
+          "id": "bekasi",
+          "label": "Bekasi",
+          "asset": "station-bekasi"
+        },
+        {
+          "id": "bekasi-timur",
+          "label": "Bekasi Timur",
+          "asset": "station-bekasi-timur"
+        },
+        {
+          "id": "bni-city",
+          "label": "BNI City",
+          "asset": "station-bni-city"
+        },
+        {
+          "id": "buaran",
+          "label": "Buaran",
+          "asset": "station-buaran"
+        },
+        {
+          "id": "cakung",
+          "label": "Cakung",
+          "asset": "station-cakung"
+        },
+        {
+          "id": "cibitung",
+          "label": "Cibitung",
+          "asset": "station-cibitung"
+        },
+        {
+          "id": "cikarang",
+          "label": "Cikarang",
+          "asset": "station-cikarang"
+        },
+        {
+          "id": "duri",
+          "label": "Duri",
+          "asset": "station-duri"
+        },
+        {
+          "id": "gang-sentiong",
+          "label": "Gang Sentiong",
+          "asset": "station-gang-sentiong"
+        },
+        {
+          "id": "jatinegara",
+          "label": "Jatinegara",
+          "asset": "station-jatinegara"
+        },
+        {
+          "id": "kampung-bandan",
+          "label": "Kampung Bandan",
+          "asset": "station-kampung-bandan"
+        },
+        {
+          "id": "kemayoran",
+          "label": "Kemayoran",
+          "asset": "station-kemayoran"
+        },
+        {
+          "id": "klender",
+          "label": "Klender",
+          "asset": "station-klender"
+        },
+        {
+          "id": "klender-baru",
+          "label": "Klender Baru",
+          "asset": "station-klender-baru"
+        },
+        {
+          "id": "kramat",
+          "label": "Kramat",
+          "asset": "station-kramat"
+        },
+        {
+          "id": "kranji",
+          "label": "Kranji",
+          "asset": "station-kranji"
+        },
+        {
+          "id": "manggarai",
+          "label": "Manggarai",
+          "asset": "station-manggarai"
+        },
+        {
+          "id": "matraman",
+          "label": "Matraman",
+          "asset": "station-matraman"
+        },
+        {
+          "id": "metland-telagamurni",
+          "label": "Metland Telagamurni",
+          "asset": "station-metland-telagamurni"
+        },
+        {
+          "id": "pasar-senen",
+          "label": "Pasar Senen",
+          "asset": "station-pasar-senen"
+        },
+        {
+          "id": "pondok-jati",
+          "label": "Pondok Jati",
+          "asset": "station-pondok-jati"
+        },
+        {
+          "id": "rajawali",
+          "label": "Rajawali",
+          "asset": "station-rajawali"
+        },
+        {
+          "id": "sudirman",
+          "label": "Sudirman",
+          "asset": "station-sudirman"
+        },
+        {
+          "id": "tambun",
+          "label": "Tambun",
+          "asset": "station-tambun"
+        },
+        {
+          "id": "tanah-abang",
+          "label": "Tanah Abang",
+          "asset": "station-tanah-abang"
+        }
+      ]
+    },
+    {
+      "name": "Rangkasbitung",
+      "relations": [
+        {
+          "id": 2922215,
+          "version": 56
+        },
+        {
+          "id": 15094546,
+          "version": 27
+        }
+      ],
+      "stations": [
+        {
+          "id": "cicayur",
+          "label": "Cicayur",
+          "asset": "station-cicayur"
+        },
+        {
+          "id": "cilejit",
+          "label": "Cilejit",
+          "asset": "station-cilejit"
+        },
+        {
+          "id": "cisauk",
+          "label": "Cisauk",
+          "asset": "station-cisauk"
+        },
+        {
+          "id": "citeras",
+          "label": "Citeras",
+          "asset": "station-citeras"
+        },
+        {
+          "id": "daru",
+          "label": "Daru",
+          "asset": "station-daru"
+        },
+        {
+          "id": "jatake",
+          "label": "Jatake",
+          "asset": "station-jatake"
+        },
+        {
+          "id": "jurangmangu",
+          "label": "Jurangmangu",
+          "asset": "station-jurangmangu"
+        },
+        {
+          "id": "kebayoran",
+          "label": "Kebayoran",
+          "asset": "station-kebayoran"
+        },
+        {
+          "id": "maja",
+          "label": "Maja",
+          "asset": "station-maja"
+        },
+        {
+          "id": "palmerah",
+          "label": "Palmerah",
+          "asset": "station-palmerah"
+        },
+        {
+          "id": "parung-panjang",
+          "label": "Parung Panjang",
+          "asset": "station-parung-panjang"
+        },
+        {
+          "id": "pondok-ranji",
+          "label": "Pondok Ranji",
+          "asset": "station-pondok-ranji"
+        },
+        {
+          "id": "rangkasbitung",
+          "label": "Rangkasbitung",
+          "asset": "station-rangkasbitung"
+        },
+        {
+          "id": "rawa-buntu",
+          "label": "Rawa Buntu",
+          "asset": "station-rawa-buntu"
+        },
+        {
+          "id": "serpong",
+          "label": "Serpong",
+          "asset": "station-serpong"
+        },
+        {
+          "id": "sudimara",
+          "label": "Sudimara",
+          "asset": "station-sudimara"
+        },
+        {
+          "id": "tanah-abang",
+          "label": "Tanah Abang",
+          "asset": "station-tanah-abang"
+        },
+        {
+          "id": "tenjo",
+          "label": "Tenjo",
+          "asset": "station-tenjo"
+        },
+        {
+          "id": "tigaraksa",
+          "label": "Tigaraksa",
+          "asset": "station-tigaraksa"
+        }
+      ]
+    },
+    {
+      "name": "Tangerang",
+      "relations": [
+        {
+          "id": 2922235,
+          "version": 48
+        },
+        {
+          "id": 17193463,
+          "version": 19
+        }
+      ],
+      "stations": [
+        {
+          "id": "batu-ceper",
+          "label": "Batu Ceper",
+          "asset": "station-batu-ceper"
+        },
+        {
+          "id": "bojong-indah",
+          "label": "Bojong Indah",
+          "asset": "station-bojong-indah"
+        },
+        {
+          "id": "duri",
+          "label": "Duri",
+          "asset": "station-duri"
+        },
+        {
+          "id": "grogol",
+          "label": "Grogol",
+          "asset": "station-grogol"
+        },
+        {
+          "id": "kalideres",
+          "label": "Kalideres",
+          "asset": "station-kalideres"
+        },
+        {
+          "id": "pesing",
+          "label": "Pesing",
+          "asset": "station-pesing"
+        },
+        {
+          "id": "poris",
+          "label": "Poris",
+          "asset": "station-poris"
+        },
+        {
+          "id": "rawa-buaya",
+          "label": "Rawa Buaya",
+          "asset": "station-rawa-buaya"
+        },
+        {
+          "id": "taman-kota",
+          "label": "Taman Kota",
+          "asset": "station-taman-kota"
+        },
+        {
+          "id": "tanah-tinggi",
+          "label": "Tanah Tinggi",
+          "asset": "station-tanah-tinggi"
+        },
+        {
+          "id": "tangerang",
+          "label": "Tangerang",
+          "asset": "station-tangerang"
+        }
+      ]
+    },
+    {
+      "name": "Tanjung Priok",
+      "relations": [
+        {
+          "id": 2922237,
+          "version": 27
+        },
+        {
+          "id": 17193008,
+          "version": 7
+        }
+      ],
+      "stations": [
+        {
+          "id": "ancol",
+          "label": "Ancol",
+          "asset": "station-ancol"
+        },
+        {
+          "id": "jakarta-international-stadium",
+          "label": "Jakarta International Stadium",
+          "asset": "station-jakarta-international-stadium"
+        },
+        {
+          "id": "jakarta-kota",
+          "label": "Jakarta Kota",
+          "asset": "station-jakarta-kota"
+        },
+        {
+          "id": "kampung-bandan",
+          "label": "Kampung Bandan",
+          "asset": "station-kampung-bandan"
+        },
+        {
+          "id": "tanjung-priok",
+          "label": "Tanjung Priok",
+          "asset": "station-tanjung-priok"
+        }
+      ]
+    }
+  ]
+}

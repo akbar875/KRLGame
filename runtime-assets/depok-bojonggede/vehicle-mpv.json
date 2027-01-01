@@ -1,0 +1,6 @@
+{
+  "id": "vehicle-mpv",
+  "label": "Mobil MPV",
+  "category": "vehicle",
+  "accuracyClass": "original-synthetic"
+}

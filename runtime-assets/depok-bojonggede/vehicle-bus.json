@@ -1,0 +1,6 @@
+{
+  "id": "vehicle-bus",
+  "label": "Bus",
+  "category": "vehicle",
+  "accuracyClass": "original-synthetic"
+}

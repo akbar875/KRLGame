@@ -1,0 +1,6 @@
+{
+  "id": "vehicle-hatchback",
+  "label": "Mobil hatchback",
+  "category": "vehicle",
+  "accuracyClass": "original-synthetic"
+}

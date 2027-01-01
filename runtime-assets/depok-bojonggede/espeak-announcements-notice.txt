@@ -1,0 +1,17 @@
+Lintas KRL – original Indonesian simulation announcements
+
+The text master is source-art/depok-bojonggede/announcements.id-ID.json.
+The speaker is the native Indonesian (id) formant voice of eSpeak NG 1.52.0.
+No third-party sound recording, operator announcement, or voice sample is
+used. The Windows release package used for authoring was espeak-ng.msi.
+SHA-256: 7f673c709ea5dd579d3b5ebb98688cc575328a6ab7438d2bc405b88cedaeafb9
+
+Engine release: https://github.com/espeak-ng/espeak-ng/releases/tag/1.52.0
+Language definition: https://github.com/espeak-ng/espeak-ng/blob/1.52.0/espeak-ng-data/lang/poz/id
+Engine licence: GPL-3.0-or-later, https://github.com/espeak-ng/espeak-ng
+The engine is an authoring tool and is not bundled. GPLv3 section 2 describes
+when program output is covered: https://www.gnu.org/licenses/gpl-3.0.html#section2
+
+Audio is rendered from the project text, converted to mono PCM16 at 24 kHz,
+and stored as WAV. Distribution of project-authored material remains subject
+to the project's publication approval.

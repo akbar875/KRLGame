@@ -1,7 +1,7 @@
 import * as THREE from 'three';
+import { sampleProfile, stationPlacement } from './station-frame.js';
 
 const metersPerDegree = 6371008.8 * Math.PI / 180;
-const up = new THREE.Vector3(0, 1, 0);
 export const sideX = { left: 1, right: -1 };
 
 export function project(lon, lat, reference) {
@@ -13,21 +13,15 @@ export function project(lon, lat, reference) {
 }
 
 export function stationFrame(routes, stationIndex) {
-  const centers = [];
-  const tangent = new THREE.Vector3();
-  for (const route of routes) {
-    const stop = route.stops[stationIndex];
-    const index = route.samples.findIndex(sample => sample.nodeId === stop.nodeId);
-    centers.push(route.points[index]);
-    const from = Math.max(0, index - 1);
-    const to = Math.min(route.points.length - 1, index + 1);
-    tangent.add(route.points[to].clone().sub(route.points[from]).normalize());
-  }
-  tangent.normalize();
-  const center = centers[0].clone().lerp(centers[1], .5);
-  const yaw = Math.atan2(tangent.x, tangent.z);
-  const local = point => point.clone().sub(center).applyAxisAngle(up, -yaw);
-  return { center, yaw, local, trackCenters: centers.map(local) };
+  const frame = stationPlacement(routes.map(route => ({
+    ...route, points: route.points.map(point => point.toArray()),
+  })), stationIndex);
+  return {
+    center: new THREE.Vector3(...frame.center),
+    yaw: frame.yaw,
+    local: point => new THREE.Vector3(...frame.local(point.toArray())),
+    trackCenters: frame.trackCenters.map(point => new THREE.Vector3(...point)),
+  };
 }
 
 export function mappedPlatforms(geojson, reference, stationId, local) {
@@ -53,7 +47,7 @@ function crossSection(lines, z) {
   return intersections;
 }
 
-export function comparePlatforms(platforms, trainPosition, doors, prefabDecks) {
+export function comparePlatforms(platforms, trainPosition, doors, prefabEdges) {
   const lines = platforms.flatMap(platform => platform.rings);
   const results = {};
   for (const side of ['left', 'right']) {
@@ -70,9 +64,10 @@ export function comparePlatforms(platforms, trainPosition, doors, prefabDecks) {
     for (const door of doors.filter(door => door.side === side)) {
       const doorZ = trainPosition.z + door.position[2];
       const doorOffset = Math.abs(door.position[0]);
-      const gapsAtDoor = prefabDecks.flatMap(deck => {
-        if (doorZ < deck.min.z || doorZ > deck.max.z) return [];
-        const endpoints = [deck.min.x, deck.max.x].map(x => (x - trainPosition.x) * sign);
+      const gapsAtDoor = prefabEdges.flatMap(({ profile, side: deckSide, width }) => {
+        if (doorZ < profile[0][0] || doorZ > profile.at(-1)[0]) return [];
+        const edge = sampleProfile(profile, doorZ);
+        const endpoints = [edge, edge + deckSide * width].map(x => (x - trainPosition.x) * sign);
         const near = Math.max(0, Math.min(...endpoints));
         return Math.max(...endpoints) >= 0 && near <= 12 ? [near - doorOffset] : [];
       });

@@ -22,7 +22,7 @@ Dunia dibangun dari geometri rel, posisi stasiun, jalan, bangunan dan perlintasa
 
 **Lintas KRL adalah proyek independen yang tidak memiliki izin dari PT Kereta Api Indonesia (KAI) maupun KAI Commuter.** Untuk V1, gunakan identitas, model kereta dan stasiun, livery, papan nama, UI, efek suara dan pengumuman orisinal. Keluarkan logo, livery, peta, foto, rekaman, jadwal dan materi resmi KAI dan KAI Commuter. Paket awal menggunakan geografi yang boleh didistribusikan dan jadwal buatan proyek berlabel **Jadwal simulasi (sintetis)**.
 
-**Utamakan opsi gratis** untuk aset, data, alat dan layanan jika memenuhi kebutuhan proyek. Untuk aset dan data eksternal, periksa hak penggunaan dan redistribusi untuk web serta repositori publik, lalu catat sumber, lisensi dan atribusi.
+**Gunakan hanya aset dan data buatan proyek atau sumber eksternal gratis dengan lisensi publik yang sudah mengizinkan penggunaan dan redistribusi di web dan repositori publik.** Pengadaan tidak mencakup pengajuan izin, permohonan arsip, atau menghubungi pihak mana pun untuk mendapatkan persetujuan. Jika sumber mensyaratkan izin tambahan, berbayar, atau lisensinya tidak jelas, pilih pengganti gratis atau buat sendiri. Catat sumber, lisensi dan atribusi. Utamakan alat dan layanan gratis jika memenuhi kebutuhan proyek.
 
 Game dapat langsung dimainkan melalui browser tanpa instalasi, login, registrasi, nama pemain atau akun. Seluruh state permainan hanya berada dalam memori selama halaman terbuka dan tidak dipersistenkan. Rendering menyesuaikan kemampuan perangkat dan tidak memuat seluruh jaringan sekaligus. Dunia disusun dalam paket geospasial dan chunk sehingga perangkat hanya merender bagian relevan di sekitar sudut pandang dan perjalanan aktif.
 
@@ -349,7 +349,7 @@ Kategori:
 
 Gunakan Web Audio API dengan mixer master, train, environment, passengers, announcements dan UI. Suara spasial mengikuti posisi listener kamera. Traksi/rel dan ambience memakai loop yang crossfade dengan kecepatan dan area. Pengumuman memiliki prioritas dan tidak saling menumpuk tanpa kontrol. Saat tab tidak aktif, audio dihentikan atau diredam sesuai state.
 
-Aktifkan AudioContext melalui interaksi pemain. Gunakan subtitle/teks pengumuman, volume tiap kategori, mute dan opsi mengurangi suara mendadak. Gunakan rekaman original, voice-over sendiri, TTS yang memenuhi lisensi, atau audio dengan izin. Jangan mengambil rekaman pengumuman, musik atau efek resmi tanpa hak penggunaan.
+Aktifkan AudioContext melalui interaksi pemain. Gunakan subtitle/teks pengumuman, volume tiap kategori, mute dan opsi mengurangi suara mendadak. Gunakan rekaman dan voice-over buatan proyek, TTS yang memenuhi ketentuan sumber, atau audio gratis dengan lisensi publik yang sesuai. Keluarkan rekaman pengumuman dan efek resmi KAI dan KAI Commuter.
 
 ### FR-12 HUD dan evaluasi perjalanan (P0)
 
@@ -790,7 +790,7 @@ Kontrak sengaja tidak memuat import Three.js, React atau DOM pada simulation. Hi
 - ADR untuk keputusan engine, CRS, streaming, worker, penyimpanan dan versi dataset.
 - AGENTS.md: aturan arsitektur, coding conventions, perintah CI, larangan dependency dan checklist test bagi kontributor/Codex.
 - Branch pendek, conventional commits, small pull requests, code review.
-- Setiap issue mencantumkan status proyek tanpa izin dari KAI maupun KAI Commuter serta prioritas opsi gratis jika memenuhi kebutuhan proyek. Terapkan pemeriksaan lisensi, atribusi dan hak redistribusi saat menggunakan aset atau data eksternal.
+- Setiap issue mencantumkan status proyek tanpa izin dari KAI maupun KAI Commuter. Gunakan hanya aset dan data buatan proyek atau sumber eksternal gratis dengan lisensi publik yang mengizinkan penggunaan dan redistribusi tanpa permohonan izin terpisah. Catat atribusi yang diwajibkan.
 - Definition of Ready: acceptance criteria, data/assets tersedia, risiko teridentifikasi.
 - Definition of Done: kode, test, dokumen, data provenance, accessibility dan performance impact lengkap.
 - CI memblokir merge pada type errors, test gagal, lint gagal, data validation gagal atau vulnerability kritis yang belum ditangani.
@@ -962,7 +962,7 @@ Asset sourcing merupakan stage gate, bukan pekerjaan yang ditunda hingga fitur g
 
 ### 23.1 Urutan kerja yang wajib
 1. Buat asset register yang mencakup semua lintas, semua formasi akan dirilis, stasiun/peron, kabin dan interior, material, rel, perlintasan, lingkungan, NPC, kendaraan, audio, UI, jadwal dan peta.
-2. Untuk komponen generik pihak ketiga, prioritaskan CC0 atau CC BY dengan pemeriksaan asal karya, syarat distribusi dan atribusi.
+2. Untuk komponen generik pihak ketiga, gunakan sumber gratis dengan lisensi publik yang sesuai, misalnya CC0 atau CC BY. Periksa asal karya, syarat distribusi dan atribusi. Jika perlu menghubungi pihak lain untuk memperoleh persetujuan, ganti sumber atau buat aset orisinal.
 3. Produksi aset khas orisinal untuk KRL, gerbong, dipo, stasiun, signage dan pengumuman. Gunakan hanya komponen generik dengan hak yang terverifikasi.
 4. Verifikasi lisensi per file dan bukti sumber; catat asset ID, URL, pembuat, lisensi, versi/hash, format, ukuran, polygon, material, animasi, dimensi dan status.
 5. Siapkan master source, runtime GLB/texture/audio serta LOD. Periksa orientation, scale, pivot, material, rig, animation clips dan metadata domain.

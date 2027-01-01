@@ -1,3 +1,10 @@
 # Preserve the exact bytes used by the asset manifest checksums.
 /runtime-assets/** -text
 /source-art/depok-bojonggede/osm-overpass.json -text
+/source-art/depok-bojonggede/osm-v1-station-members.json -text
+/source-art/depok-bojonggede/osm-stop-evidence.json -text
+/source-art/depok-bojonggede/audio/kenney-interface-license.txt -text
+/source-art/depok-bojonggede/audio/rail-recordings-license.txt -text
+/source-art/depok-bojonggede/audio/espeak-announcements-notice.txt -text
+/source-art/depok-bojonggede/third-party/cc0-models-notice.txt -text
+/source-art/depok-bojonggede/ui/inter-ofl.txt -text

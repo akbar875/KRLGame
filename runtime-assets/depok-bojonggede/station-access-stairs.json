@@ -1,0 +1,6 @@
+{
+  "id": "station-access-stairs",
+  "label": "Tangga akses peron",
+  "category": "station",
+  "accuracyClass": "original-synthetic"
+}

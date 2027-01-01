@@ -1,6 +1,8 @@
 {
   "lengthMeters": 20,
   "dimensionsSource": "synthetic",
+  "family": "komuter-modular",
+  "livery": "teal",
   "bogieCentersZ": [
     -6.6,
     6.6

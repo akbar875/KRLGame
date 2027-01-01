@@ -1,0 +1,17 @@
+{
+  "id": "cc0-track",
+  "label": "Rel lurus Tevy",
+  "category": "rail",
+  "fit": {
+    "lengthMeters": 10,
+    "gaugeMeters": 1.43437,
+    "railheadMeters": 0.636,
+    "halfBallastMeters": 2.365
+  },
+  "provenance": "Tevy",
+  "version": "v1",
+  "source": "https://tevy.dev/models/rail-track-straight",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "cc0-models-notice.txt"
+}

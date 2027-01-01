@@ -1,0 +1,15 @@
+E233-3000Accelerate.ogg
+Creator: E217
+Source: https://commons.wikimedia.org/wiki/File:E233-3000Accelerate.ogg
+Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+Adaptation: source seconds 5–16 with fades, converted to mono PCM16 at 24 kHz.
+
+Trains through a railwa.ogg
+Creator: ezwa
+Source: https://commons.wikimedia.org/wiki/File:Trains_through_a_railwa.ogg
+The author dedicated this field recording to the public domain. The Commons
+file page also records the author's fallback worldwide permission to use the
+work for any purpose where dedication is unavailable. See the Licensing
+section of the file page for the exact permission.
+Adaptation: source seconds 56–70 with +18 dB and fades, converted to mono
+PCM16 at 24 kHz.

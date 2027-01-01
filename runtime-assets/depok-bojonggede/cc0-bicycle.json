@@ -1,0 +1,14 @@
+{
+  "id": "cc0-bicycle",
+  "label": "Sepeda kota Tevy",
+  "category": "vehicle",
+  "fit": {
+    "scale": 1
+  },
+  "provenance": "Tevy",
+  "version": "v1",
+  "source": "https://tevy.dev/models/city-bicycle",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "cc0-models-notice.txt"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "rail-end-buffer",
+  "label": "Buffer rel",
+  "category": "rail",
+  "accuracyClass": "original-synthetic"
+}

@@ -4,19 +4,65 @@
   "canopyLength": 78,
   "entranceZ": -36,
   "trim": "teal",
-  "accuracyClass": "synthetic-modular",
+  "boardingSides": [
+    1,
+    -1
+  ],
+  "accuracyClass": "synthetic-layout-aligned-to-osm-stop-markers",
   "platformLengthMeters": 170,
   "trackCenterOffsetsX": [
-    -2.35,
-    2.35
+    -11.696816915282387,
+    11.696816915282387
   ],
   "platformInnerEdgesX": [
-    -3.95,
-    3.95
+    -10.021816915282386,
+    10.021816915282386
+  ],
+  "platformEdges": [
+    {
+      "side": 1,
+      "width": 3.9,
+      "profile": [
+        [
+          -85,
+          -10.514473438248086
+        ],
+        [
+          24.488845284027548,
+          -9.879945603413052
+        ],
+        [
+          34.542440129641335,
+          -9.619688554036797
+        ],
+        [
+          85,
+          -7.924779682254071
+        ]
+      ]
+    },
+    {
+      "side": -1,
+      "width": 3.9,
+      "profile": [
+        [
+          -85,
+          10.514836927467488
+        ],
+        [
+          62.31057646470845,
+          9.660378213573148
+        ],
+        [
+          85,
+          9.344683226235333
+        ]
+      ]
+    }
   ],
   "platformHeightMeters": 1.1,
   "signageNodes": [
-    "StationSign_West",
-    "StationSign_East"
+    "StationSign_Track1",
+    "StationSign_Track2"
   ]
 }

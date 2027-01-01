@@ -12,14 +12,20 @@ export const palette = {
   tactile: { rgb: [0.86, 0.60, 0.045] },
   roof: { rgb: [0.11, 0.20, 0.22] },
   brick: { rgb: [0.60, 0.25, 0.14] },
+  ballast: { rgb: [0.22, 0.20, 0.18] },
+  asphalt: { rgb: [0.12, 0.13, 0.14] },
+  skin: { rgb: [0.48, 0.30, 0.20] },
+  leaf: { rgb: [0.14, 0.28, 0.13] },
+  blue: { rgb: [0.06, 0.22, 0.46] },
+  signalGold: { rgb: [0.82, 0.48, 0.09] },
 };
 
-const makePart = (name, position = [0, 0, 0]) => ({ name, position, boxes: [] });
-const box = (part, material, x, y, z, w, h, l) => {
+export const makePart = (name, position = [0, 0, 0]) => ({ name, position, boxes: [] });
+export const box = (part, material, x, y, z, w, h, l) => {
   part.boxes.push({ material, center: [x, y, z], size: [w, h, l] });
 };
 
-export function train(cab, lod) {
+export function train(cab, lod, livery = 'teal', family = 'komuter-modular') {
   const shell = makePart('Exterior');
   const under = makePart('Undercarriage');
   const saloon = makePart('PassengerInterior');
@@ -30,6 +36,7 @@ export function train(cab, lod) {
   const standingSlots = [];
   const bays = [[-9.55, -7.0], [-5.0, -3.0], [-1.0, 1.0], [3.0, 5.0], [7.0, cab ? 7.55 : 9.55]];
   const doorCenters = [-6, -2, 2, 6];
+  const sagara = family === 'sagara';
 
   box(shell, 'steel', 0, 1.04, 0, 2.82, 0.22, 19.6);
   box(shell, 'steel', 0, 3.57, 0, 2.82, 0.30, 19.6);
@@ -41,9 +48,15 @@ export function train(cab, lod) {
   }
   if (cab) {
     box(shell, 'steel', 0, 1.55, 9.75, 2.78, 1.1, 0.12);
-    box(shell, 'teal', 0, 1.90, 9.827, 2.78, 0.32, 0.03);
+    box(shell, 'teal', 0, 1.90, 9.827, 2.78, sagara ? .54 : .32, 0.03);
     box(shell, 'steel', 0, 3.30, 9.75, 2.78, 0.44, 0.12);
-    box(shell, 'glass', 0, 2.52, 9.76, 2.52, 1.13, 0.07);
+    if (sagara) {
+      box(shell, 'dark', 0, 2.60, 9.77, .13, 1.04, .10);
+      for (const x of [-.66, .66]) box(shell, 'glass', x, 2.60, 9.75, 1.20, .94, .07);
+      box(shell, 'signalGold', 0, 1.58, 9.846, 2.56, .10, .04);
+    } else {
+      box(shell, 'glass', 0, 2.52, 9.76, 2.52, 1.13, 0.07);
+    }
   }
   for (const side of [-1, 1]) {
     const sideName = side === -1 ? 'right' : 'left';
@@ -60,6 +73,7 @@ export function train(cab, lod) {
       const center = (end + start) / 2;
       box(shell, 'steel', side * 1.39, 1.55, center, 0.08, 0.82, span);
       box(shell, 'teal', side * 1.435, 1.78, center, 0.02, 0.27, span);
+      if (sagara) box(shell, 'signalGold', side * 1.448, 1.56, center, .015, .065, span);
       box(shell, 'steel', side * 1.39, 3.21, center, 0.08, 0.58, span);
       box(shell, 'glass', side * 1.399, 2.45, center, 0.044, 0.98, span);
       for (const edge of [start, end]) box(shell, 'steel', side * 1.40, 2.32, edge, 0.11, 2.38, 0.10);
@@ -131,11 +145,25 @@ export function train(cab, lod) {
     box(cabin, 'teal', -0.55, 1.83, 7.99, 0.50, 0.54, 0.12);
     box(cabin, 'light', -0.51, 1.83, 9.14, 0.30, 0.04, 0.17);
     box(cabin, 'steel', -0.18, 1.88, 9.13, 0.04, 0.19, 0.04);
+    if (lod <= 1) {
+      box(cabin, 'roof', -.20, 1.84, 9.03, .95, .08, .42);
+      box(cabin, 'dark', .12, 1.93, 9.14, .23, .12, .18);
+      box(cabin, 'glass', .12, 1.99, 9.14, .15, .006, .12);
+      for (const x of [-.62, -.49, -.36]) box(cabin, 'light', x, 1.885, 8.93, .07, .015, .065);
+      box(cabin, 'brick', .21, 1.899, 8.89, .065, .035, .065);
+      box(cabin, 'steel', -.18, 1.995, 9.13, .095, .045, .055);
+      box(cabin, 'dark', sagara ? .62 : .79, 1.58, 8.14, .29, .14, .35);
+    }
     parts.push(cabin);
   }
 
+  for (const part of [shell, ...parts.filter(part => part.doorSide)]) {
+    for (const shape of part.boxes) {
+      if (shape.material === 'teal') shape.material = livery;
+    }
+  }
   return { parts, metadata: {
-    lengthMeters: 20, dimensionsSource: 'synthetic',
+    lengthMeters: 20, dimensionsSource: 'synthetic', family, livery,
     bogieCentersZ: [-6.6, 6.6], couplerSockets, doors, seatSlots, standingSlots,
     capacity: { seated: seatSlots.length, standing: standingSlots.length, source: 'synthetic visual slots' },
     doorClipDurationSeconds: 1,
@@ -145,20 +173,25 @@ export function train(cab, lod) {
 }
 
 export const stations = [
-  { id: 'depok', label: 'Depok', canopyLength: 78, entranceZ: -36, trim: 'teal' },
-  { id: 'citayam', label: 'Citayam', canopyLength: 62, entranceZ: 34, trim: 'roof' },
-  { id: 'bojong-gede', label: 'Bojong Gede', canopyLength: 90, entranceZ: -46, trim: 'brick' },
+  { id: 'depok', label: 'Depok', canopyLength: 78, entranceZ: -36, trim: 'teal', boardingSides: [1, -1] },
+  { id: 'citayam', label: 'Citayam', canopyLength: 62, entranceZ: 34, trim: 'roof', boardingSides: [-1, 1] },
+  { id: 'bojong-gede', label: 'Bojong Gede', canopyLength: 90, entranceZ: -46, trim: 'brick', boardingSides: [-1, 1] },
 ];
 
 const letters = {
   A: [14, 17, 17, 31, 17, 17, 17], B: [30, 17, 17, 30, 17, 17, 30],
   C: [14, 17, 16, 16, 16, 17, 14], D: [30, 17, 17, 17, 17, 17, 30],
   E: [31, 16, 16, 30, 16, 16, 31], G: [14, 17, 16, 23, 17, 17, 14],
+  H: [17, 17, 17, 31, 17, 17, 17], L: [16, 16, 16, 16, 16, 16, 31],
+  F: [31, 16, 16, 30, 16, 16, 16], Q: [14, 17, 17, 17, 21, 18, 13],
   I: [14, 4, 4, 4, 4, 4, 14], J: [7, 2, 2, 2, 18, 18, 12],
   K: [17, 18, 20, 24, 20, 18, 17], M: [17, 27, 21, 21, 17, 17, 17],
   N: [17, 25, 21, 19, 17, 17, 17], O: [14, 17, 17, 17, 17, 17, 14],
   P: [30, 17, 17, 30, 16, 16, 16], T: [31, 4, 4, 4, 4, 4, 4],
-  Y: [17, 17, 10, 4, 4, 4, 4], ' ': [],
+  R: [30, 17, 17, 30, 20, 18, 17], S: [15, 16, 16, 14, 1, 1, 30],
+  U: [17, 17, 17, 17, 17, 17, 14], W: [17, 17, 17, 21, 21, 27, 17],
+  V: [17, 17, 17, 17, 17, 10, 4], X: [17, 17, 10, 4, 10, 17, 17],
+  Y: [17, 17, 10, 4, 4, 4, 4], Z: [31, 1, 2, 4, 8, 16, 31], ' ': [], '-': [0, 0, 0, 31, 0, 0, 0],
 };
 
 function signText(sign, name, side) {
@@ -175,13 +208,26 @@ function signText(sign, name, side) {
   }
 }
 
-export function station(config, lod) {
+export const platformLength = 170;
+
+export function station(config, lod, trackCenterOffsetsX = [-2.35, 2.35], railProfiles = []) {
   const parts = [];
-  const platformLength = 170;
-  for (const side of [-1, 1]) {
-    const name = side < 0 ? 'West' : 'East';
-    const platform = makePart(`Platform_${name}`);
-    const canopy = makePart(`Canopy_${name}`);
+  const boardingSides = config.boardingSides ?? [-1, 1];
+  const platformInnerEdgesX = [];
+  const platformEdges = [];
+  const signageNodes = [];
+  for (const [index, side] of boardingSides.entries()) {
+    const name = `Track${index + 1}`;
+    const innerEdge = trackCenterOffsetsX[index] + side * (config.boardingSides ? 1.675 : 1.6);
+    const originX = innerEdge - side * 3.95;
+    platformInnerEdgesX.push(innerEdge);
+    const platform = makePart(`Platform_${name}`, [originX, 0, 0]);
+    const canopy = makePart(`Canopy_${name}`, [originX, 0, 0]);
+    const profile = railProfiles[index] ?? [[-platformLength / 2, trackCenterOffsetsX[index]], [platformLength / 2, trackCenterOffsetsX[index]]];
+    platform.path = canopy.path = profile.map(([z, x]) => [z, x - trackCenterOffsetsX[index]]);
+    platformEdges.push({
+      side, width: 3.9, profile: platform.path.map(([z, dx]) => [z, innerEdge + dx]),
+    });
     parts.push(platform, canopy);
     box(platform, 'concrete', side * 5.9, 0.55, 0, 3.9, 1.1, platformLength);
     box(platform, 'tactile', side * 4.24, 1.112, 0, 0.34, 0.025, platformLength);
@@ -200,20 +246,22 @@ export function station(config, lod) {
       for (let z = -78; z <= 78; z += 6) box(platform, 'dark', side * 7.77, 1.65, z, 0.08, 1.1, 0.08);
       box(platform, 'dark', side * 7.77, 2.16, 0, 0.055, 0.07, 161);
     }
-    const sign = makePart(`StationSign_${name}`, [side * 5.55, 3.22, 0]);
+    const sign = makePart(`StationSign_${name}`, [originX + side * 5.55, 3.22, 0]);
+    signageNodes.push(sign.name);
     box(sign, 'ivory', 0, 0, 0, 0.095, 0.53, 2.90);
     if (lod === 0) signText(sign, config.label, side);
     sign.extras = { label: config.label, panelNormal: [-side, 0, 0], printableWidthMeters: 2.65 };
     parts.push(sign);
   }
-  const entrance = makePart('Entrance');
+  const entrance = makePart('Entrance', [Math.max(0, trackCenterOffsetsX[1] - 2.35), 0, 0]);
   box(entrance, 'ivory', 10.45, 1.5, config.entranceZ, 4.9, 3.0, 10.2);
   box(entrance, config.trim, 10.45, 3.16, config.entranceZ, 5.5, 0.33, 11.1);
   box(entrance, 'glass', 10.45, 1.37, config.entranceZ + 5.12, 3.33, 2.36, 0.06);
   parts.push(entrance);
   return { parts, metadata: {
-    ...config, accuracyClass: 'synthetic-modular', platformLengthMeters: platformLength,
-    trackCenterOffsetsX: [-2.35, 2.35], platformInnerEdgesX: [-3.95, 3.95], platformHeightMeters: 1.1,
-    signageNodes: ['StationSign_West', 'StationSign_East'],
+    ...config, boardingSides, accuracyClass: config.boardingSides ? 'synthetic-layout-aligned-to-osm-stop-markers' : 'synthetic-modular',
+    platformLengthMeters: platformLength,
+    trackCenterOffsetsX, platformInnerEdgesX, platformEdges, platformHeightMeters: 1.1,
+    signageNodes,
   } };
 }

@@ -1,0 +1,2167 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "retrieved": "2026-12-29",
+  "routes": {
+    "Bogor": [
+      {
+        "id": 16877210,
+        "version": 25,
+        "name": "Lin Bogor: Jakarta Kota → Bogor",
+        "members": [
+          {
+            "type": "node",
+            "id": 11455798861,
+            "name": "Jakarta Kota"
+          },
+          {
+            "type": "node",
+            "id": 11455798864,
+            "name": "Jayakarta"
+          },
+          {
+            "type": "node",
+            "id": 116221355,
+            "name": "Mangga Besar"
+          },
+          {
+            "type": "node",
+            "id": 11292407283,
+            "name": "Sawah Besar"
+          },
+          {
+            "type": "node",
+            "id": 11455860170,
+            "name": "Juanda"
+          },
+          {
+            "type": "node",
+            "id": 116221571,
+            "name": "Gondangdia"
+          },
+          {
+            "type": "node",
+            "id": 316168385,
+            "name": "Cikini"
+          },
+          {
+            "type": "node",
+            "id": 10313753488,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 10067200229,
+            "name": "Tebet"
+          },
+          {
+            "type": "node",
+            "id": 10067200227,
+            "name": "Cawang"
+          },
+          {
+            "type": "node",
+            "id": 8213948760,
+            "name": "Duren Kalibata"
+          },
+          {
+            "type": "node",
+            "id": 4881688224,
+            "name": "Pasar Minggu Baru"
+          },
+          {
+            "type": "node",
+            "id": 10067200224,
+            "name": "Pasar Minggu"
+          },
+          {
+            "type": "node",
+            "id": 10067200222,
+            "name": "Tanjung Barat"
+          },
+          {
+            "type": "node",
+            "id": 2351913722,
+            "name": "Lenteng Agung"
+          },
+          {
+            "type": "node",
+            "id": 10067200220,
+            "name": "Universitas Pancasila"
+          },
+          {
+            "type": "node",
+            "id": 10067200219,
+            "name": "Universitas Indonesia"
+          },
+          {
+            "type": "node",
+            "id": 10067200218,
+            "name": "Pondok Cina"
+          },
+          {
+            "type": "node",
+            "id": 10067200217,
+            "name": "Depok Baru"
+          },
+          {
+            "type": "node",
+            "id": 1642327182,
+            "name": "Depok"
+          },
+          {
+            "type": "node",
+            "id": 7801985487,
+            "name": "Citayam"
+          },
+          {
+            "type": "node",
+            "id": 10067186908,
+            "name": "Bojonggede"
+          },
+          {
+            "type": "node",
+            "id": 2751644734,
+            "name": "Cilebut"
+          },
+          {
+            "type": "node",
+            "id": 9207879489,
+            "name": "Bogor"
+          }
+        ]
+      },
+      {
+        "id": 16877211,
+        "version": 25,
+        "name": "Lin Bogor: Jakarta Kota → Nambo",
+        "members": [
+          {
+            "type": "node",
+            "id": 11455798861,
+            "name": "Jakarta Kota"
+          },
+          {
+            "type": "node",
+            "id": 11455798864,
+            "name": "Jayakarta"
+          },
+          {
+            "type": "node",
+            "id": 116221355,
+            "name": "Mangga Besar"
+          },
+          {
+            "type": "node",
+            "id": 11292407283,
+            "name": "Sawah Besar"
+          },
+          {
+            "type": "node",
+            "id": 11455860170,
+            "name": "Juanda"
+          },
+          {
+            "type": "node",
+            "id": 116221571,
+            "name": "Gondangdia"
+          },
+          {
+            "type": "node",
+            "id": 316168385,
+            "name": "Cikini"
+          },
+          {
+            "type": "node",
+            "id": 10313753488,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 10067200229,
+            "name": "Tebet"
+          },
+          {
+            "type": "node",
+            "id": 10067200227,
+            "name": "Cawang"
+          },
+          {
+            "type": "node",
+            "id": 8213948760,
+            "name": "Duren Kalibata"
+          },
+          {
+            "type": "node",
+            "id": 4881688224,
+            "name": "Pasar Minggu Baru"
+          },
+          {
+            "type": "node",
+            "id": 10067200224,
+            "name": "Pasar Minggu"
+          },
+          {
+            "type": "node",
+            "id": 10067200222,
+            "name": "Tanjung Barat"
+          },
+          {
+            "type": "node",
+            "id": 2351913722,
+            "name": "Lenteng Agung"
+          },
+          {
+            "type": "node",
+            "id": 10067200220,
+            "name": "Universitas Pancasila"
+          },
+          {
+            "type": "node",
+            "id": 10067200219,
+            "name": "Universitas Indonesia"
+          },
+          {
+            "type": "node",
+            "id": 10067200218,
+            "name": "Pondok Cina"
+          },
+          {
+            "type": "node",
+            "id": 10067200217,
+            "name": "Depok Baru"
+          },
+          {
+            "type": "node",
+            "id": 1642327182,
+            "name": "Depok"
+          },
+          {
+            "type": "node",
+            "id": 7801985487,
+            "name": "Citayam"
+          },
+          {
+            "type": "node",
+            "id": 11612184557,
+            "name": "Cibinong"
+          },
+          {
+            "type": "node",
+            "id": 11612184559,
+            "name": "Nambo"
+          }
+        ]
+      },
+      {
+        "id": 16877212,
+        "version": 32,
+        "name": "Lin Bogor: Bogor → Jakarta Kota",
+        "members": [
+          {
+            "type": "node",
+            "id": 9207879490,
+            "name": "Bogor"
+          },
+          {
+            "type": "node",
+            "id": 10067186905,
+            "name": "Cilebut"
+          },
+          {
+            "type": "node",
+            "id": 10067186907,
+            "name": "Bojonggede"
+          },
+          {
+            "type": "node",
+            "id": 204526024,
+            "name": "Citayam"
+          },
+          {
+            "type": "node",
+            "id": 1642327827,
+            "name": "Depok"
+          },
+          {
+            "type": "node",
+            "id": 10067186915,
+            "name": "Depok Baru"
+          },
+          {
+            "type": "node",
+            "id": 3813364256,
+            "name": "Pondok Cina"
+          },
+          {
+            "type": "node",
+            "id": 3447333744,
+            "name": "Universitas Indonesia"
+          },
+          {
+            "type": "node",
+            "id": 3447333713,
+            "name": "Universitas Pancasila"
+          },
+          {
+            "type": "node",
+            "id": 10067200221,
+            "name": "Lenteng Agung"
+          },
+          {
+            "type": "node",
+            "id": 3377672086,
+            "name": "Tanjung Barat"
+          },
+          {
+            "type": "node",
+            "id": 10067200223,
+            "name": "Pasar Minggu"
+          },
+          {
+            "type": "node",
+            "id": 10067200225,
+            "name": "Pasar Minggu Baru"
+          },
+          {
+            "type": "node",
+            "id": 8213948759,
+            "name": "Duren Kalibata"
+          },
+          {
+            "type": "node",
+            "id": 10067200226,
+            "name": "Cawang"
+          },
+          {
+            "type": "node",
+            "id": 10067200228,
+            "name": "Tebet"
+          },
+          {
+            "type": "node",
+            "id": 10313753457,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 11455860177,
+            "name": "Cikini"
+          },
+          {
+            "type": "node",
+            "id": 7563303020,
+            "name": "Gondangdia"
+          },
+          {
+            "type": "node",
+            "id": 11455860169,
+            "name": "Juanda"
+          },
+          {
+            "type": "node",
+            "id": 3863090394,
+            "name": "Sawah Besar"
+          },
+          {
+            "type": "node",
+            "id": 11280915275,
+            "name": "Mangga Besar"
+          },
+          {
+            "type": "node",
+            "id": 11455798863,
+            "name": "Jayakarta"
+          },
+          {
+            "type": "node",
+            "id": 11455798862,
+            "name": "Jakarta Kota"
+          }
+        ]
+      },
+      {
+        "id": 16877213,
+        "version": 30,
+        "name": "Bogor Line: Nambo → Jakarta Kota",
+        "members": [
+          {
+            "type": "node",
+            "id": 11612184559,
+            "name": "Nambo"
+          },
+          {
+            "type": "node",
+            "id": 11612184556,
+            "name": "Cibinong"
+          },
+          {
+            "type": "node",
+            "id": 204526024,
+            "name": "Citayam"
+          },
+          {
+            "type": "node",
+            "id": 1642327827,
+            "name": "Depok"
+          },
+          {
+            "type": "node",
+            "id": 10067186915,
+            "name": "Depok Baru"
+          },
+          {
+            "type": "node",
+            "id": 3813364256,
+            "name": "Pondok Cina"
+          },
+          {
+            "type": "node",
+            "id": 3447333744,
+            "name": "Universitas Indonesia"
+          },
+          {
+            "type": "node",
+            "id": 3447333713,
+            "name": "Universitas Pancasila"
+          },
+          {
+            "type": "node",
+            "id": 10067200221,
+            "name": "Lenteng Agung"
+          },
+          {
+            "type": "node",
+            "id": 3377672086,
+            "name": "Tanjung Barat"
+          },
+          {
+            "type": "node",
+            "id": 10067200223,
+            "name": "Pasar Minggu"
+          },
+          {
+            "type": "node",
+            "id": 10067200225,
+            "name": "Pasar Minggu Baru"
+          },
+          {
+            "type": "node",
+            "id": 8213948759,
+            "name": "Duren Kalibata"
+          },
+          {
+            "type": "node",
+            "id": 10067200226,
+            "name": "Cawang"
+          },
+          {
+            "type": "node",
+            "id": 10067200228,
+            "name": "Tebet"
+          },
+          {
+            "type": "node",
+            "id": 10313753457,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 11455860177,
+            "name": "Cikini"
+          },
+          {
+            "type": "node",
+            "id": 7563303020,
+            "name": "Gondangdia"
+          },
+          {
+            "type": "node",
+            "id": 11455860169,
+            "name": "Juanda"
+          },
+          {
+            "type": "node",
+            "id": 3863090394,
+            "name": "Sawah Besar"
+          },
+          {
+            "type": "node",
+            "id": 11280915275,
+            "name": "Mangga Besar"
+          },
+          {
+            "type": "node",
+            "id": 11455798863,
+            "name": "Jayakarta"
+          },
+          {
+            "type": "node",
+            "id": 11455798862,
+            "name": "Jakarta Kota"
+          }
+        ]
+      }
+    ],
+    "Cikarang": [
+      {
+        "id": 2922163,
+        "version": 129,
+        "name": "Lin Lingkar Cikarang full racket: Cikarang → Kampung Bandan via Pasar Senen → Cikarang",
+        "members": [
+          {
+            "type": "node",
+            "id": 11435363610,
+            "name": "Cikarang"
+          },
+          {
+            "type": "node",
+            "id": 10312804533,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 11741981519,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804523,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 10312804317,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 3469731308,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 3865048818,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804321,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 3865048772,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 7071978905,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8431213256,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 7116275930,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 10312804311,
+            "name": "Pondok Jati"
+          },
+          {
+            "type": "node",
+            "id": 10312804308,
+            "name": "Kramat"
+          },
+          {
+            "type": "node",
+            "id": 10312804289,
+            "name": "Gang Sentiong"
+          },
+          {
+            "type": "node",
+            "id": 4919247182,
+            "name": "Pasar Senen"
+          },
+          {
+            "type": "node",
+            "id": 10312804287,
+            "name": "Kemayoran"
+          },
+          {
+            "type": "node",
+            "id": 4919287671,
+            "name": "Rajawali"
+          },
+          {
+            "type": "node",
+            "id": 5579655825,
+            "name": "Kampung Bandan"
+          },
+          {
+            "type": "node",
+            "id": 10312804279,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10313773732,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804276,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804214,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 3863039605,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 2368199320,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 9939917857,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 329967062,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 2021064080,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 8433553111,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8433579817,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 10312804322,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 8433579851,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10314092545,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 8433579909,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 316744644,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 11741981518,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804532,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 10312804534,
+            "name": "Cikarang"
+          }
+        ]
+      },
+      {
+        "id": 15094545,
+        "version": 67,
+        "name": "Lin Lingkar Cikarang full racket: Cikarang → Kampung Bandan via Manggarai → Cikarang",
+        "members": [
+          {
+            "type": "node",
+            "id": 11435363610,
+            "name": "Cikarang"
+          },
+          {
+            "type": "node",
+            "id": 10312804533,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 11741981519,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804523,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 10312804317,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 3469731308,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 3865048818,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804321,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 3865048772,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 7071978905,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8431213256,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 7620049371,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 9939917858,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 2368183709,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 3863047777,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 10312804213,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 5998660780,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 4919856117,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312951267,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10312804280,
+            "name": "Kampung Bandan"
+          },
+          {
+            "type": "node",
+            "id": 4542730150,
+            "name": "Rajawali"
+          },
+          {
+            "type": "node",
+            "id": 10312804288,
+            "name": "Kemayoran"
+          },
+          {
+            "type": "node",
+            "id": 318857039,
+            "name": "Gang Sentiong"
+          },
+          {
+            "type": "node",
+            "id": 10312804309,
+            "name": "Kramat"
+          },
+          {
+            "type": "node",
+            "id": 10312804313,
+            "name": "Pondok Jati"
+          },
+          {
+            "type": "node",
+            "id": 7620049375,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 2021064080,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 8433553111,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8433579817,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 10312804322,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 8433579851,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10314092545,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 8433579909,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 316744644,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 11741981518,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804532,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 10312804534,
+            "name": "Cikarang"
+          }
+        ]
+      },
+      {
+        "id": 15097496,
+        "version": 44,
+        "name": "Lin Lingkar Cikarang half racket: Kampung Bandan → Bekasi",
+        "members": [
+          {
+            "type": "node",
+            "id": 7400541416,
+            "name": "Kampung Bandan"
+          },
+          {
+            "type": "node",
+            "id": 10312804279,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10313773732,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804276,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804214,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 3863039605,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 2368199320,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 9939917857,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 329967062,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 2021064080,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 8433553111,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8433579817,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 10312804322,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 8433579851,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10314092509,
+            "name": "Bekasi"
+          }
+        ]
+      },
+      {
+        "id": 15097497,
+        "version": 49,
+        "name": "Lin Lingkar Cikarang half racket: Cikarang → Kampung Bandan",
+        "members": [
+          {
+            "type": "node",
+            "id": 11435363610,
+            "name": "Cikarang"
+          },
+          {
+            "type": "node",
+            "id": 10312804533,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 11741981519,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804523,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 10312804317,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 3469731308,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 3865048818,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804321,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 3865048772,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 7071978905,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8431213256,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 7620049371,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 9939917858,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 2368183709,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 10312804213,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 5998660780,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 4919856117,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312951267,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10314092555,
+            "name": "Kampung Bandan"
+          }
+        ]
+      },
+      {
+        "id": 15097498,
+        "version": 35,
+        "name": "Lin Lingkar Cikarang half racket: Bekasi → Kampung Bandan",
+        "members": [
+          {
+            "type": "node",
+            "id": 10314081222,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 3865048818,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804321,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 3865048772,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 7071978905,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8431213256,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 7620049371,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 9939917858,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 2368183709,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 10312804213,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 5998660780,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 4919856117,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312951267,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10314092555,
+            "name": "Kampung Bandan"
+          }
+        ]
+      },
+      {
+        "id": 15097499,
+        "version": 33,
+        "name": "Lin Lingkar Cikarang half racket: Bekasi → Angke",
+        "members": [
+          {
+            "type": "node",
+            "id": 10314081222,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 3865048818,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804321,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 3865048772,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 7071978905,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8431213256,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 7620049371,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 9939917858,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 2368183709,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 10312804213,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 5998660780,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 4919856117,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804278,
+            "name": "Angke"
+          }
+        ]
+      },
+      {
+        "id": 15097500,
+        "version": 41,
+        "name": "Lin Lingkar Cikarang half racket: Angke → Bekasi",
+        "members": [
+          {
+            "type": "node",
+            "id": 10313773729,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10313773732,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804276,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804214,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 3863039605,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 2368199320,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 9939917857,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 329967062,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 2021064080,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 8433553111,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8433579817,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 10312804322,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 8433579851,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10314092509,
+            "name": "Bekasi"
+          }
+        ]
+      },
+      {
+        "id": 15097501,
+        "version": 53,
+        "name": "Lin Lingkar Cikarang half racket: Kampung Bandan → Cikarang",
+        "members": [
+          {
+            "type": "node",
+            "id": 7400541416,
+            "name": "Kampung Bandan"
+          },
+          {
+            "type": "node",
+            "id": 10312804279,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10313773732,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804276,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804214,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 3863039605,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 2368199320,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 9939917857,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 329967062,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 2021064080,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 8433553111,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8433579817,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 10312804322,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 8433579851,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10314092545,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 8433579909,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 316744644,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 11741981518,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804532,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 10312804534,
+            "name": "Cikarang"
+          }
+        ]
+      },
+      {
+        "id": 15097502,
+        "version": 32,
+        "name": "Lin Lingkar Cikarang half racket: Kampung Bandan → Manggarai",
+        "members": [
+          {
+            "type": "node",
+            "id": 7400541416,
+            "name": "Kampung Bandan"
+          },
+          {
+            "type": "node",
+            "id": 10312804279,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10313773732,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804276,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804214,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 3863039605,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 11744682977,
+            "name": "Manggarai"
+          }
+        ]
+      },
+      {
+        "id": 15097503,
+        "version": 24,
+        "name": "Lin Lingkar Cikarang half racket: Manggarai → Angke",
+        "members": [
+          {
+            "type": "node",
+            "id": 11435150198,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 3863047777,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 10312804213,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 5998660780,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 4919856117,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804278,
+            "name": "Angke"
+          }
+        ]
+      },
+      {
+        "id": 15097504,
+        "version": 27,
+        "name": "Lin Lingkar Cikarang half racket: Angke → Manggarai",
+        "members": [
+          {
+            "type": "node",
+            "id": 10313773729,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10313773732,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804276,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804214,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 3863039605,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 11744682977,
+            "name": "Manggarai"
+          }
+        ]
+      },
+      {
+        "id": 15097505,
+        "version": 25,
+        "name": "Lin Lingkar Cikarang half racket: Manggarai → Kampung Bandan",
+        "members": [
+          {
+            "type": "node",
+            "id": 11435150198,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 10312804213,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 5998660780,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 4919856117,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312951267,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10314092555,
+            "name": "Kampung Bandan"
+          }
+        ]
+      },
+      {
+        "id": 15097506,
+        "version": 50,
+        "name": "Lin Lingkar Cikarang half racket: Angke → Cikarang",
+        "members": [
+          {
+            "type": "node",
+            "id": 10313773729,
+            "name": "Angke"
+          },
+          {
+            "type": "node",
+            "id": 10313773732,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804276,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804214,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 3863039605,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 2368199320,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 9939917857,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 329967062,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 2021064080,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 8433553111,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8433579817,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 10312804322,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 8433579851,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10314092545,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 8433579909,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 316744644,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 11741981518,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804532,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 10312804534,
+            "name": "Cikarang"
+          }
+        ]
+      },
+      {
+        "id": 15097507,
+        "version": 48,
+        "name": "Lin Lingkar Cikarang half racket: Cikarang → Angke",
+        "members": [
+          {
+            "type": "node",
+            "id": 11435363610,
+            "name": "Cikarang"
+          },
+          {
+            "type": "node",
+            "id": 10312804533,
+            "name": "Metland Telagamurni"
+          },
+          {
+            "type": "node",
+            "id": 11741981519,
+            "name": "Cibitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804523,
+            "name": "Tambun"
+          },
+          {
+            "type": "node",
+            "id": 10312804317,
+            "name": "Bekasi Timur"
+          },
+          {
+            "type": "node",
+            "id": 3469731308,
+            "name": "Bekasi"
+          },
+          {
+            "type": "node",
+            "id": 3865048818,
+            "name": "Kranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804321,
+            "name": "Cakung"
+          },
+          {
+            "type": "node",
+            "id": 3865048772,
+            "name": "Klender Baru"
+          },
+          {
+            "type": "node",
+            "id": 7071978905,
+            "name": "Buaran"
+          },
+          {
+            "type": "node",
+            "id": 8431213256,
+            "name": "Klender"
+          },
+          {
+            "type": "node",
+            "id": 7620049371,
+            "name": "Jatinegara"
+          },
+          {
+            "type": "node",
+            "id": 9939917858,
+            "name": "Matraman"
+          },
+          {
+            "type": "node",
+            "id": 2368183709,
+            "name": "Manggarai"
+          },
+          {
+            "type": "node",
+            "id": 3863047777,
+            "name": "Sudirman"
+          },
+          {
+            "type": "node",
+            "id": 10312804213,
+            "name": "BNI City"
+          },
+          {
+            "type": "node",
+            "id": 5998660780,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 4919856117,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 10312804278,
+            "name": "Angke"
+          }
+        ]
+      }
+    ],
+    "Tangerang": [
+      {
+        "id": 2922235,
+        "version": 48,
+        "name": "Lin Tangerang: Tangerang → Duri",
+        "members": [
+          {
+            "type": "node",
+            "id": 11623566251,
+            "name": "Tangerang"
+          },
+          {
+            "type": "node",
+            "id": 11623566246,
+            "name": "Tanah Tinggi"
+          },
+          {
+            "type": "node",
+            "id": 11623566243,
+            "name": "Batu Ceper"
+          },
+          {
+            "type": "node",
+            "id": 316738994,
+            "name": "Poris"
+          },
+          {
+            "type": "node",
+            "id": 11623566195,
+            "name": "Kalideres"
+          },
+          {
+            "type": "node",
+            "id": 12454442581,
+            "name": "Rawa Buaya"
+          },
+          {
+            "type": "node",
+            "id": 11623547244,
+            "name": "Bojong Indah"
+          },
+          {
+            "type": "node",
+            "id": 11612644517,
+            "name": "Taman Kota"
+          },
+          {
+            "type": "node",
+            "id": 410949033,
+            "name": "Pesing"
+          },
+          {
+            "type": "node",
+            "id": 11612644500,
+            "name": "Grogol"
+          },
+          {
+            "type": "node",
+            "id": 14496004036,
+            "name": "Duri"
+          }
+        ]
+      },
+      {
+        "id": 17193463,
+        "version": 19,
+        "name": "Lin Tangerang: Duri → Tangerang",
+        "members": [
+          {
+            "type": "node",
+            "id": 10312951248,
+            "name": "Duri"
+          },
+          {
+            "type": "node",
+            "id": 11612644502,
+            "name": "Grogol"
+          },
+          {
+            "type": "node",
+            "id": 11612644512,
+            "name": "Pesing"
+          },
+          {
+            "type": "node",
+            "id": 5851242578,
+            "name": "Taman Kota"
+          },
+          {
+            "type": "node",
+            "id": 11623547243,
+            "name": "Bojong Indah"
+          },
+          {
+            "type": "node",
+            "id": 12454442580,
+            "name": "Rawa Buaya"
+          },
+          {
+            "type": "node",
+            "id": 11623566196,
+            "name": "Kalideres"
+          },
+          {
+            "type": "node",
+            "id": 5851244028,
+            "name": "Poris"
+          },
+          {
+            "type": "node",
+            "id": 5851244021,
+            "name": "Batu Ceper"
+          },
+          {
+            "type": "node",
+            "id": 11623566247,
+            "name": "Tanah Tinggi"
+          },
+          {
+            "type": "node",
+            "id": 11623566250,
+            "name": "Tangerang"
+          }
+        ]
+      }
+    ],
+    "Tanjung Priok": [
+      {
+        "id": 2922237,
+        "version": 27,
+        "name": "Lin Tanjung Priuk: Tanjung Priuk → Jakarta Kota",
+        "members": [
+          {
+            "type": "node",
+            "id": 11612191162,
+            "name": "Tanjung Priuk"
+          },
+          {
+            "type": "node",
+            "id": 13923399593,
+            "name": "Jakarta International Stadium"
+          },
+          {
+            "type": "node",
+            "id": 1674167280,
+            "name": "Ancol"
+          },
+          {
+            "type": "node",
+            "id": 11612191154,
+            "name": "Kampung Bandan"
+          },
+          {
+            "type": "node",
+            "id": 11455798865,
+            "name": "Jakarta Kota"
+          }
+        ]
+      },
+      {
+        "id": 17193008,
+        "version": 7,
+        "name": "Lin Tanjung Priuk: Jakarta Kota → Tanjung Priuk",
+        "members": [
+          {
+            "type": "node",
+            "id": 3724063566,
+            "name": "Jakarta Kota"
+          },
+          {
+            "type": "node",
+            "id": 11612191151,
+            "name": "Kampung Bandan"
+          },
+          {
+            "type": "node",
+            "id": 5929740979,
+            "name": "Ancol"
+          },
+          {
+            "type": "node",
+            "id": 11612191162,
+            "name": "Tanjung Priuk"
+          }
+        ]
+      }
+    ],
+    "Rangkasbitung": [
+      {
+        "id": 2922215,
+        "version": 56,
+        "name": "Lin Rangkasbitung: Rangkasbitung → Tanah Abang",
+        "members": [
+          {
+            "type": "node",
+            "id": 9216905717,
+            "name": "Rangkasbitung"
+          },
+          {
+            "type": "node",
+            "id": 10312804561,
+            "name": "Citeras"
+          },
+          {
+            "type": "node",
+            "id": 10312804559,
+            "name": "Maja"
+          },
+          {
+            "type": "node",
+            "id": 10312804555,
+            "name": "Tigaraksa"
+          },
+          {
+            "type": "node",
+            "id": 9654944261,
+            "name": "Tenjo"
+          },
+          {
+            "type": "node",
+            "id": 3869816738,
+            "name": "Daru"
+          },
+          {
+            "type": "node",
+            "id": 10312804553,
+            "name": "Cilejit"
+          },
+          {
+            "type": "node",
+            "id": 10312804552,
+            "name": "Parungpanjang"
+          },
+          {
+            "type": "node",
+            "id": 13507290039,
+            "name": "Jatake"
+          },
+          {
+            "type": "node",
+            "id": 10312804550,
+            "name": "Cicayur"
+          },
+          {
+            "type": "node",
+            "id": 10312804549,
+            "name": "Cisauk"
+          },
+          {
+            "type": "node",
+            "id": 10312804547,
+            "name": "Serpong"
+          },
+          {
+            "type": "node",
+            "id": 5459506705,
+            "name": "Rawa Buntu"
+          },
+          {
+            "type": "node",
+            "id": 10312804545,
+            "name": "Sudimara"
+          },
+          {
+            "type": "node",
+            "id": 10312804543,
+            "name": "Jurangmangu"
+          },
+          {
+            "type": "node",
+            "id": 5310717729,
+            "name": "Pondok Ranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804538,
+            "name": "Kebayoran"
+          },
+          {
+            "type": "node",
+            "id": 3863495300,
+            "name": "Palmerah"
+          },
+          {
+            "type": "node",
+            "id": 3863495014,
+            "name": "Tanah Abang"
+          }
+        ]
+      },
+      {
+        "id": 15094546,
+        "version": 27,
+        "name": "Lin Rangkasbitung: Tanah Abang → Rangkasbitung",
+        "members": [
+          {
+            "type": "node",
+            "id": 3863495024,
+            "name": "Tanah Abang"
+          },
+          {
+            "type": "node",
+            "id": 10312804537,
+            "name": "Palmerah"
+          },
+          {
+            "type": "node",
+            "id": 10312804539,
+            "name": "Kebayoran"
+          },
+          {
+            "type": "node",
+            "id": 7764938190,
+            "name": "Pondok Ranji"
+          },
+          {
+            "type": "node",
+            "id": 10312804542,
+            "name": "Jurangmangu"
+          },
+          {
+            "type": "node",
+            "id": 10312804544,
+            "name": "Sudimara"
+          },
+          {
+            "type": "node",
+            "id": 5459506704,
+            "name": "Rawa Buntu"
+          },
+          {
+            "type": "node",
+            "id": 10312804548,
+            "name": "Serpong"
+          },
+          {
+            "type": "node",
+            "id": 7249140955,
+            "name": "Cisauk"
+          },
+          {
+            "type": "node",
+            "id": 3866795813,
+            "name": "Cicayur"
+          },
+          {
+            "type": "node",
+            "id": 13507290040,
+            "name": "Jatake"
+          },
+          {
+            "type": "node",
+            "id": 10312804551,
+            "name": "Parungpanjang"
+          },
+          {
+            "type": "node",
+            "id": 10312804554,
+            "name": "Cilejit"
+          },
+          {
+            "type": "node",
+            "id": 3869818282,
+            "name": "Daru"
+          },
+          {
+            "type": "node",
+            "id": 9654944262,
+            "name": "Tenjo"
+          },
+          {
+            "type": "node",
+            "id": 10312804556,
+            "name": "Tigaraksa"
+          },
+          {
+            "type": "node",
+            "id": 3869818667,
+            "name": "Maja"
+          },
+          {
+            "type": "node",
+            "id": 10312804560,
+            "name": "Citeras"
+          },
+          {
+            "type": "node",
+            "id": 12066633420,
+            "name": "Rangkasbitung"
+          }
+        ]
+      }
+    ]
+  }
+}

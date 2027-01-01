@@ -1,0 +1,14 @@
+{
+  "id": "cc0-taxi",
+  "label": "Taksi generik Mint",
+  "category": "vehicle",
+  "fit": {
+    "scale": 2.32
+  },
+  "provenance": "Mint",
+  "version": "2026-12-31",
+  "source": "https://mint.gg/free-3d-models/low-poly-taxi",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "cc0-models-notice.txt"
+}

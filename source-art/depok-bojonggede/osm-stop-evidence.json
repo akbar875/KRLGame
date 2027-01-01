@@ -1,0 +1,624 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "retrieved": "2026-12-30",
+  "stops": [
+    {
+      "id": 204526024,
+      "version": 23,
+      "lat": -6.4480084,
+      "lon": 106.8026147,
+      "tags": {
+        "name": "Citayam",
+        "name:th": "จีตายัม",
+        "network": "KAI Commuter",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "B22",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 1642327182,
+      "version": 5,
+      "lat": -6.4050226,
+      "lon": 106.8169425,
+      "tags": {
+        "name": "Depok",
+        "name:th": "เดปก",
+        "network": "KAI Commuter",
+        "operator": "KAI Commuter",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "B21",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 1642327827,
+      "version": 5,
+      "lat": -6.4028409,
+      "lon": 106.8176172,
+      "tags": {
+        "name": "Depok",
+        "name:th": "เดปก",
+        "network": "KAI Commuter",
+        "operator": "KAI Commuter",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "B21",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 7801985487,
+      "version": 7,
+      "lat": -6.4500288,
+      "lon": 106.8020558,
+      "tags": {
+        "name": "Citayam",
+        "name:th": "จีตายัม",
+        "network": "KAI Commuter",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "B22",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 10067186907,
+      "version": 3,
+      "lat": -6.4919607,
+      "lon": 106.795098,
+      "tags": {
+        "name": "Bojonggede",
+        "name:th": "โบจงเกอเด",
+        "network": "KAI Commuter",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "B23",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 10067186908,
+      "version": 3,
+      "lat": -6.4940161,
+      "lon": 106.7949591,
+      "tags": {
+        "name": "Bojonggede",
+        "name:th": "โบจงเกอเด",
+        "network": "KAI Commuter",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "B23",
+        "train": "yes"
+      }
+    }
+  ],
+  "ways": [
+    {
+      "id": 28994183,
+      "version": 4,
+      "nodes": [
+        318841356,
+        11611942195,
+        318841359
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "3;4",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 151411098,
+      "version": 4,
+      "nodes": [
+        1642327333,
+        1642327270
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1;2",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 193274655,
+      "version": 17,
+      "nodes": [
+        11611942191,
+        2649460275,
+        2649460274,
+        11611942174,
+        1642327827,
+        2649460272,
+        2649460271,
+        11611942175
+      ],
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+        "operator": "Kereta Api Indonesia;KAI Commuter",
+        "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+        "railway": "rail",
+        "railway:bidirectional": "signals",
+        "railway:preferred_direction": "forward",
+        "railway:track_ref": "1",
+        "railway:traffic_mode": "mixed",
+        "sleeper:material": "concrete",
+        "usage": "main",
+        "voltage": "1500",
+        "wikidata": "Q12487121",
+        "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+      }
+    },
+    {
+      "id": 193280586,
+      "version": 10,
+      "nodes": [
+        2037880858,
+        2037910393,
+        11611942169,
+        2037910395,
+        1642327182,
+        2037910389,
+        2037910391,
+        2649460277
+      ],
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+        "operator": "Kereta Api Indonesia;KAI Commuter",
+        "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+        "railway": "rail",
+        "railway:bidirectional": "signals",
+        "railway:preferred_direction": "forward",
+        "railway:track_ref": "4",
+        "railway:traffic_mode": "mixed",
+        "sleeper:material": "concrete",
+        "usage": "main",
+        "voltage": "1500",
+        "wikidata": "Q12487121",
+        "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+      }
+    },
+    {
+      "id": 259515225,
+      "version": 6,
+      "nodes": [
+        7087872133,
+        12943265083,
+        2649445541
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "id": 259515226,
+      "version": 4,
+      "nodes": [
+        2649445542,
+        2649445544
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 259515227,
+      "version": 5,
+      "nodes": [
+        2649445547,
+        7087872137
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 758888084,
+      "version": 3,
+      "nodes": [
+        2649445544,
+        3447858074,
+        7087872133
+      ],
+      "tags": {
+        "covered": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "id": 828291253,
+      "version": 11,
+      "nodes": [
+        11178100492,
+        11178100491,
+        3549665315,
+        11611942199,
+        7801985487,
+        12617728842,
+        5544156287,
+        7732532711
+      ],
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+        "note:source": "partial tracing from Bing imagery",
+        "operator": "Kereta Api Indonesia;KAI Commuter",
+        "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+        "railway": "rail",
+        "railway:bidirectional": "signals",
+        "railway:preferred_direction": "forward",
+        "railway:track_ref": "2",
+        "railway:traffic_mode": "mixed",
+        "sleeper:material": "concrete",
+        "source": "Bing",
+        "usage": "main",
+        "voltage": "1500",
+        "wikidata": "Q12487121",
+        "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+      }
+    },
+    {
+      "id": 1206305903,
+      "version": 3,
+      "nodes": [
+        11178100484,
+        11178100483,
+        11611942200
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 1206305904,
+      "version": 3,
+      "nodes": [
+        11178100487,
+        11178100485,
+        11178100486
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 1311751017,
+      "version": 6,
+      "nodes": [
+        3426217471,
+        204526024,
+        204526025
+      ],
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+        "note:source": "partial tracing from Bing imagery",
+        "operator": "Kereta Api Indonesia;KAI Commuter",
+        "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+        "railway": "rail",
+        "railway:bidirectional": "signals",
+        "railway:preferred_direction": "forward",
+        "railway:track_ref": "1",
+        "railway:traffic_mode": "mixed",
+        "sleeper:material": "concrete",
+        "source": "Bing",
+        "usage": "main",
+        "voltage": "1500",
+        "wikidata": "Q12487121",
+        "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+      }
+    },
+    {
+      "id": 1311751023,
+      "version": 4,
+      "nodes": [
+        12141875867,
+        10067186908,
+        12141875866
+      ],
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+        "note:source": "partial tracing from Bing imagery",
+        "operator": "Kereta Api Indonesia;KAI Commuter",
+        "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+        "railway": "rail",
+        "railway:bidirectional": "signals",
+        "railway:preferred_direction": "forward",
+        "railway:track_ref": "1",
+        "railway:traffic_mode": "mixed",
+        "sleeper:material": "concrete",
+        "source": "Bing",
+        "usage": "main",
+        "voltage": "1500",
+        "wikidata": "Q12487121",
+        "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+      }
+    },
+    {
+      "id": 1311751024,
+      "version": 4,
+      "nodes": [
+        12141875865,
+        11611942229,
+        11611942227,
+        1235347479,
+        10067186907,
+        204525983,
+        12141875868
+      ],
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Jakarta Kota–Bogor",
+        "note:source": "partial tracing from Bing imagery",
+        "operator": "Kereta Api Indonesia;KAI Commuter",
+        "owner": "Direktorat Jenderal Perkeretaapian Kementerian Perhubungan Republik Indonesia",
+        "railway": "rail",
+        "railway:bidirectional": "signals",
+        "railway:preferred_direction": "forward",
+        "railway:track_ref": "2",
+        "railway:traffic_mode": "mixed",
+        "sleeper:material": "concrete",
+        "source": "Bing",
+        "usage": "main",
+        "voltage": "1500",
+        "wikidata": "Q12487121",
+        "wikipedia": "id:Jalur kereta api Jakarta–Bogor"
+      }
+    },
+    {
+      "id": 1408382680,
+      "version": 1,
+      "nodes": [
+        12943265148,
+        12943265149,
+        7087872137
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2",
+        "train": "yes"
+      }
+    },
+    {
+      "id": 1408382681,
+      "version": 1,
+      "nodes": [
+        12943265150,
+        12943265151,
+        2649445542
+      ],
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": 16877210,
+      "version": 25,
+      "name": "Lin Bogor: Jakarta Kota → Bogor",
+      "members": [
+        {
+          "type": "node",
+          "ref": 1642327182,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 28994183,
+          "role": "platform"
+        },
+        {
+          "type": "node",
+          "ref": 7801985487,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 1206305904,
+          "role": "platform"
+        },
+        {
+          "type": "node",
+          "ref": 10067186908,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 259515226,
+          "role": "platform"
+        },
+        {
+          "type": "way",
+          "ref": 193280586,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 828291253,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1311751023,
+          "role": ""
+        }
+      ]
+    },
+    {
+      "id": 16877211,
+      "version": 25,
+      "name": "Lin Bogor: Jakarta Kota → Nambo",
+      "members": [
+        {
+          "type": "node",
+          "ref": 1642327182,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 28994183,
+          "role": "platform"
+        },
+        {
+          "type": "node",
+          "ref": 7801985487,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 1206305904,
+          "role": "platform"
+        },
+        {
+          "type": "way",
+          "ref": 193280586,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 828291253,
+          "role": ""
+        }
+      ]
+    },
+    {
+      "id": 16877212,
+      "version": 32,
+      "name": "Lin Bogor: Bogor → Jakarta Kota",
+      "members": [
+        {
+          "type": "node",
+          "ref": 10067186907,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 259515227,
+          "role": "platform"
+        },
+        {
+          "type": "node",
+          "ref": 204526024,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 1206305903,
+          "role": "platform"
+        },
+        {
+          "type": "node",
+          "ref": 1642327827,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 151411098,
+          "role": "platform"
+        },
+        {
+          "type": "way",
+          "ref": 1311751024,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1311751017,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 193274655,
+          "role": ""
+        }
+      ]
+    },
+    {
+      "id": 16877213,
+      "version": 30,
+      "name": "Bogor Line: Nambo → Jakarta Kota",
+      "members": [
+        {
+          "type": "node",
+          "ref": 204526024,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 1206305903,
+          "role": "platform"
+        },
+        {
+          "type": "node",
+          "ref": 1642327827,
+          "role": "stop"
+        },
+        {
+          "type": "way",
+          "ref": 151411098,
+          "role": "platform"
+        },
+        {
+          "type": "way",
+          "ref": 1311751017,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 193274655,
+          "role": ""
+        }
+      ]
+    }
+  ]
+}

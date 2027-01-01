@@ -1,0 +1,44 @@
+{
+  "provenance": "Kenney Interface Sounds 1.0",
+  "creator": "Kenney",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "kenney-interface-license.txt",
+  "conversion": "Vorbis to mono PCM16, 24000 Hz",
+  "clips": [
+    { "id": "ui-click", "label": "Klik UI", "original": "click_001.ogg", "master": "click_001.wav" },
+    { "id": "door-open", "label": "Efek buka pintu", "original": "open_002.ogg", "master": "open_002.wav" },
+    { "id": "door-close", "label": "Efek tutup pintu", "original": "close_002.ogg", "master": "close_002.wav" },
+    {
+      "id": "traction-acceleration",
+      "label": "Akselerasi kereta listrik",
+      "original": "e233-acceleration.ogg",
+      "master": "traction-acceleration.wav",
+      "credit": {
+        "provenance": "Wikimedia Commons, original field recording",
+        "creator": "E217",
+        "source": "https://commons.wikimedia.org/wiki/File:E233-3000Accelerate.ogg",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "notice": "rail-recordings-license.txt",
+        "conversion": "5–16 s excerpt, fades, mono PCM16 at 24000 Hz"
+      }
+    },
+    {
+      "id": "station-passby",
+      "label": "Kereta melintas di stasiun",
+      "original": "trains-through-station.ogg",
+      "master": "station-passby.wav",
+      "credit": {
+        "provenance": "PDSounds field recording via Wikimedia Commons",
+        "creator": "ezwa",
+        "source": "https://commons.wikimedia.org/wiki/File:Trains_through_a_railwa.ogg",
+        "license": "LicenseRef-PD-author",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Trains_through_a_railwa.ogg#Licensing",
+        "notice": "rail-recordings-license.txt",
+        "conversion": "56–70 s excerpt, gain +18 dB, fades, mono PCM16 at 24000 Hz"
+      }
+    }
+  ]
+}

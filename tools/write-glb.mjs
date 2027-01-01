@@ -1,4 +1,5 @@
 import { palette } from '../source-art/depok-bojonggede/models.mjs';
+import { sampleProfile } from '../viewer/public/station-frame.js';
 
 const tau = Math.PI * 2;
 
@@ -9,24 +10,48 @@ function addTriangle(mesh, vertices, normal) {
   }
 }
 
-function addBox(mesh, { center, size }) {
+function addBoxSegment(mesh, { center, size }, offsets, caps) {
+  const slope = (offsets[1] - offsets[0]) / size[2];
   for (let axis = 0; axis < 3; axis++) {
     const u = (axis + 1) % 3;
     const v = (axis + 2) % 3;
     for (const sign of [-1, 1]) {
+      if (axis === 2 && !caps[sign < 0 ? 0 : 1]) continue;
       const corners = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => {
         const point = [...center];
         point[axis] += size[axis] / 2 * sign;
         point[u] += size[u] / 2 * a;
         point[v] += size[v] / 2 * b;
+        point[0] += offsets[0] + slope * (point[2] - center[2] + size[2] / 2);
         return point;
       });
       if (sign < 0) corners.reverse();
       const normal = [0, 0, 0];
       normal[axis] = sign;
+      if (axis === 0) {
+        const length = Math.hypot(1, slope);
+        normal[0] /= length;
+        normal[2] = -sign * slope / length;
+      }
       addTriangle(mesh, [corners[0], corners[1], corners[2]], normal);
       addTriangle(mesh, [corners[0], corners[2], corners[3]], normal);
     }
+  }
+}
+
+function addBox(mesh, shape, path) {
+  if (!path) {
+    addBoxSegment(mesh, shape, [0, 0], [true, true]);
+    return;
+  }
+  const [x, y, z] = shape.center;
+  const [width, height, depth] = shape.size;
+  const min = z - depth / 2, max = z + depth / 2;
+  const cuts = [min, ...path.map(point => point[0]).filter(value => value > min && value < max), max];
+  for (let i = 1; i < cuts.length; i++) {
+    const from = cuts[i - 1], to = cuts[i];
+    addBoxSegment(mesh, { center: [x, y, (from + to) / 2], size: [width, height, to - from] },
+      [sampleProfile(path, from), sampleProfile(path, to)], [i === 1, i === cuts.length - 1]);
   }
 }
 
@@ -47,8 +72,29 @@ function addCylinder(mesh, { center: [x, y, z], radius, width, segments }) {
   }
 }
 
+function addPrism(mesh, { section, length }) {
+  const front = section.map(([x, y]) => [x, y, length / 2]);
+  const back = section.map(([x, y]) => [x, y, -length / 2]);
+  for (let i = 1; i < section.length - 1; i++) {
+    addTriangle(mesh, [front[0], front[i], front[i + 1]], [0, 0, 1]);
+    addTriangle(mesh, [back[0], back[i + 1], back[i]], [0, 0, -1]);
+  }
+  for (const [i, [x, y]] of section.entries()) {
+    const j = (i + 1) % section.length;
+    const [nextX, nextY] = section[j];
+    const dx = nextX - x, dy = nextY - y;
+    const edgeLength = Math.hypot(dx, dy);
+    const normal = [dy / edgeLength, -dx / edgeLength, 0];
+    addTriangle(mesh, [front[i], back[i], back[j]], normal);
+    addTriangle(mesh, [front[i], back[j], front[j]], normal);
+  }
+}
+
+const shapes = { boxes: addBox, cylinders: addCylinder, prisms: addPrism };
+
 export function encodeGlb(parts) {
-  const used = new Set(parts.flatMap(part => [...part.boxes, ...(part.cylinders ?? [])].map(shape => shape.material)));
+  const used = new Set(parts.flatMap(part =>
+    Object.keys(shapes).flatMap(key => (part[key] ?? []).map(shape => shape.material))));
   const materials = Object.entries(palette).filter(([name]) => used.has(name));
   const materialIndices = new Map(materials.map(([name], index) => [name, index]));
   const gltf = {
@@ -67,7 +113,7 @@ export function encodeGlb(parts) {
   function accessor(values, type, target, bounds = false) {
     const data = Buffer.alloc(values.length * 4);
     values.forEach((value, i) => data.writeFloatLE(value, i * 4));
-    const size = type === 'VEC3' ? 3 : 1;
+    const size = { SCALAR: 1, VEC3: 3, VEC4: 4 }[type];
     const item = { bufferView: blobs.length, componentType: 5126, count: values.length / size, type };
     if (bounds) {
       item.min = Array(size).fill(Infinity);
@@ -86,10 +132,10 @@ export function encodeGlb(parts) {
 
   for (const part of parts) {
     const grouped = new Map();
-    for (const [objects, add] of [[part.boxes, addBox], [part.cylinders ?? [], addCylinder]]) {
-      for (const object of objects) {
+    for (const [key, add] of Object.entries(shapes)) {
+      for (const object of part[key] ?? []) {
         if (!grouped.has(object.material)) grouped.set(object.material, { positions: [], normals: [] });
-        add(grouped.get(object.material), object);
+        add(grouped.get(object.material), object, part.path);
       }
     }
     const primitives = [];
@@ -121,6 +167,24 @@ export function encodeGlb(parts) {
       gltf.animations.push(animation);
     }
   }
+
+  const rotations = new Map();
+  for (const [node, part] of parts.entries()) {
+    for (const { name, times, axis, angles } of part.rotationClips ?? []) {
+      if (!rotations.has(name)) rotations.set(name, { name, channels: [], samplers: [] });
+      const animation = rotations.get(name);
+      const samples = angles.flatMap(angle => [
+        ...axis.map(component => component * Math.sin(angle / 2)), Math.cos(angle / 2),
+      ]);
+      const sampler = animation.samplers.push({
+        input: accessor(times, 'SCALAR', undefined, true),
+        output: accessor(samples, 'VEC4'),
+        interpolation: 'LINEAR',
+      }) - 1;
+      animation.channels.push({ sampler, target: { node, path: 'rotation' } });
+    }
+  }
+  if (rotations.size) (gltf.animations ??= []).push(...rotations.values());
 
   gltf.buffers[0].byteLength = bytes;
   const json = Buffer.from(JSON.stringify(gltf));

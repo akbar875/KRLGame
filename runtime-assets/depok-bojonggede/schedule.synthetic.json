@@ -1,0 +1,2883 @@
+{
+  "scheduleSourceClass": "synthetic",
+  "label": "Jadwal simulasi (sintetis)",
+  "calendar": {
+    "timeZone": "Asia/Jakarta",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "firstDeparture": 21600,
+  "lastDeparture": 79200,
+  "intervalSeconds": 900,
+  "dwellSeconds": 45,
+  "averageMetersPerSecond": 12.5,
+  "trips": [
+    {
+      "id": "SIM-DCBG-001",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 21600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 22015,
+          "departure": 22060
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 22478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-002",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 22500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 22915,
+          "departure": 22960
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 23378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-003",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 23400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 23815,
+          "departure": 23860
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 24278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-004",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 24300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 24715,
+          "departure": 24760
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 25178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-005",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 25200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 25615,
+          "departure": 25660
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 26078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-006",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 26100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 26515,
+          "departure": 26560
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 26978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-007",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 27000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 27415,
+          "departure": 27460
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 27878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-008",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 27900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 28315,
+          "departure": 28360
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 28778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-009",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 28800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 29215,
+          "departure": 29260
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 29678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-010",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 29700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 30115,
+          "departure": 30160
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 30578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-011",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 30600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 31015,
+          "departure": 31060
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 31478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-012",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 31500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 31915,
+          "departure": 31960
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 32378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-013",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 32400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 32815,
+          "departure": 32860
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 33278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-014",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 33300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 33715,
+          "departure": 33760
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 34178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-015",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 34200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 34615,
+          "departure": 34660
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 35078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-016",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 35100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 35515,
+          "departure": 35560
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 35978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-017",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 36000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 36415,
+          "departure": 36460
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 36878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-018",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 36900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 37315,
+          "departure": 37360
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 37778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-019",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 37800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 38215,
+          "departure": 38260
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 38678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-020",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 38700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 39115,
+          "departure": 39160
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 39578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-021",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 39600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 40015,
+          "departure": 40060
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 40478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-022",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 40500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 40915,
+          "departure": 40960
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 41378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-023",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 41400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 41815,
+          "departure": 41860
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 42278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-024",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 42300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 42715,
+          "departure": 42760
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 43178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-025",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 43200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 43615,
+          "departure": 43660
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 44078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-026",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 44100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 44515,
+          "departure": 44560
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 44978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-027",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 45000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 45415,
+          "departure": 45460
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 45878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-028",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 45900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 46315,
+          "departure": 46360
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 46778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-029",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 46800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 47215,
+          "departure": 47260
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 47678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-030",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 47700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 48115,
+          "departure": 48160
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 48578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-031",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 48600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 49015,
+          "departure": 49060
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 49478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-032",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 49500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 49915,
+          "departure": 49960
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 50378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-033",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 50400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 50815,
+          "departure": 50860
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 51278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-034",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 51300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 51715,
+          "departure": 51760
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 52178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-035",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 52200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 52615,
+          "departure": 52660
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 53078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-036",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 53100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 53515,
+          "departure": 53560
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 53978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-037",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 54000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 54415,
+          "departure": 54460
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 54878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-038",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 54900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 55315,
+          "departure": 55360
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 55778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-039",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 55800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 56215,
+          "departure": 56260
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 56678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-040",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 56700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 57115,
+          "departure": 57160
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 57578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-041",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 57600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 58015,
+          "departure": 58060
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 58478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-042",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 58500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 58915,
+          "departure": 58960
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 59378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-043",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 59400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 59815,
+          "departure": 59860
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 60278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-044",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 60300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 60715,
+          "departure": 60760
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 61178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-045",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 61200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 61615,
+          "departure": 61660
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 62078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-046",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 62100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 62515,
+          "departure": 62560
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 62978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-047",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 63000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 63415,
+          "departure": 63460
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 63878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-048",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 63900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 64315,
+          "departure": 64360
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 64778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-049",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 64800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 65215,
+          "departure": 65260
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 65678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-050",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 65700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 66115,
+          "departure": 66160
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 66578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-051",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 66600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 67015,
+          "departure": 67060
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 67478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-052",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 67500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 67915,
+          "departure": 67960
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 68378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-053",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 68400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 68815,
+          "departure": 68860
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 69278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-054",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 69300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 69715,
+          "departure": 69760
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 70178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-055",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 70200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 70615,
+          "departure": 70660
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 71078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-056",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 71100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 71515,
+          "departure": 71560
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 71978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-057",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 72000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 72415,
+          "departure": 72460
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 72878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-058",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 72900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 73315,
+          "departure": 73360
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 73778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-059",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 73800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 74215,
+          "departure": 74260
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 74678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-060",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 74700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 75115,
+          "departure": 75160
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 75578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-061",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 75600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 76015,
+          "departure": 76060
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 76478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-062",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 76500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 76915,
+          "departure": 76960
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 77378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-063",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 77400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 77815,
+          "departure": 77860
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 78278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-064",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 78300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 78715,
+          "departure": 78760
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 79178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-065",
+      "routeId": "track-1",
+      "direction": "forward",
+      "stops": [
+        {
+          "stationId": "depok",
+          "arrival": null,
+          "departure": 79200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 79615,
+          "departure": 79660
+        },
+        {
+          "stationId": "bojong-gede",
+          "arrival": 80078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-066",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 21600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 22018,
+          "departure": 22063
+        },
+        {
+          "stationId": "depok",
+          "arrival": 22478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-067",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 22500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 22918,
+          "departure": 22963
+        },
+        {
+          "stationId": "depok",
+          "arrival": 23378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-068",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 23400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 23818,
+          "departure": 23863
+        },
+        {
+          "stationId": "depok",
+          "arrival": 24278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-069",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 24300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 24718,
+          "departure": 24763
+        },
+        {
+          "stationId": "depok",
+          "arrival": 25178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-070",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 25200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 25618,
+          "departure": 25663
+        },
+        {
+          "stationId": "depok",
+          "arrival": 26078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-071",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 26100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 26518,
+          "departure": 26563
+        },
+        {
+          "stationId": "depok",
+          "arrival": 26978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-072",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 27000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 27418,
+          "departure": 27463
+        },
+        {
+          "stationId": "depok",
+          "arrival": 27878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-073",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 27900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 28318,
+          "departure": 28363
+        },
+        {
+          "stationId": "depok",
+          "arrival": 28778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-074",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 28800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 29218,
+          "departure": 29263
+        },
+        {
+          "stationId": "depok",
+          "arrival": 29678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-075",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 29700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 30118,
+          "departure": 30163
+        },
+        {
+          "stationId": "depok",
+          "arrival": 30578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-076",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 30600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 31018,
+          "departure": 31063
+        },
+        {
+          "stationId": "depok",
+          "arrival": 31478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-077",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 31500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 31918,
+          "departure": 31963
+        },
+        {
+          "stationId": "depok",
+          "arrival": 32378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-078",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 32400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 32818,
+          "departure": 32863
+        },
+        {
+          "stationId": "depok",
+          "arrival": 33278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-079",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 33300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 33718,
+          "departure": 33763
+        },
+        {
+          "stationId": "depok",
+          "arrival": 34178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-080",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 34200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 34618,
+          "departure": 34663
+        },
+        {
+          "stationId": "depok",
+          "arrival": 35078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-081",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 35100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 35518,
+          "departure": 35563
+        },
+        {
+          "stationId": "depok",
+          "arrival": 35978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-082",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 36000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 36418,
+          "departure": 36463
+        },
+        {
+          "stationId": "depok",
+          "arrival": 36878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-083",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 36900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 37318,
+          "departure": 37363
+        },
+        {
+          "stationId": "depok",
+          "arrival": 37778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-084",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 37800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 38218,
+          "departure": 38263
+        },
+        {
+          "stationId": "depok",
+          "arrival": 38678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-085",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 38700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 39118,
+          "departure": 39163
+        },
+        {
+          "stationId": "depok",
+          "arrival": 39578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-086",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 39600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 40018,
+          "departure": 40063
+        },
+        {
+          "stationId": "depok",
+          "arrival": 40478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-087",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 40500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 40918,
+          "departure": 40963
+        },
+        {
+          "stationId": "depok",
+          "arrival": 41378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-088",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 41400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 41818,
+          "departure": 41863
+        },
+        {
+          "stationId": "depok",
+          "arrival": 42278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-089",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 42300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 42718,
+          "departure": 42763
+        },
+        {
+          "stationId": "depok",
+          "arrival": 43178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-090",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 43200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 43618,
+          "departure": 43663
+        },
+        {
+          "stationId": "depok",
+          "arrival": 44078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-091",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 44100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 44518,
+          "departure": 44563
+        },
+        {
+          "stationId": "depok",
+          "arrival": 44978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-092",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 45000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 45418,
+          "departure": 45463
+        },
+        {
+          "stationId": "depok",
+          "arrival": 45878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-093",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 45900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 46318,
+          "departure": 46363
+        },
+        {
+          "stationId": "depok",
+          "arrival": 46778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-094",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 46800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 47218,
+          "departure": 47263
+        },
+        {
+          "stationId": "depok",
+          "arrival": 47678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-095",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 47700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 48118,
+          "departure": 48163
+        },
+        {
+          "stationId": "depok",
+          "arrival": 48578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-096",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 48600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 49018,
+          "departure": 49063
+        },
+        {
+          "stationId": "depok",
+          "arrival": 49478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-097",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 49500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 49918,
+          "departure": 49963
+        },
+        {
+          "stationId": "depok",
+          "arrival": 50378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-098",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 50400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 50818,
+          "departure": 50863
+        },
+        {
+          "stationId": "depok",
+          "arrival": 51278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-099",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 51300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 51718,
+          "departure": 51763
+        },
+        {
+          "stationId": "depok",
+          "arrival": 52178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-100",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 52200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 52618,
+          "departure": 52663
+        },
+        {
+          "stationId": "depok",
+          "arrival": 53078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-101",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 53100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 53518,
+          "departure": 53563
+        },
+        {
+          "stationId": "depok",
+          "arrival": 53978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-102",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 54000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 54418,
+          "departure": 54463
+        },
+        {
+          "stationId": "depok",
+          "arrival": 54878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-103",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 54900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 55318,
+          "departure": 55363
+        },
+        {
+          "stationId": "depok",
+          "arrival": 55778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-104",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 55800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 56218,
+          "departure": 56263
+        },
+        {
+          "stationId": "depok",
+          "arrival": 56678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-105",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 56700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 57118,
+          "departure": 57163
+        },
+        {
+          "stationId": "depok",
+          "arrival": 57578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-106",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 57600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 58018,
+          "departure": 58063
+        },
+        {
+          "stationId": "depok",
+          "arrival": 58478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-107",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 58500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 58918,
+          "departure": 58963
+        },
+        {
+          "stationId": "depok",
+          "arrival": 59378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-108",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 59400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 59818,
+          "departure": 59863
+        },
+        {
+          "stationId": "depok",
+          "arrival": 60278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-109",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 60300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 60718,
+          "departure": 60763
+        },
+        {
+          "stationId": "depok",
+          "arrival": 61178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-110",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 61200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 61618,
+          "departure": 61663
+        },
+        {
+          "stationId": "depok",
+          "arrival": 62078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-111",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 62100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 62518,
+          "departure": 62563
+        },
+        {
+          "stationId": "depok",
+          "arrival": 62978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-112",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 63000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 63418,
+          "departure": 63463
+        },
+        {
+          "stationId": "depok",
+          "arrival": 63878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-113",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 63900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 64318,
+          "departure": 64363
+        },
+        {
+          "stationId": "depok",
+          "arrival": 64778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-114",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 64800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 65218,
+          "departure": 65263
+        },
+        {
+          "stationId": "depok",
+          "arrival": 65678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-115",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 65700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 66118,
+          "departure": 66163
+        },
+        {
+          "stationId": "depok",
+          "arrival": 66578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-116",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 66600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 67018,
+          "departure": 67063
+        },
+        {
+          "stationId": "depok",
+          "arrival": 67478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-117",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 67500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 67918,
+          "departure": 67963
+        },
+        {
+          "stationId": "depok",
+          "arrival": 68378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-118",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 68400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 68818,
+          "departure": 68863
+        },
+        {
+          "stationId": "depok",
+          "arrival": 69278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-119",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 69300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 69718,
+          "departure": 69763
+        },
+        {
+          "stationId": "depok",
+          "arrival": 70178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-120",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 70200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 70618,
+          "departure": 70663
+        },
+        {
+          "stationId": "depok",
+          "arrival": 71078,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-121",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 71100
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 71518,
+          "departure": 71563
+        },
+        {
+          "stationId": "depok",
+          "arrival": 71978,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-122",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 72000
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 72418,
+          "departure": 72463
+        },
+        {
+          "stationId": "depok",
+          "arrival": 72878,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-123",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 72900
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 73318,
+          "departure": 73363
+        },
+        {
+          "stationId": "depok",
+          "arrival": 73778,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-124",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 73800
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 74218,
+          "departure": 74263
+        },
+        {
+          "stationId": "depok",
+          "arrival": 74678,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-125",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 74700
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 75118,
+          "departure": 75163
+        },
+        {
+          "stationId": "depok",
+          "arrival": 75578,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-126",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 75600
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 76018,
+          "departure": 76063
+        },
+        {
+          "stationId": "depok",
+          "arrival": 76478,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-127",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 76500
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 76918,
+          "departure": 76963
+        },
+        {
+          "stationId": "depok",
+          "arrival": 77378,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-128",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 77400
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 77818,
+          "departure": 77863
+        },
+        {
+          "stationId": "depok",
+          "arrival": 78278,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-129",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 78300
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 78718,
+          "departure": 78763
+        },
+        {
+          "stationId": "depok",
+          "arrival": 79178,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "SIM-DCBG-130",
+      "routeId": "track-2",
+      "direction": "reverse",
+      "stops": [
+        {
+          "stationId": "bojong-gede",
+          "arrival": null,
+          "departure": 79200
+        },
+        {
+          "stationId": "citayam",
+          "arrival": 79618,
+          "departure": 79663
+        },
+        {
+          "stationId": "depok",
+          "arrival": 80078,
+          "departure": null
+        }
+      ]
+    }
+  ]
+}

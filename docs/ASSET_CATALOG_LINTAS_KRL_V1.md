@@ -13,12 +13,12 @@ Paket awal segmen latihan tersedia di [Aset Depok–Citayam–Bojong Gede](ASET_
 
 Sebelum mengembangkan game, tim wajib mencari, memperoleh, membuat, menormalisasi dan memeriksa semua aset sesuai cakupan yang disepakati. Katalog ini mencakup kategori aset lengkap untuk kebutuhan yang disebut dalam PRD, dilengkapi kandidat sumber spesifik jika ditemukan. Ini BUKAN bundel file aset yang sudah diunduh. Tautan yang tersedia bukan bukti bahwa aset sudah siap pakai. Jangan mulai pengembangan game hingga kebutuhan wajib benar-benar tersedia.
 
-Produksi identitas, kereta, livery, stasiun, papan nama, UI, efek suara dan pengumuman orisinal. Untuk komponen generik pihak ketiga, prioritaskan CC0 atau CC BY dan dokumentasikan hak distribusi, kewajiban atribusi dan modifikasi yang diperlukan. Sumber S38–S43 dicatat untuk audit. Materi resmi dan model armada pihak ketiga pada daftar tersebut dikecualikan, dan foto S40 hanya menjadi referensi observasi.
+Produksi identitas, kereta, livery, stasiun, papan nama, UI, efek suara dan pengumuman orisinal. Ambil komponen generik pihak ketiga hanya dari sumber gratis dengan lisensi publik yang sudah mencakup penggunaan, modifikasi yang diperlukan dan distribusi. Catat kewajiban atribusi. Jika perlu persetujuan terpisah atau syaratnya tidak jelas, gunakan alternatif gratis atau buat sendiri. Sumber S38–S43 dicatat untuk audit. Materi resmi dan model armada pihak ketiga pada daftar tersebut dikecualikan, dan foto S40 hanya menjadi referensi observasi.
 
 Status:
 - FOUND: halaman kandidat dan informasi lisensi ditemukan, tetapi file belum diperoleh/diuji.
 - ADAPT: kandidat dasar ditemukan, perlu modifikasi atau penggantian untuk konteks Indonesia.
-- CREATE: harus dibuat original atau dipesan; belum ada file siap pakai terverifikasi.
+- CREATE: harus dibuat sendiri oleh proyek; belum ada file siap pakai terverifikasi.
 - DATA: sumber data ditemukan, belum diunduh/normalisasi/validasi hak distribusi.
 - REVIEW: referensi ditemukan tetapi izin distribusi model belum terbukti, tidak boleh dimasukkan ke game sekarang.
 - READY: file aktual diperoleh/diterima, lisensi dan hash dicatat, lulus QA. Saat pencarian ini belum ada aset yang dapat ditandai READY.
@@ -149,7 +149,7 @@ Setiap baris mewakili paket kebutuhan. Setelah menentukan semua rute dan jenis k
 
 1. Tetapkan daftar stasiun dan rute dari geometri yang boleh didistribusikan, lalu tentukan rangkaian fiktif dan formasi yang cocok. Beri setiap kebutuhan file satu asset ID.
 2. Peroleh aset FOUND/ADAPT melalui halaman sumber. Simpan master file dan bukti lisensi jika diizinkan. Jangan membeli aset tanpa persetujuan.
-3. Produksi aset CREATE di Blender, software material/audio atau melalui pembuat yang memberi izin tertulis untuk distribusi web; buat brief per keluarga kereta dan stasiun.
+3. Produksi aset CREATE di Blender atau perangkat lunak material/audio. Siapkan brief per keluarga kereta dan stasiun.
 4. Produksi aset khas dan identitas orisinal sesuai register.
 5. Olah geometri dari sumber yang boleh didistribusikan. Buat jadwal dan demand sintetis beserta provenance dan klasifikasi.
 6. Audit material, model dan audio. Buang aset duplikat, berlogo pihak lain tanpa izin, malware atau script tersemat.

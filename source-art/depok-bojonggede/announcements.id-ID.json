@@ -1,0 +1,8 @@
+{
+  "locale": "id-ID",
+  "templates": {
+    "arriving": "Kereta simulasi tiba di {station}.",
+    "next": "Stasiun berikutnya, {station}.",
+    "terminating": "Perjalanan simulasi berakhir di {station}."
+  }
+}

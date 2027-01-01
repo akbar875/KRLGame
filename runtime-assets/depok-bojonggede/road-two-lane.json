@@ -1,0 +1,6 @@
+{
+  "id": "road-two-lane",
+  "label": "Jalan dua lajur",
+  "category": "road",
+  "accuracyClass": "original-synthetic"
+}

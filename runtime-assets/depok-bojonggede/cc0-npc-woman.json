@@ -1,0 +1,14 @@
+{
+  "id": "cc0-npc-woman",
+  "label": "NPC wanita Mint",
+  "category": "npc",
+  "fit": {
+    "scale": 0.866
+  },
+  "provenance": "Mint",
+  "version": "2026-12-31",
+  "source": "https://mint.gg/free-3d-models/low-poly-woman",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "notice": "cc0-models-notice.txt"
+}

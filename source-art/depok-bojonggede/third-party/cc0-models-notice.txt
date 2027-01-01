@@ -1,0 +1,23 @@
+Third-party CC0 1.0 models for the Lintas KRL corridor viewer
+
+Tevy
+Station Platform v2 · https://tevy.dev/models/station-platform
+Railway Track, Straight v1 · https://tevy.dev/models/rail-track-straight
+Low-Floor City Bus v1 · https://tevy.dev/models/city-bus
+City Bicycle v1 · https://tevy.dev/models/city-bicycle
+Forklift v1 · https://tevy.dev/models/forklift
+Level Crossing Gate v1 · https://tevy.dev/models/level-crossing-gate
+Level Crossing Barrier v1 · https://tevy.dev/models/railway-crossing
+Park Bench v1 · https://tevy.dev/models/park-bench
+Street Lamp v1 · https://tevy.dev/models/street-lamp
+
+Mint
+Low Poly Taxi · https://mint.gg/free-3d-models/low-poly-taxi
+Wooden Train Depot · https://mint.gg/free-3d-models/wooden-train-depot
+Low Poly Man · https://mint.gg/free-3d-models/low-poly-man
+Low Poly Woman · https://mint.gg/free-3d-models/low-poly-woman
+
+Licence: https://creativecommons.org/publicdomain/zero/1.0/
+The selected GLB files are distributed byte for byte. The manifest records
+the exact download URL and SHA-256 for each file. The viewer applies scale and
+placement transforms for comparison with the synthetic corridor.

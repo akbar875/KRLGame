@@ -1,0 +1,294 @@
+{
+  "accuracyClass": "mapped-stops-with-unverified-operational-datum",
+  "heightDatum": "Vertical distance between running rail head and adjacent platform top",
+  "stations": [
+    {
+      "id": "depok",
+      "platforms": [
+        {
+          "osmWayId": 28994183,
+          "ref": "3;4",
+          "heightTag": null,
+          "elevationTag": null
+        },
+        {
+          "osmWayId": 151411098,
+          "ref": "1;2",
+          "heightTag": null,
+          "elevationTag": null
+        }
+      ],
+      "tracks": [
+        {
+          "trackId": "track-1",
+          "osmRailWayId": 193280586,
+          "simulationMarkerId": "stop-depok-1",
+          "mappedStop": {
+            "osmNodeId": 1642327182,
+            "version": 5,
+            "coordinates": [
+              106.8169425,
+              -6.4050226
+            ],
+            "relations": [
+              {
+                "id": 16877210,
+                "version": 25,
+                "name": "Lin Bogor: Jakarta Kota → Bogor"
+              },
+              {
+                "id": 16877211,
+                "version": 25,
+                "name": "Lin Bogor: Jakarta Kota → Nambo"
+              }
+            ],
+            "distanceAlongRailFromSimulationMarkerMeters": 24.493,
+            "distanceFromRailCentrelineMeters": 0
+          },
+          "operationalStop": {
+            "status": "unverified",
+            "chainageMeters": null
+          },
+          "platformHeightAboveRailhead": {
+            "status": "unverified",
+            "meters": null
+          }
+        },
+        {
+          "trackId": "track-2",
+          "osmRailWayId": 193274655,
+          "simulationMarkerId": "stop-depok-2",
+          "mappedStop": {
+            "osmNodeId": 1642327827,
+            "version": 5,
+            "coordinates": [
+              106.8176172,
+              -6.4028409
+            ],
+            "relations": [
+              {
+                "id": 16877212,
+                "version": 32,
+                "name": "Lin Bogor: Bogor → Jakarta Kota"
+              },
+              {
+                "id": 16877213,
+                "version": 30,
+                "name": "Bogor Line: Nambo → Jakarta Kota"
+              }
+            ],
+            "distanceAlongRailFromSimulationMarkerMeters": 228.212,
+            "distanceFromRailCentrelineMeters": 0
+          },
+          "operationalStop": {
+            "status": "unverified",
+            "chainageMeters": null
+          },
+          "platformHeightAboveRailhead": {
+            "status": "unverified",
+            "meters": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "citayam",
+      "platforms": [
+        {
+          "osmWayId": 1206305903,
+          "ref": "1",
+          "heightTag": null,
+          "elevationTag": null
+        },
+        {
+          "osmWayId": 1206305904,
+          "ref": "2",
+          "heightTag": null,
+          "elevationTag": null
+        }
+      ],
+      "tracks": [
+        {
+          "trackId": "track-1",
+          "osmRailWayId": 828291253,
+          "simulationMarkerId": "stop-citayam-1",
+          "mappedStop": {
+            "osmNodeId": 7801985487,
+            "version": 7,
+            "coordinates": [
+              106.8020558,
+              -6.4500288
+            ],
+            "relations": [
+              {
+                "id": 16877210,
+                "version": 25,
+                "name": "Lin Bogor: Jakarta Kota → Bogor"
+              },
+              {
+                "id": 16877211,
+                "version": 25,
+                "name": "Lin Bogor: Jakarta Kota → Nambo"
+              }
+            ],
+            "distanceAlongRailFromSimulationMarkerMeters": 138.222,
+            "distanceFromRailCentrelineMeters": 0
+          },
+          "operationalStop": {
+            "status": "unverified",
+            "chainageMeters": null
+          },
+          "platformHeightAboveRailhead": {
+            "status": "unverified",
+            "meters": null
+          }
+        },
+        {
+          "trackId": "track-2",
+          "osmRailWayId": 1311751017,
+          "simulationMarkerId": "stop-citayam-2",
+          "mappedStop": {
+            "osmNodeId": 204526024,
+            "version": 23,
+            "coordinates": [
+              106.8026147,
+              -6.4480084
+            ],
+            "relations": [
+              {
+                "id": 16877212,
+                "version": 32,
+                "name": "Lin Bogor: Bogor → Jakarta Kota"
+              },
+              {
+                "id": 16877213,
+                "version": 30,
+                "name": "Bogor Line: Nambo → Jakarta Kota"
+              }
+            ],
+            "distanceAlongRailFromSimulationMarkerMeters": 94.698,
+            "distanceFromRailCentrelineMeters": 0
+          },
+          "operationalStop": {
+            "status": "unverified",
+            "chainageMeters": null
+          },
+          "platformHeightAboveRailhead": {
+            "status": "unverified",
+            "meters": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "bojong-gede",
+      "platforms": [
+        {
+          "osmWayId": 259515225,
+          "ref": "1",
+          "heightTag": null,
+          "elevationTag": null
+        },
+        {
+          "osmWayId": 259515226,
+          "ref": "1",
+          "heightTag": null,
+          "elevationTag": null
+        },
+        {
+          "osmWayId": 259515227,
+          "ref": "2",
+          "heightTag": null,
+          "elevationTag": null
+        },
+        {
+          "osmWayId": 758888084,
+          "ref": "1",
+          "heightTag": null,
+          "elevationTag": null
+        },
+        {
+          "osmWayId": 1408382680,
+          "ref": "2",
+          "heightTag": null,
+          "elevationTag": null
+        },
+        {
+          "osmWayId": 1408382681,
+          "ref": "1",
+          "heightTag": null,
+          "elevationTag": null
+        }
+      ],
+      "tracks": [
+        {
+          "trackId": "track-1",
+          "osmRailWayId": 1311751023,
+          "simulationMarkerId": "stop-bojong-gede-2",
+          "mappedStop": {
+            "osmNodeId": 10067186908,
+            "version": 3,
+            "coordinates": [
+              106.7949591,
+              -6.4940161
+            ],
+            "relations": [
+              {
+                "id": 16877210,
+                "version": 25,
+                "name": "Lin Bogor: Jakarta Kota → Bogor"
+              }
+            ],
+            "distanceAlongRailFromSimulationMarkerMeters": 87.157,
+            "distanceFromRailCentrelineMeters": 0
+          },
+          "operationalStop": {
+            "status": "unverified",
+            "chainageMeters": null
+          },
+          "platformHeightAboveRailhead": {
+            "status": "unverified",
+            "meters": null
+          }
+        },
+        {
+          "trackId": "track-2",
+          "osmRailWayId": 1311751024,
+          "simulationMarkerId": "stop-bojong-gede-1",
+          "mappedStop": {
+            "osmNodeId": 10067186907,
+            "version": 3,
+            "coordinates": [
+              106.795098,
+              -6.4919607
+            ],
+            "relations": [
+              {
+                "id": 16877212,
+                "version": 32,
+                "name": "Lin Bogor: Bogor → Jakarta Kota"
+              }
+            ],
+            "distanceAlongRailFromSimulationMarkerMeters": 141.862,
+            "distanceFromRailCentrelineMeters": 0
+          },
+          "operationalStop": {
+            "status": "unverified",
+            "chainageMeters": null
+          },
+          "platformHeightAboveRailhead": {
+            "status": "unverified",
+            "meters": null
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": "https://api.openstreetmap.org/api/0.6/",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "sourceMaster": "../../source-art/depok-bojonggede/osm-stop-evidence.json",
+  "sourceSha256": "54ef4942acf33a0737a676f6eff993a894a4f45f27f0f8aff17975084d7749dc",
+  "retrieved": "2026-12-30"
+}

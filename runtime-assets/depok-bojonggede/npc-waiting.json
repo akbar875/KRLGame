@@ -1,0 +1,6 @@
+{
+  "id": "npc-waiting",
+  "label": "Penumpang menunggu",
+  "category": "npc",
+  "accuracyClass": "original-synthetic"
+}

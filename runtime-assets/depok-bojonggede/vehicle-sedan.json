@@ -1,0 +1,6 @@
+{
+  "id": "vehicle-sedan",
+  "label": "Mobil sedan",
+  "category": "vehicle",
+  "accuracyClass": "original-synthetic"
+}

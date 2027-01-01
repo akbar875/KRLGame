@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import { clipRail, comparePlatforms, mappedPlatforms, project, stationFrame } from './geometry.js';
 import { createScene, doorPlayback, ground, loadModel, platformOverlay, rails, stationPin } from './scene.js';
+import { createCc0Preview } from './cc0-preview.js';
+import { sampleRender } from './benchmark.js';
 
 const $ = id => document.getElementById(id);
 const ids = ['depok', 'citayam', 'bojong-gede'];
@@ -11,6 +13,7 @@ const status = $('viewport-status');
 const doorButtons = { left: $('door-left'), right: $('door-right') };
 const doorTitles = { left: 'Kiri', right: 'Kanan' };
 const modelLabels = { cab: 'Kereta kepala', middle: 'Kereta tengah' };
+const categoryLabels = { rail: 'Rel', station: 'Stasiun dan dipo', depot: 'Dipo', road: 'Jalan', crossing: 'Perlintasan', scenery: 'Lingkungan', vehicle: 'Kendaraan', npc: 'Penumpang' };
 let scene;
 let assets;
 let active = 'depok';
@@ -18,8 +21,12 @@ let activeDoor;
 let groups = {};
 let doorLabels = [];
 let cameraMode = 'orbit';
+let audioPlayer;
+let libraryMotion;
 let revision = 0;
 let settledRevision = 0;
+const libraryAsset = () => assets.library.find(asset => asset.id === $('library-model').value);
+const cc0Enabled = () => $('show-cc0-kit').checked;
 
 async function read(path) {
   const response = await fetch(path);
@@ -31,9 +38,12 @@ async function loadAssets() {
   const [manifest, graph, geojson, context] = await Promise.all([
     read('/assets/manifest.json'), read('/assets/track-graph.json'), read('/assets/corridor.geojson'), read('/osm-context.json'),
   ]);
-  const [cab, middle, ...stationMetadata] = await Promise.all([
+  const [cab, middle, trackProfile, stopEvidence, subtitles, ...stationMetadata] = await Promise.all([
     read(`/assets/${manifest.train.cabMetadata}`),
     read(`/assets/${manifest.train.middleMetadata}`),
+    read(`/assets/${manifest.trackModule.metadata}`),
+    read(`/assets/${manifest.stopEvidence}`),
+    read(`/assets/${manifest.announcements.subtitles}`),
     ...manifest.stations.map(station => read(`/assets/${station.metadata}`)),
   ]);
   const nodes = new Map(graph.nodes.map(node => [node.id, new THREE.Vector3(...node.position)]));
@@ -41,8 +51,9 @@ async function loadAssets() {
   const rawTracks = context.elements.filter(element => element.type === 'way' &&
     element.tags.railway === 'rail' && element.tags.usage === 'main' &&
     element.tags.name === 'Jalur Kereta Api Jakarta Kota–Bogor' && !element.tags.service)
-    .map(element => element.geometry.map(({ lon, lat }) => project(lon, lat, graph.reference)));
-  return { manifest, graph, routes, nodes, geojson, rawTracks, train: { cab, middle }, stationMetadata };
+    .map(element => ({ id: element.id, points: element.geometry.map(({ lon, lat }) => project(lon, lat, graph.reference)) }));
+  const library = [{ id: 'track-straight', label: 'Rel, bantalan dan ballast', category: 'rail', levels: manifest.trackModule.levels }, ...manifest.library];
+  return { manifest, graph, routes, nodes, geojson, rawTracks, train: { cab, middle }, stationMetadata, trackProfile, stopEvidence, subtitles, library };
 }
 
 function useCamera(mode) {
@@ -60,14 +71,23 @@ function useCamera(mode) {
 function updateViewControls() {
   const stationIndex = ids.indexOf(active);
   const corridor = active === 'corridor';
-  $('view-type').textContent = corridor ? 'KORIDOR' : active === 'train' ? 'MODEL KRL' : 'STASIUN';
-  $('view-title').textContent = corridor ? 'Depok–Bojong Gede' : active === 'train' ? modelLabels[$('train-model').value] : stationNames[stationIndex];
+  const library = active === 'library';
+  const item = library ? libraryAsset() : null;
+  $('view-type').textContent = library ? categoryLabels[item.category] : corridor ? 'KORIDOR' : active === 'train' ? 'MODEL KRL' : 'STASIUN';
+  $('view-title').textContent = library ? item.label : corridor ? 'Depok–Bojong Gede' : active === 'train' ? modelLabels[$('train-model').value] : stationNames[stationIndex];
   $('station-controls').hidden = stationIndex < 0;
+  $('cc0-context-control').hidden = !cc0Enabled();
+  $('cc0-vehicle-control').hidden = !cc0Enabled() || $('cc0-context').value !== 'vehicle';
+  $('cc0-gate-control').hidden = !cc0Enabled() || $('cc0-context').value !== 'crossing';
+  $('cc0-fit-note').hidden = !cc0Enabled();
+  $('prefab-legend').textContent = cc0Enabled() ? 'Peron CC0' : 'Prefab sintetis';
   $('corridor-controls').hidden = !corridor;
-  $('train-controls').hidden = corridor;
+  $('library-controls').hidden = !library;
+  $('train-controls').hidden = corridor || library;
   $('train-model-control').hidden = active !== 'train';
-  $('viewport-key').hidden = active === 'train';
-  $('viewport-key').querySelectorAll('span').forEach((item, i) => { item.hidden = corridor && i > 0; });
+  $('train-livery-control').hidden = active !== 'train';
+  $('viewport-key').hidden = active === 'train' || library;
+  $('viewport-key').querySelectorAll(':scope > span').forEach((item, i) => { item.hidden = corridor && i > 0; });
   for (const button of document.querySelectorAll('[data-view]')) {
     if (button.classList.contains('nav-button')) button.setAttribute('aria-pressed', String(button.dataset.view === active));
   }
@@ -109,7 +129,7 @@ function addDoorLabels(metadata, position) {
   });
 }
 
-function reportPlatform(results, stationIndex, trackIndex, mappedSpacing, nominalSpacing) {
+function reportPlatform(results, stationIndex, trackIndex, mappedSpacing, nominalSpacing, cc0) {
   for (const [side, result] of Object.entries(results)) {
     const output = $(`gap-${side}`);
     const range = result.count
@@ -118,61 +138,112 @@ function reportPlatform(results, stationIndex, trackIndex, mappedSpacing, nomina
     output.textContent = range;
     const help = document.createElement('small');
     const prefab = result.prefab === null ? '—' : `${numeric.format(result.prefab)} m`;
-    help.textContent = `OSM ${result.count}/${result.total} pintu · prefab ${prefab}`;
+    help.textContent = `OSM ${result.count}/${result.total} pintu · ${cc0 ? 'peron CC0' : 'prefab'} ${prefab}`;
     help.className = 'field-note';
     help.style.display = 'block';
     output.append(help);
   }
   $('track-spacing').textContent = `Jarak sumbu rel di marker: OSM ${numeric.format(mappedSpacing)} m · acuan prefab ${numeric.format(nominalSpacing)} m.`;
-  $('platform-note').textContent = 'Potongan horizontal di tengah tiap pintu, hingga 12 m ke samping. Angka negatif berarti tepi masuk ke lebar model. Tinggi peron dan kecocokan naik-turun belum terverifikasi.';
+  $('platform-note').textContent = 'Potongan horizontal di tengah tiap pintu, hingga 12 m ke samping. Angka negatif berarti tepi masuk ke lebar model.';
+  const evidence = assets.stopEvidence.stations[stationIndex].tracks[trackIndex];
+  const mapped = evidence.mappedStop;
+  const reference = $('mapped-stop-link');
+  reference.href = `https://www.openstreetmap.org/node/${mapped.osmNodeId}`;
+  reference.textContent = 'Titik berhenti terpetakan';
+  $('mapped-stop-offset').textContent = ` berjarak ${numeric.format(mapped.distanceAlongRailFromSimulationMarkerMeters)} m dari marker simulasi, diukur sepanjang rel. Marker operasional belum terverifikasi.`;
+  const deckHeight = assets.stationMetadata[stationIndex].platformHeightMeters;
+  $('platform-height-evidence').textContent = `Tinggi deck prefab ${numeric.format(deckHeight)} m dari kepala rel pada model. Tinggi peron aktual belum terverifikasi.`;
+  if (cc0) {
+    const factor = numeric.format(cc0.railScale * 100);
+    $('cc0-fit-note').textContent = `Deck uji ${numeric.format(deckHeight)} m. Skala melintang rel ${factor}% untuk sepur 1.067 mm. ${cc0.companion.label} di adegan sintetis.`;
+  }
   const trackStop = assets.routes[trackIndex].stops[stationIndex];
   $('scene-info').textContent = `Jalur ${trackIndex + 1} · KM ${numeric.format(trackStop.chainageMeters / 1000)} · marker berhenti simulasi`;
 }
 
 async function renderTrain(world) {
   const variant = $('train-model').value;
-  const level = assets.manifest.train[variant][Number($('train-lod').value)];
+  const livery = assets.manifest.train.liveries[$('train-livery').selectedIndex];
+  const level = livery[variant][Number($('train-lod').value)];
   const model = await loadModel(level.file);
-  world.add(ground(80, 80), rails([new THREE.Vector3(0, 0, -28), new THREE.Vector3(0, 0, 28)], { selected: true }), model.root);
+  world.add(ground(80, 80), rails([new THREE.Vector3(0, 0, -28), new THREE.Vector3(0, 0, 28)],
+    { selected: true, profile: assets.trackProfile }), model.root);
   return {
     setup: { target: new THREE.Vector3(0, 1.5, 0), distance: 27, orbit: [1.0, .48, .78] },
     model, metadata: assets.train[variant],
-    info: `${level.triangles.toLocaleString('id-ID')} triangle · LOD ${level.lod} · model original sintetis`,
+    info: `${level.triangles.toLocaleString('id-ID')} triangle · LOD ${level.lod} · ${livery.label}`,
   };
 }
 
 async function renderStation(world, index) {
   const trackIndex = Number($('track-select').value);
   const lod = Number($('train-lod').value);
-  const details = assets.manifest.stations[index].levels[Number($('station-lod').value)];
-  const [model, prefab] = await Promise.all([loadModel(assets.manifest.train.cab[lod].file), loadModel(details.file)]);
+  const stationLod = Number($('station-lod').value);
+  const details = assets.manifest.stations[index].levels[stationLod];
+  const useCc0 = cc0Enabled();
+  const context = $('cc0-context').value;
   const metadata = assets.train.cab;
   const frame = stationFrame(assets.routes, index);
   const trainPosition = frame.trackCenters[trackIndex];
+  const stationMetadata = assets.stationMetadata[index];
+  const [model, variant] = await Promise.all([
+    loadModel(assets.manifest.train.cab[lod].file),
+    useCc0 ? createCc0Preview({ library: assets.library, vehicleId: $('cc0-vehicle').value, lod: stationLod,
+      context, raised: $('cc0-gate-raised').checked,
+      train: trainPosition, station: stationMetadata, track: trackIndex, trackProfile: assets.trackProfile })
+      : loadModel(details.file),
+  ]);
   model.root.position.copy(trainPosition);
   const mapped = mappedPlatforms(assets.geojson, assets.graph.reference, ids[index], frame.local);
   const osm = platformOverlay(mapped);
-  prefab.root.updateMatrixWorld(true);
-  const decks = [];
-  prefab.root.traverse(object => {
-    if (object.isMesh && object.material.name === 'concrete') decks.push(new THREE.Box3().setFromObject(object));
-  });
-  world.add(ground(310, 62));
+  const floor = ground(310, 62);
+  if (useCc0) floor.position.y = variant.groundY + .512;
+  world.add(floor);
+  const testWays = assets.routes.map(route => assets.graph.stations[index].stops
+    .find(stop => stop.id === route.stops[index].nodeId).osmWayId);
   for (const raw of assets.rawTracks) {
-    const context = clipRail(raw.map(frame.local), 125).filter(point => Math.abs(point.x) < 35);
-    if (context.length > 1) world.add(rails(context, { context: true }));
+    const points = clipRail(raw.points.map(frame.local), 125).filter(point => Math.abs(point.x) < 35);
+    const track = testWays.indexOf(raw.id);
+    if (useCc0 && track === trackIndex) continue;
+    if (points.length > 1) world.add(rails(points,
+      { context: track < 0, selected: track === trackIndex, profile: assets.trackProfile }));
   }
-  for (const [i, route] of assets.routes.entries()) {
-    world.add(rails(clipRail(route.points.map(frame.local), 125), { selected: trackIndex === i }));
-  }
-  world.add(prefab.root, model.root, osm);
+  const deck = useCc0 ? variant.deck : variant.root;
+  if (useCc0) world.add(variant.rails, variant.companion.group);
+  world.add(deck, model.root, osm);
+  const target = trainPosition.clone().setY(1);
+  if (useCc0 && context === 'crossing') target.z += 11;
+  if (useCc0 && context === 'depot') target.x += Math.sign(target.x) * 8;
+  if (useCc0 && context === 'npc') target.x = stationMetadata.platformInnerEdgesX[trackIndex];
+  const distance = !useCc0 || ['crossing', 'depot'].includes(context) ? 50 : context === 'npc' ? 20 : 34;
+  const orbit = useCc0 && context === 'npc'
+    ? [Math.sign(trainPosition.x), .46, 0]
+    : [Math.sign(trainPosition.x) * 1.05, .65, .82];
   return {
-    setup: { target: trainPosition.clone().setY(1), distance: 50, orbit: [Math.sign(trainPosition.x) * 1.05, .65, .82] },
+    setup: { target, distance, orbit },
     model, metadata, trainPosition, index, trackIndex,
-    groups: { prefab: prefab.root, osm },
-    results: comparePlatforms(mapped, trainPosition, metadata.doors, decks),
+    groups: { prefab: deck, osm }, cc0: useCc0 ? variant : null,
+    results: comparePlatforms(mapped, trainPosition, metadata.doors, useCc0 ? variant.edges : stationMetadata.platformEdges),
     mappedSpacing: Math.abs(frame.trackCenters[0].x - frame.trackCenters[1].x),
-    nominalSpacing: Math.abs(assets.stationMetadata[index].trackCenterOffsetsX[0] - assets.stationMetadata[index].trackCenterOffsetsX[1]),
+    nominalSpacing: Math.abs(stationMetadata.trackCenterOffsetsX[0] - stationMetadata.trackCenterOffsetsX[1]),
+  };
+}
+
+async function renderLibrary(world) {
+  const asset = libraryAsset();
+  const level = asset.levels[$('library-lod').selectedIndex];
+  const { root, animations } = await loadModel(level.file);
+  const bounds = new THREE.Box3().setFromObject(root);
+  const size = bounds.getSize(new THREE.Vector3());
+  const target = bounds.getCenter(new THREE.Vector3());
+  const extent = Math.max(size.x, size.y, size.z);
+  const floor = ground(Math.max(4, extent * 1.4), 20);
+  floor.position.y = bounds.min.y + .512;
+  world.add(floor, root);
+  return {
+    setup: { target, distance: extent * 1.7, orbit: [1.1, .7, 1] },
+    info: `LOD ${level.lod} · ${level.triangles.toLocaleString('id-ID')} triangle · ${asset.license ? `${asset.provenance} · CC0` : 'Model sintetis'}`,
+    ...(animations.length && { animation: { root, clip: animations[0] } }),
   };
 }
 
@@ -196,9 +267,13 @@ function renderCorridor(world) {
 
 async function renderView() {
   const currentRevision = ++revision;
+  $('benchmark-result').textContent = '';
   const view = active;
   const stationIndex = ids.indexOf(view);
   activeDoor = null;
+  libraryMotion?.mixer.stopAllAction();
+  libraryMotion = null;
+  $('library-motion').hidden = true;
   updateDoorButtons();
   updateViewControls();
   viewport.setAttribute('aria-busy', 'true');
@@ -207,18 +282,26 @@ async function renderView() {
   try {
     const world = new THREE.Group();
     const item = view === 'train' ? await renderTrain(world)
+      : view === 'library' ? await renderLibrary(world)
       : stationIndex >= 0 ? await renderStation(world, stationIndex) : renderCorridor(world);
     if (currentRevision !== revision) return;
     scene.setWorld(world, item.setup);
     scene.setCamera(cameraMode);
     groups = item.groups ?? {};
+    if (item.animation) {
+      const mixer = new THREE.AnimationMixer(item.animation.root);
+      const action = mixer.clipAction(item.animation.clip).setLoop(THREE.LoopOnce, 1);
+      libraryMotion = { mixer, action };
+      $('library-motion').textContent = `Putar animasi · ${item.animation.clip.name}`;
+      $('library-motion').hidden = false;
+    }
     doorLabels = [];
     if (item.model) {
       activeDoor = doorPlayback(item.model);
       addDoorLabels(item.metadata, item.trainPosition ?? new THREE.Vector3());
     }
     for (const marker of item.markers ?? []) scene.label(marker.name, marker.point, { action: () => selectView(marker.id) });
-    if (item.results) reportPlatform(item.results, item.index, item.trackIndex, item.mappedSpacing, item.nominalSpacing);
+    if (item.results) reportPlatform(item.results, item.index, item.trackIndex, item.mappedSpacing, item.nominalSpacing, item.cc0);
     else $('scene-info').textContent = item.info;
     layers();
     updateDoorButtons();
@@ -235,12 +318,125 @@ async function renderView() {
 
 function selectView(view) {
   if (!assets || view === active) return;
+  if (active === 'library') stopSound();
   active = view;
   useCamera(view === 'corridor' ? 'top' : 'orbit');
   void renderView();
 }
 
+function stopSound() {
+  const player = audioPlayer;
+  audioPlayer = null;
+  player?.pause();
+  $('audio-stop').hidden = true;
+  $('audio-status').textContent = '';
+}
+
+function playSound(id) {
+  const clip = assets.manifest.audio.find(item => item.id === id);
+  if (!clip) return;
+  playClip(clip);
+}
+
+function playClip(clip) {
+  stopSound();
+  const player = new Audio(`/assets/${clip.file}`);
+  audioPlayer = player;
+  player.addEventListener('ended', () => {
+    if (audioPlayer === player) stopSound();
+  });
+  void player.play().then(() => {
+    if (audioPlayer !== player || active !== 'library') return;
+    $('audio-status').textContent = `Sedang memutar ${clip.label.toLowerCase()}.`;
+    $('audio-stop').hidden = false;
+  }, () => {
+    if (audioPlayer !== player) return;
+    stopSound();
+    $('audio-status').textContent = `Audio “${clip.label}” gagal diputar.`;
+  });
+}
+
+function setupAnnouncements() {
+  const station = $('announcement-station');
+  const cue = $('announcement-cue');
+  const options = [
+    ...ids.map((id, index) => [id, stationNames[index]]),
+    ...assets.manifest.library.filter(item => item.routes).map(item => [item.id.slice('station-'.length), item.label]),
+  ].sort((a, b) => a[1].localeCompare(b[1], 'id'));
+  for (const [id, label] of options) station.add(new Option(label, id));
+  station.value = 'depok';
+  const update = () => {
+    $('announcement-text').textContent = assets.subtitles.stations[station.value][cue.value];
+  };
+  station.addEventListener('change', update);
+  cue.addEventListener('change', update);
+  $('announcement-play').addEventListener('click', () => {
+    playClip({
+      file: assets.manifest.announcements.files[station.value][cue.value],
+      label: `pengumuman ${station.options[station.selectedIndex].label}`,
+    });
+  });
+  update();
+}
+
 function startInterface() {
+  for (const livery of assets.manifest.train.liveries) $('train-livery').add(new Option(livery.label, livery.id));
+  const line = $('library-line');
+  line.add(new Option('Semua aset', ''));
+  for (const name of new Set(assets.library.flatMap(asset => asset.routes ?? []))) {
+    line.add(new Option(name, name));
+  }
+  line.add(new Option('Kit bersama', 'shared'));
+  line.add(new Option('Kit CC0', 'cc0'));
+  for (const asset of assets.library.filter(item => item.license === 'CC0-1.0' && item.category === 'vehicle')) {
+    $('cc0-vehicle').add(new Option(asset.label, asset.id));
+  }
+  const updateLibrary = () => {
+    const asset = libraryAsset();
+    $('library-lod').replaceChildren(...asset.levels.map(level => new Option(`LOD ${level.lod}`, level.lod)));
+    $('library-routes').textContent = asset.routes ? `Lintas ${asset.routes.join(' · ')}` : 'Aset bersama untuk V1.';
+  };
+  const updateLibraryLine = () => {
+    const select = $('library-model');
+    const previous = select.value;
+    const groups = new Map();
+    for (const asset of assets.library) {
+      const matches = line.value === 'shared' ? !asset.routes
+        : line.value === 'cc0' ? asset.license === 'CC0-1.0' : asset.routes?.includes(line.value);
+      if (line.value && !matches) continue;
+      if (!groups.has(asset.category)) {
+        const group = document.createElement('optgroup');
+        group.label = categoryLabels[asset.category];
+        groups.set(asset.category, group);
+      }
+      groups.get(asset.category).append(new Option(asset.label, asset.id));
+    }
+    select.replaceChildren(...groups.values());
+    if (Array.from(select.options).some(option => option.value === previous)) select.value = previous;
+    updateLibrary();
+  };
+  updateLibraryLine();
+  line.addEventListener('change', () => {
+    updateLibraryLine();
+    void renderView();
+  });
+  $('library-motion').addEventListener('click', () => {
+    libraryMotion?.action.reset().play();
+    scene.invalidate();
+  });
+  for (const clip of assets.manifest.audio) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = `Putar ${clip.label.toLowerCase()}`;
+    button.addEventListener('click', () => playSound(clip.id));
+    $('audio-previews').append(button);
+  }
+  $('audio-stop').addEventListener('click', stopSound);
+  setupAnnouncements();
+  $('library-model').addEventListener('change', () => {
+    updateLibrary();
+    void renderView();
+  });
   $('corridor-summary').textContent = assets.routes.map((route, i) => `Jalur ${i + 1} · ${numeric.format(route.distanceMeters / 1000)} km`).join(' | ');
   assets.routes[0].stops.forEach((stop, i) => {
     const button = document.createElement('button');
@@ -254,7 +450,10 @@ function startInterface() {
     $('corridor-stations').append(button);
   });
   for (const button of document.querySelectorAll('[data-view]')) button.addEventListener('click', () => selectView(button.dataset.view));
-  for (const id of ['train-model', 'train-lod', 'track-select', 'station-lod']) $(id).addEventListener('change', renderView);
+  for (const id of ['train-model', 'train-lod', 'train-livery', 'track-select', 'station-lod', 'library-lod',
+    'show-cc0-kit', 'cc0-context', 'cc0-vehicle', 'cc0-gate-raised']) {
+    $(id).addEventListener('change', renderView);
+  }
   for (const id of ['show-osm', 'show-prefab', 'show-door-markers']) $(id).addEventListener('change', layers);
   $('camera-top').addEventListener('click', () => useCamera('top'));
   $('camera-orbit').addEventListener('click', () => useCamera('orbit'));
@@ -263,6 +462,7 @@ function startInterface() {
   $('look-right').addEventListener('click', () => useCamera('right'));
   for (const [side, button] of Object.entries(doorButtons)) button.addEventListener('click', () => {
     activeDoor?.toggle(side);
+    if (activeDoor && $('door-sound').checked) playSound(activeDoor.states[side].open ? 'door-open' : 'door-close');
     updateDoorButtons();
   });
   window.addEventListener('keydown', event => {
@@ -277,12 +477,36 @@ try {
   scene = createScene(viewport, $('labels'));
   startInterface();
   await renderView();
+  const benchmarkButton = $('benchmark-start');
+  const benchmarkResult = $('benchmark-result');
+  benchmarkButton.hidden = !new URLSearchParams(location.search).has('benchmark');
+  benchmarkButton.addEventListener('click', async () => {
+    if (revision !== settledRevision || !status.hidden) {
+      benchmarkResult.textContent = 'Tunggu sampai adegan siap.';
+      return;
+    }
+    const currentRevision = revision;
+    benchmarkButton.disabled = true;
+    benchmarkResult.textContent = 'Mengukur render…';
+    try {
+      const { p50, p95, calls, triangles, width, height, gpu } = await sampleRender(scene, () => revision === currentRevision);
+      benchmarkResult.textContent = `p50 ${numeric.format(p50)} ms · p95 ${numeric.format(p95)} ms · ${calls} draw calls · ${triangles} segitiga · ${width} × ${height} px · ${gpu}`;
+    } catch (error) {
+      if (revision === currentRevision) benchmarkResult.textContent = error.message;
+    } finally {
+      benchmarkButton.disabled = false;
+    }
+  });
   let previous;
   function frame(now) {
     const delta = previous === undefined ? 0 : Math.min(.1, (now - previous) / 1000);
     previous = now;
     if (activeDoor && Object.values(activeDoor.states).some(state => state.motion)) {
       if (activeDoor.update(delta)) updateDoorButtons();
+      scene.invalidate();
+    }
+    if (libraryMotion?.action.isRunning()) {
+      libraryMotion.mixer.update(delta);
       scene.invalidate();
     }
     scene.draw();

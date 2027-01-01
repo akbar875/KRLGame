@@ -1,0 +1,6 @@
+{
+  "id": "npc-driver",
+  "label": "Pengemudi kendaraan",
+  "category": "npc",
+  "accuracyClass": "original-synthetic"
+}

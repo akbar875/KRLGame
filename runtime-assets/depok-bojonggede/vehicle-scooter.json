@@ -1,0 +1,6 @@
+{
+  "id": "vehicle-scooter",
+  "label": "Skuter",
+  "category": "vehicle",
+  "accuracyClass": "original-synthetic"
+}

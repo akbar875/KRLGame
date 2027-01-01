@@ -1,0 +1,56 @@
+{
+  "id": "bekasi",
+  "label": "Bekasi",
+  "canopyLength": 54,
+  "entranceZ": -18,
+  "trim": "ivory",
+  "boardingSides": [
+    -1,
+    1
+  ],
+  "accuracyClass": "synthetic-modular",
+  "platformLengthMeters": 170,
+  "trackCenterOffsetsX": [
+    -2.35,
+    2.35
+  ],
+  "platformInnerEdgesX": [
+    -3.95,
+    3.95
+  ],
+  "platformEdges": [
+    {
+      "side": -1,
+      "width": 3.9,
+      "profile": [
+        [
+          -85,
+          -3.95
+        ],
+        [
+          85,
+          -3.95
+        ]
+      ]
+    },
+    {
+      "side": 1,
+      "width": 3.9,
+      "profile": [
+        [
+          -85,
+          3.95
+        ],
+        [
+          85,
+          3.95
+        ]
+      ]
+    }
+  ],
+  "platformHeightMeters": 1.1,
+  "signageNodes": [
+    "StationSign_Track1",
+    "StationSign_Track2"
+  ]
+}

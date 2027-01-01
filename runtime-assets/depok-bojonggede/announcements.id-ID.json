@@ -1,0 +1,416 @@
+{
+  "locale": "id-ID",
+  "kind": "synthetic-subtitles",
+  "stations": {
+    "depok": {
+      "arriving": "Kereta simulasi tiba di Depok.",
+      "next": "Stasiun berikutnya, Depok.",
+      "terminating": "Perjalanan simulasi berakhir di Depok."
+    },
+    "citayam": {
+      "arriving": "Kereta simulasi tiba di Citayam.",
+      "next": "Stasiun berikutnya, Citayam.",
+      "terminating": "Perjalanan simulasi berakhir di Citayam."
+    },
+    "bojong-gede": {
+      "arriving": "Kereta simulasi tiba di Bojong Gede.",
+      "next": "Stasiun berikutnya, Bojong Gede.",
+      "terminating": "Perjalanan simulasi berakhir di Bojong Gede."
+    },
+    "bogor": {
+      "arriving": "Kereta simulasi tiba di Bogor.",
+      "next": "Stasiun berikutnya, Bogor.",
+      "terminating": "Perjalanan simulasi berakhir di Bogor."
+    },
+    "cawang": {
+      "arriving": "Kereta simulasi tiba di Cawang.",
+      "next": "Stasiun berikutnya, Cawang.",
+      "terminating": "Perjalanan simulasi berakhir di Cawang."
+    },
+    "cibinong": {
+      "arriving": "Kereta simulasi tiba di Cibinong.",
+      "next": "Stasiun berikutnya, Cibinong.",
+      "terminating": "Perjalanan simulasi berakhir di Cibinong."
+    },
+    "cikini": {
+      "arriving": "Kereta simulasi tiba di Cikini.",
+      "next": "Stasiun berikutnya, Cikini.",
+      "terminating": "Perjalanan simulasi berakhir di Cikini."
+    },
+    "cilebut": {
+      "arriving": "Kereta simulasi tiba di Cilebut.",
+      "next": "Stasiun berikutnya, Cilebut.",
+      "terminating": "Perjalanan simulasi berakhir di Cilebut."
+    },
+    "depok-baru": {
+      "arriving": "Kereta simulasi tiba di Depok Baru.",
+      "next": "Stasiun berikutnya, Depok Baru.",
+      "terminating": "Perjalanan simulasi berakhir di Depok Baru."
+    },
+    "duren-kalibata": {
+      "arriving": "Kereta simulasi tiba di Duren Kalibata.",
+      "next": "Stasiun berikutnya, Duren Kalibata.",
+      "terminating": "Perjalanan simulasi berakhir di Duren Kalibata."
+    },
+    "gondangdia": {
+      "arriving": "Kereta simulasi tiba di Gondangdia.",
+      "next": "Stasiun berikutnya, Gondangdia.",
+      "terminating": "Perjalanan simulasi berakhir di Gondangdia."
+    },
+    "jakarta-kota": {
+      "arriving": "Kereta simulasi tiba di Jakarta Kota.",
+      "next": "Stasiun berikutnya, Jakarta Kota.",
+      "terminating": "Perjalanan simulasi berakhir di Jakarta Kota."
+    },
+    "jayakarta": {
+      "arriving": "Kereta simulasi tiba di Jayakarta.",
+      "next": "Stasiun berikutnya, Jayakarta.",
+      "terminating": "Perjalanan simulasi berakhir di Jayakarta."
+    },
+    "juanda": {
+      "arriving": "Kereta simulasi tiba di Juanda.",
+      "next": "Stasiun berikutnya, Juanda.",
+      "terminating": "Perjalanan simulasi berakhir di Juanda."
+    },
+    "lenteng-agung": {
+      "arriving": "Kereta simulasi tiba di Lenteng Agung.",
+      "next": "Stasiun berikutnya, Lenteng Agung.",
+      "terminating": "Perjalanan simulasi berakhir di Lenteng Agung."
+    },
+    "mangga-besar": {
+      "arriving": "Kereta simulasi tiba di Mangga Besar.",
+      "next": "Stasiun berikutnya, Mangga Besar.",
+      "terminating": "Perjalanan simulasi berakhir di Mangga Besar."
+    },
+    "manggarai": {
+      "arriving": "Kereta simulasi tiba di Manggarai.",
+      "next": "Stasiun berikutnya, Manggarai.",
+      "terminating": "Perjalanan simulasi berakhir di Manggarai."
+    },
+    "nambo": {
+      "arriving": "Kereta simulasi tiba di Nambo.",
+      "next": "Stasiun berikutnya, Nambo.",
+      "terminating": "Perjalanan simulasi berakhir di Nambo."
+    },
+    "pasar-minggu": {
+      "arriving": "Kereta simulasi tiba di Pasar Minggu.",
+      "next": "Stasiun berikutnya, Pasar Minggu.",
+      "terminating": "Perjalanan simulasi berakhir di Pasar Minggu."
+    },
+    "pasar-minggu-baru": {
+      "arriving": "Kereta simulasi tiba di Pasar Minggu Baru.",
+      "next": "Stasiun berikutnya, Pasar Minggu Baru.",
+      "terminating": "Perjalanan simulasi berakhir di Pasar Minggu Baru."
+    },
+    "pondok-cina": {
+      "arriving": "Kereta simulasi tiba di Pondok Cina.",
+      "next": "Stasiun berikutnya, Pondok Cina.",
+      "terminating": "Perjalanan simulasi berakhir di Pondok Cina."
+    },
+    "sawah-besar": {
+      "arriving": "Kereta simulasi tiba di Sawah Besar.",
+      "next": "Stasiun berikutnya, Sawah Besar.",
+      "terminating": "Perjalanan simulasi berakhir di Sawah Besar."
+    },
+    "tanjung-barat": {
+      "arriving": "Kereta simulasi tiba di Tanjung Barat.",
+      "next": "Stasiun berikutnya, Tanjung Barat.",
+      "terminating": "Perjalanan simulasi berakhir di Tanjung Barat."
+    },
+    "tebet": {
+      "arriving": "Kereta simulasi tiba di Tebet.",
+      "next": "Stasiun berikutnya, Tebet.",
+      "terminating": "Perjalanan simulasi berakhir di Tebet."
+    },
+    "universitas-indonesia": {
+      "arriving": "Kereta simulasi tiba di Universitas Indonesia.",
+      "next": "Stasiun berikutnya, Universitas Indonesia.",
+      "terminating": "Perjalanan simulasi berakhir di Universitas Indonesia."
+    },
+    "universitas-pancasila": {
+      "arriving": "Kereta simulasi tiba di Universitas Pancasila.",
+      "next": "Stasiun berikutnya, Universitas Pancasila.",
+      "terminating": "Perjalanan simulasi berakhir di Universitas Pancasila."
+    },
+    "angke": {
+      "arriving": "Kereta simulasi tiba di Angke.",
+      "next": "Stasiun berikutnya, Angke.",
+      "terminating": "Perjalanan simulasi berakhir di Angke."
+    },
+    "bekasi": {
+      "arriving": "Kereta simulasi tiba di Bekasi.",
+      "next": "Stasiun berikutnya, Bekasi.",
+      "terminating": "Perjalanan simulasi berakhir di Bekasi."
+    },
+    "bekasi-timur": {
+      "arriving": "Kereta simulasi tiba di Bekasi Timur.",
+      "next": "Stasiun berikutnya, Bekasi Timur.",
+      "terminating": "Perjalanan simulasi berakhir di Bekasi Timur."
+    },
+    "bni-city": {
+      "arriving": "Kereta simulasi tiba di BNI City.",
+      "next": "Stasiun berikutnya, BNI City.",
+      "terminating": "Perjalanan simulasi berakhir di BNI City."
+    },
+    "buaran": {
+      "arriving": "Kereta simulasi tiba di Buaran.",
+      "next": "Stasiun berikutnya, Buaran.",
+      "terminating": "Perjalanan simulasi berakhir di Buaran."
+    },
+    "cakung": {
+      "arriving": "Kereta simulasi tiba di Cakung.",
+      "next": "Stasiun berikutnya, Cakung.",
+      "terminating": "Perjalanan simulasi berakhir di Cakung."
+    },
+    "cibitung": {
+      "arriving": "Kereta simulasi tiba di Cibitung.",
+      "next": "Stasiun berikutnya, Cibitung.",
+      "terminating": "Perjalanan simulasi berakhir di Cibitung."
+    },
+    "cikarang": {
+      "arriving": "Kereta simulasi tiba di Cikarang.",
+      "next": "Stasiun berikutnya, Cikarang.",
+      "terminating": "Perjalanan simulasi berakhir di Cikarang."
+    },
+    "duri": {
+      "arriving": "Kereta simulasi tiba di Duri.",
+      "next": "Stasiun berikutnya, Duri.",
+      "terminating": "Perjalanan simulasi berakhir di Duri."
+    },
+    "gang-sentiong": {
+      "arriving": "Kereta simulasi tiba di Gang Sentiong.",
+      "next": "Stasiun berikutnya, Gang Sentiong.",
+      "terminating": "Perjalanan simulasi berakhir di Gang Sentiong."
+    },
+    "jatinegara": {
+      "arriving": "Kereta simulasi tiba di Jatinegara.",
+      "next": "Stasiun berikutnya, Jatinegara.",
+      "terminating": "Perjalanan simulasi berakhir di Jatinegara."
+    },
+    "kampung-bandan": {
+      "arriving": "Kereta simulasi tiba di Kampung Bandan.",
+      "next": "Stasiun berikutnya, Kampung Bandan.",
+      "terminating": "Perjalanan simulasi berakhir di Kampung Bandan."
+    },
+    "kemayoran": {
+      "arriving": "Kereta simulasi tiba di Kemayoran.",
+      "next": "Stasiun berikutnya, Kemayoran.",
+      "terminating": "Perjalanan simulasi berakhir di Kemayoran."
+    },
+    "klender": {
+      "arriving": "Kereta simulasi tiba di Klender.",
+      "next": "Stasiun berikutnya, Klender.",
+      "terminating": "Perjalanan simulasi berakhir di Klender."
+    },
+    "klender-baru": {
+      "arriving": "Kereta simulasi tiba di Klender Baru.",
+      "next": "Stasiun berikutnya, Klender Baru.",
+      "terminating": "Perjalanan simulasi berakhir di Klender Baru."
+    },
+    "kramat": {
+      "arriving": "Kereta simulasi tiba di Kramat.",
+      "next": "Stasiun berikutnya, Kramat.",
+      "terminating": "Perjalanan simulasi berakhir di Kramat."
+    },
+    "kranji": {
+      "arriving": "Kereta simulasi tiba di Kranji.",
+      "next": "Stasiun berikutnya, Kranji.",
+      "terminating": "Perjalanan simulasi berakhir di Kranji."
+    },
+    "matraman": {
+      "arriving": "Kereta simulasi tiba di Matraman.",
+      "next": "Stasiun berikutnya, Matraman.",
+      "terminating": "Perjalanan simulasi berakhir di Matraman."
+    },
+    "metland-telagamurni": {
+      "arriving": "Kereta simulasi tiba di Metland Telagamurni.",
+      "next": "Stasiun berikutnya, Metland Telagamurni.",
+      "terminating": "Perjalanan simulasi berakhir di Metland Telagamurni."
+    },
+    "pasar-senen": {
+      "arriving": "Kereta simulasi tiba di Pasar Senen.",
+      "next": "Stasiun berikutnya, Pasar Senen.",
+      "terminating": "Perjalanan simulasi berakhir di Pasar Senen."
+    },
+    "pondok-jati": {
+      "arriving": "Kereta simulasi tiba di Pondok Jati.",
+      "next": "Stasiun berikutnya, Pondok Jati.",
+      "terminating": "Perjalanan simulasi berakhir di Pondok Jati."
+    },
+    "rajawali": {
+      "arriving": "Kereta simulasi tiba di Rajawali.",
+      "next": "Stasiun berikutnya, Rajawali.",
+      "terminating": "Perjalanan simulasi berakhir di Rajawali."
+    },
+    "sudirman": {
+      "arriving": "Kereta simulasi tiba di Sudirman.",
+      "next": "Stasiun berikutnya, Sudirman.",
+      "terminating": "Perjalanan simulasi berakhir di Sudirman."
+    },
+    "tambun": {
+      "arriving": "Kereta simulasi tiba di Tambun.",
+      "next": "Stasiun berikutnya, Tambun.",
+      "terminating": "Perjalanan simulasi berakhir di Tambun."
+    },
+    "tanah-abang": {
+      "arriving": "Kereta simulasi tiba di Tanah Abang.",
+      "next": "Stasiun berikutnya, Tanah Abang.",
+      "terminating": "Perjalanan simulasi berakhir di Tanah Abang."
+    },
+    "cicayur": {
+      "arriving": "Kereta simulasi tiba di Cicayur.",
+      "next": "Stasiun berikutnya, Cicayur.",
+      "terminating": "Perjalanan simulasi berakhir di Cicayur."
+    },
+    "cilejit": {
+      "arriving": "Kereta simulasi tiba di Cilejit.",
+      "next": "Stasiun berikutnya, Cilejit.",
+      "terminating": "Perjalanan simulasi berakhir di Cilejit."
+    },
+    "cisauk": {
+      "arriving": "Kereta simulasi tiba di Cisauk.",
+      "next": "Stasiun berikutnya, Cisauk.",
+      "terminating": "Perjalanan simulasi berakhir di Cisauk."
+    },
+    "citeras": {
+      "arriving": "Kereta simulasi tiba di Citeras.",
+      "next": "Stasiun berikutnya, Citeras.",
+      "terminating": "Perjalanan simulasi berakhir di Citeras."
+    },
+    "daru": {
+      "arriving": "Kereta simulasi tiba di Daru.",
+      "next": "Stasiun berikutnya, Daru.",
+      "terminating": "Perjalanan simulasi berakhir di Daru."
+    },
+    "jatake": {
+      "arriving": "Kereta simulasi tiba di Jatake.",
+      "next": "Stasiun berikutnya, Jatake.",
+      "terminating": "Perjalanan simulasi berakhir di Jatake."
+    },
+    "jurangmangu": {
+      "arriving": "Kereta simulasi tiba di Jurangmangu.",
+      "next": "Stasiun berikutnya, Jurangmangu.",
+      "terminating": "Perjalanan simulasi berakhir di Jurangmangu."
+    },
+    "kebayoran": {
+      "arriving": "Kereta simulasi tiba di Kebayoran.",
+      "next": "Stasiun berikutnya, Kebayoran.",
+      "terminating": "Perjalanan simulasi berakhir di Kebayoran."
+    },
+    "maja": {
+      "arriving": "Kereta simulasi tiba di Maja.",
+      "next": "Stasiun berikutnya, Maja.",
+      "terminating": "Perjalanan simulasi berakhir di Maja."
+    },
+    "palmerah": {
+      "arriving": "Kereta simulasi tiba di Palmerah.",
+      "next": "Stasiun berikutnya, Palmerah.",
+      "terminating": "Perjalanan simulasi berakhir di Palmerah."
+    },
+    "parung-panjang": {
+      "arriving": "Kereta simulasi tiba di Parung Panjang.",
+      "next": "Stasiun berikutnya, Parung Panjang.",
+      "terminating": "Perjalanan simulasi berakhir di Parung Panjang."
+    },
+    "pondok-ranji": {
+      "arriving": "Kereta simulasi tiba di Pondok Ranji.",
+      "next": "Stasiun berikutnya, Pondok Ranji.",
+      "terminating": "Perjalanan simulasi berakhir di Pondok Ranji."
+    },
+    "rangkasbitung": {
+      "arriving": "Kereta simulasi tiba di Rangkasbitung.",
+      "next": "Stasiun berikutnya, Rangkasbitung.",
+      "terminating": "Perjalanan simulasi berakhir di Rangkasbitung."
+    },
+    "rawa-buntu": {
+      "arriving": "Kereta simulasi tiba di Rawa Buntu.",
+      "next": "Stasiun berikutnya, Rawa Buntu.",
+      "terminating": "Perjalanan simulasi berakhir di Rawa Buntu."
+    },
+    "serpong": {
+      "arriving": "Kereta simulasi tiba di Serpong.",
+      "next": "Stasiun berikutnya, Serpong.",
+      "terminating": "Perjalanan simulasi berakhir di Serpong."
+    },
+    "sudimara": {
+      "arriving": "Kereta simulasi tiba di Sudimara.",
+      "next": "Stasiun berikutnya, Sudimara.",
+      "terminating": "Perjalanan simulasi berakhir di Sudimara."
+    },
+    "tenjo": {
+      "arriving": "Kereta simulasi tiba di Tenjo.",
+      "next": "Stasiun berikutnya, Tenjo.",
+      "terminating": "Perjalanan simulasi berakhir di Tenjo."
+    },
+    "tigaraksa": {
+      "arriving": "Kereta simulasi tiba di Tigaraksa.",
+      "next": "Stasiun berikutnya, Tigaraksa.",
+      "terminating": "Perjalanan simulasi berakhir di Tigaraksa."
+    },
+    "batu-ceper": {
+      "arriving": "Kereta simulasi tiba di Batu Ceper.",
+      "next": "Stasiun berikutnya, Batu Ceper.",
+      "terminating": "Perjalanan simulasi berakhir di Batu Ceper."
+    },
+    "bojong-indah": {
+      "arriving": "Kereta simulasi tiba di Bojong Indah.",
+      "next": "Stasiun berikutnya, Bojong Indah.",
+      "terminating": "Perjalanan simulasi berakhir di Bojong Indah."
+    },
+    "grogol": {
+      "arriving": "Kereta simulasi tiba di Grogol.",
+      "next": "Stasiun berikutnya, Grogol.",
+      "terminating": "Perjalanan simulasi berakhir di Grogol."
+    },
+    "kalideres": {
+      "arriving": "Kereta simulasi tiba di Kalideres.",
+      "next": "Stasiun berikutnya, Kalideres.",
+      "terminating": "Perjalanan simulasi berakhir di Kalideres."
+    },
+    "pesing": {
+      "arriving": "Kereta simulasi tiba di Pesing.",
+      "next": "Stasiun berikutnya, Pesing.",
+      "terminating": "Perjalanan simulasi berakhir di Pesing."
+    },
+    "poris": {
+      "arriving": "Kereta simulasi tiba di Poris.",
+      "next": "Stasiun berikutnya, Poris.",
+      "terminating": "Perjalanan simulasi berakhir di Poris."
+    },
+    "rawa-buaya": {
+      "arriving": "Kereta simulasi tiba di Rawa Buaya.",
+      "next": "Stasiun berikutnya, Rawa Buaya.",
+      "terminating": "Perjalanan simulasi berakhir di Rawa Buaya."
+    },
+    "taman-kota": {
+      "arriving": "Kereta simulasi tiba di Taman Kota.",
+      "next": "Stasiun berikutnya, Taman Kota.",
+      "terminating": "Perjalanan simulasi berakhir di Taman Kota."
+    },
+    "tanah-tinggi": {
+      "arriving": "Kereta simulasi tiba di Tanah Tinggi.",
+      "next": "Stasiun berikutnya, Tanah Tinggi.",
+      "terminating": "Perjalanan simulasi berakhir di Tanah Tinggi."
+    },
+    "tangerang": {
+      "arriving": "Kereta simulasi tiba di Tangerang.",
+      "next": "Stasiun berikutnya, Tangerang.",
+      "terminating": "Perjalanan simulasi berakhir di Tangerang."
+    },
+    "ancol": {
+      "arriving": "Kereta simulasi tiba di Ancol.",
+      "next": "Stasiun berikutnya, Ancol.",
+      "terminating": "Perjalanan simulasi berakhir di Ancol."
+    },
+    "jakarta-international-stadium": {
+      "arriving": "Kereta simulasi tiba di Jakarta International Stadium.",
+      "next": "Stasiun berikutnya, Jakarta International Stadium.",
+      "terminating": "Perjalanan simulasi berakhir di Jakarta International Stadium."
+    },
+    "tanjung-priok": {
+      "arriving": "Kereta simulasi tiba di Tanjung Priok.",
+      "next": "Stasiun berikutnya, Tanjung Priok.",
+      "terminating": "Perjalanan simulasi berakhir di Tanjung Priok."
+    }
+  }
+}
