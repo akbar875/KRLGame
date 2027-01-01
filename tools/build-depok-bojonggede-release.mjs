@@ -1,5 +1,6 @@
 import { execFileSync } from 'node:child_process';
-import { cp, mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { assertDistributionRights } from './release-asset-rights.mjs';
@@ -15,19 +16,21 @@ execFileSync(process.execPath, [fileURLToPath(new URL('validate-depok-bojonggede
   { stdio: 'inherit' });
 
 const output = resolve(destination);
-const parent = dirname(output);
-await mkdir(parent, { recursive: true });
-const staging = await mkdtemp(join(parent, '.krl-release-'));
-try {
-  await cp(fileURLToPath(pack), staging, { recursive: true });
-  await writeFile(join(staging, 'manifest.json'), JSON.stringify({
-    ...manifest,
-    status: 'DISTRIBUTION_APPROVED',
-    files: manifest.files.map(file => ({ ...file, status: 'DISTRIBUTION_APPROVED' })),
-  }, null, 2) + '\n');
-  // Reserve the output with an exclusive creation step so an existing build is never replaced.
-  await mkdir(output);
-  await rename(staging, join(output, 'depok-bojonggede'));
-} finally {
-  await rm(staging, { recursive: true, force: true });
+await mkdir(dirname(output), { recursive: true });
+await mkdir(output);
+const release = join(output, 'depok-bojonggede');
+await mkdir(release);
+for (const file of manifest.files) {
+  const bytes = await readFile(new URL(file.file, pack));
+  if (createHash('sha256').update(bytes).digest('hex') !== file.sha256) {
+    throw new Error(`Asset changed during release build: ${file.file}`);
+  }
+  await writeFile(join(release, file.file), bytes, { flag: 'wx' });
 }
+
+// Consumers can identify a complete export by its manifest.
+await writeFile(join(release, 'manifest.json'), JSON.stringify({
+  ...manifest,
+  status: 'DISTRIBUTION_APPROVED',
+  files: manifest.files.map(file => ({ ...file, status: 'DISTRIBUTION_APPROVED' })),
+}, null, 2) + '\n', { flag: 'wx' });

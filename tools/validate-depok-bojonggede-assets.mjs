@@ -71,10 +71,24 @@ for (const asset of manifest.files) {
   for (const resource of [...gltf.buffers, ...(gltf.images ?? [])]) assert(!resource.uri, asset.file);
   if (asset.file.startsWith('krl')) {
     const model = await readJson(asset.file.replace(/-lod\d\.glb$/, '.json'));
+    const exterior = gltf.nodes.find(node => node.name === 'Exterior');
+    assert.deepEqual(exterior.translation, [0, 0, 0], asset.file);
+    const bounds = gltf.meshes[exterior.mesh].primitives.map(primitive => gltf.accessors[primitive.attributes.POSITION]);
+    const rear = Math.min(...bounds.map(bound => bound.min[2]));
+    const front = Math.max(...bounds.map(bound => bound.max[2]));
+    const halfLength = model.lengthMeters / 2;
+    assert(Math.abs(rear + halfLength) < .2 && Math.abs(front - halfLength) < .2, asset.file);
+    const glass = gltf.materials.find(material => material.name === 'glass');
+    assert.equal(glass?.alphaMode, 'BLEND', asset.file);
+    assert(glass.pbrMetallicRoughness.baseColorFactor[3] < 1, asset.file);
     const animated = gltf.animations.flatMap(animation => animation.channels.map(channel => gltf.nodes[channel.target.node].name));
     assert.equal(gltf.animations.length, 4);
     for (const door of model.doors) {
       for (const leaf of door.leaves) assert.equal(animated.filter(name => name === leaf).length, 2);
+      const [a, b] = door.leaves.map(name => gltf.nodes.find(node => node.name === name).translation);
+      assert.deepEqual(a.slice(0, 2), door.position.slice(0, 2), door.leaves[0]);
+      assert.deepEqual(b.slice(0, 2), door.position.slice(0, 2), door.leaves[1]);
+      assert(Math.abs((a[2] + b[2]) / 2 - door.position[2]) < .001, door.leaves[0]);
     }
     for (const slots of [model.seatSlots, model.standingSlots]) {
       assert.equal(new Set(slots.map(JSON.stringify)).size, slots.length);
